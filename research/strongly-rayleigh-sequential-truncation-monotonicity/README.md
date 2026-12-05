@@ -100,3 +100,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 The [conditioning construction](IndependentReportBlocks.md#removing-the-independence-assumption-at-cross-rank-two) removes independence between reports when each group's full cross matrix has rank at most two. It embeds the input in a larger determinantal law and keeps the auxiliary sites through the stability argument.
 
 [Arbitrary-rank cap-two criterion](CapTwoSpectrum.md) tests the inactive part of the local odds matrix and its coupling to the active directions. It gives a sharp guarantee over exterior realizations and composes across arbitrarily many correlated groups. [Cubic moment criterion](RankThreeReport.md) treats general count likelihoods across three directions, including cases with no independent hidden sites.
+
+[Quantitative regression for arbitrary strongly Rayleigh priors](RegressionDistortion.md) bounds every increasing test at any pair of supported query levels. It computes the optimal likelihood range for replacing each interval by a stability-preserving weight and leaves one report unrestricted.
