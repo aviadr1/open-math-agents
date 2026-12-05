@@ -30,3 +30,5 @@ with an empty minimum interpreted as infinity. It is nonnegative because $H_0$ i
 [Exact three-hand calculation and threshold checks](check_residual_holes.py)
 
 In the check the three disjoint four-site reported hands of a weighted product of two Vámos laws require two holes each. The total is eight. The exact added mass is 2,308, while the first regression threshold over the four unreported sites is $65{,}597{,}156/3{,}185$ in the same normalization.
+
+[Three-by-three matrix test for the two-hand case](SpareHoleMatrix.md) gives a rational reversal criterion over all positive hand fields.
