@@ -2,6 +2,8 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
+[Nested and crossing reports](LaminarReportOdds.md) characterize exactly which families of groups give a uniform bound on the posterior odds of two exterior cards. A local test using six adjacent count masses can also certify decreasing prediction for an exterior hand count.
+
 **Two full-group exclusions.** For every strongly Rayleigh prior, conditioning on two disjoint groups each missing at least one mark preserves decreasing stochastic regression against every increasing exterior test. This settles all two-cap cases on triples. The proof reduces a strict reversal for *any* two-count likelihood to a homogeneous Hermitian determinantal witness with the same capacities and at most $2(d+h)+2$ sites. Two deeper thresholds on larger groups and three nontrivial reports remain open in general. [Prescribed-cofactor reduction and regression theorem](TwoCountDeterminantalReduction.md)
 
 [An explicit margin from count coefficients](FullExclusionGlobalMargin.md) proves the two-exclusion sign directly. For every centered pencil the report lies in the relative interior of its moment hull exactly at coefficient rank at least three. A singular value of the translated coefficient table bounds the normalized margin from below, even when no complete-fiber rule exists.
