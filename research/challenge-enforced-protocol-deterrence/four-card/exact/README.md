@@ -7,6 +7,8 @@
 - `seqEquilibrium` attains that lower bound and supplies the Bayes beliefs, so the set defining the sequential infimum is nonempty.
 - `OMA.disproof` compares the actual real infima. Their separation is at least **463/355770**. The first figure is a witness upper bound for the simultaneous infimum.
 
+The [bounty boundary note](../BountyBoundary.md) gives the analytic classification for one-unmarked-card decks. [BountyThreshold.lean](BountyThreshold.lean) checks its comparison algebra and the four-card threshold over the reals.
+
 ## Replay
 
 Run the [replay script](verify.sh) with a built or cached checkout of Mathlib at commit `0df444a360eaa60ab8c11dca51a86af692955474`, using its pinned Lean 4.33.1 toolchain. A fresh checkout obtains the compiled dependencies with `lake exe cache get`.
