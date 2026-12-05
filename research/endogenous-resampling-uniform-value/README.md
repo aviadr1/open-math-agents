@@ -10,7 +10,7 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
-[Memory needed for the sender's optimal matching](ExactSenderMemory.md) is unbounded even with real-valued randomization in an iid-public rational game. A finite counter approximates the value. The necessary state count grows at least as the square root of the logarithmic accuracy, and the counter uses at most logarithmically many states.
+[Sharp sender memory](SharpPrivateSenderMemory.md) in the iid Lambert game is Θ(√log(1/ε)) private states for security within ε. When the receiver can reconstruct the current sender state, the [sharp public-memory cost](PublicSenderMemoryCost.md) is Θ(log(1/ε)). Both results allow randomized matching. The [exact-security obstruction](ExactSenderMemory.md) follows from the rank of the required conditional matching probabilities.
 
 [Two-sided public control in a single recurrent region](OrderedTwoSidedHistories.md) gives a public saddle when attainable test strength is ordered along public histories and the selected chance kernel is monotone. With rational data and active choices for both seats the uniform value can be $-1/(6+2L_2)$, where $L_2$ is the Erdős–Borwein constant.
 
