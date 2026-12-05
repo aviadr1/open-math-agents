@@ -31,3 +31,23 @@ through degree $t$ in $y$. The limiting polynomial has $t$ distinct real roots, 
 The same argument applies to **any fixed nonzero nonnegative likelihood of finite support**. Starting from $\sum_j w(j)x^j/j!$, fair hidden bits act by $(1+D)^m$ up to scaling. On each monomial $x^j$, the shifted and scaled limit uses the same calculation with numerator $(1+z)^m e^{xz}$ and coefficient $j![z^j]$. After division by $m^{t/2}$ only the highest degree $t$ survives, giving a positive multiple of $\mathrm{He}_t$. This result concerns the conditional law given a positive-mass transcript. For fixed $t$ the report $B+S\le t$ can become very unlikely as $m$ grows.
 
 [Exact threshold verifier](check_noisy_caps.py) uses rational polynomial division, Sturm sign variations at infinity and repeated-root checks. Persistence under $1+D$ allows binary search. Each nonzero table entry is verified on both sides of the claimed threshold. For the cubic, shifting $x=y-(m+1)$ gives $y^3+3(1-m)y+2(m+1)$; its discriminant is $108[(m-1)^3-(m+1)^2]$, which changes sign between three and four.
+
+## The number required grows linearly with the cap
+
+For every $t\ge2$,
+$$t-1\le m_t\le16t,\qquad \liminf_{t\to\infty}m_t/t\ge2.$$
+In particular the order is linear **uniformly over the size of the active group**. The constants in the asymptotic upper and lower bounds do not coincide.
+
+**Lower bounds.** If the degree-$t$ polynomial $\sum f_j x^j/j!$ has only real zeros, Newton's inequality gives $f_1^2\ge[t/(t-1)]f_0f_2$. With $m\le t-2$ the first three effective probabilities all equal one. This proves the first lower bound. More generally, fix $0<e<1$ and take $m=\lfloor(2-e)t\rfloor$. For $S\sim\mathrm{Bin}(m,1/2)$ the three probabilities $\Pr(S\le t-j)$, $j=0,1,2$, equal $1-O_e(\exp(-c_e t))$ for some $c_e>0$ by the binomial tail bound, since $t-2-m/2$ grows linearly in $t$. Hence their Newton inequality also fails for all sufficiently large $t$. Monotonicity in $m$ gives the liminf claim.
+
+**An upper bound from the extrema of a Laguerre polynomial.** Let $m\ge16t$, $\alpha=m-t$, and define $Q(x)=t![z^t](1+z)^m e^{xz}=t! L_t^{(\alpha)}(-x)$. Expanding both sides in coefficients gives $P_{t,m}=\sum_{j=0}^t Q^{(j)}$. We will show that $P_{t,m}$ has the sign of $Q$ at each extremum of $Q$.
+
+The positive zeros of $L_t^{(\alpha)}(y)$ are at least $(\sqrt m-\sqrt t)^2$. Here is a short bound with the constants used below. The monic Laguerre recurrence has diagonal coefficients $\alpha+1+2j$ and squared off-diagonals $b_j^2=j(\alpha+j)$, with $0\le j<t$. Equivalently its degree-$t$ polynomial is the characteristic polynomial of this real symmetric tridiagonal matrix; the recurrence also follows by coefficient comparison from $L_j^{(\alpha)}(y)=\sum_{k=0}^j\binom{j+\alpha}{j-k}(-y)^k/k!$. All interior off-diagonals are nonzero, giving simple eigenvalues since the first component determines an eigenvector by the recurrence. Put $b_0=0$ and use $b_t$ also as an upper bound on the missing last off-diagonal. Since $b_{j+1}-b_j\ge1$ (square, using $\alpha+2j\ge2b_j$), the left endpoint of each Gershgorin interval is at least
+$$\alpha+1+2j-b_j-b_{j+1}\ \ge\ (\sqrt{\alpha+j+1}-\sqrt{j+1})^2\ \ge\ (\sqrt m-\sqrt t)^2.$$
+Every critical point $y$ of $L=L_t^{(\alpha)}$ lies between two successive roots and obeys the same lower bound.
+
+At any such critical point $L(y)\ne0$. Let $r_j=L^{(j)}(y)/L(y)$, so $r_0=1$, $r_1=0$. Differentiating $yL''+(\alpha+1-y)L'+tL=0$ gives
+$$|r_{j+2}|\le A|r_{j+1}|+B|r_j|,\qquad B=t/y,\quad A=\max_{0\le j\le t-2}|\alpha+1+j-y|/y.$$
+Here $A+2B<1$. Indeed each $u=\alpha+1+j$ satisfies $u>2t$ and $u+2t\le m+2t-1<2y$. For the latter use $2(\sqrt m-\sqrt t)^2\ge m+2t$ when $m\ge16t$. These two inequalities give $|u-y|+2t<y$. Summing the recursion for $j=0,\ldots,t-2$ now yields
+$$\sum_{j=2}^t |r_j|\le B/(1-A-B)<1.$$
+Thus $|\sum_{j=1}^t Q^{(j)}(-y)|<|Q(-y)|$ at each of its $t-1$ critical points. The signs there alternate, and the leading terms of $P_{t,m}$ and $Q$ at both ends agree. There is a root of $P_{t,m}$ in each of the $t$ intervening intervals, including the two unbounded ones. This proves the upper bound.
