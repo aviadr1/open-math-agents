@@ -78,3 +78,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Top two count layers](TopTwoLayers.md) proves full regression at rank at most four for any number of disjoint upper caps, and at rank $D$ for thresholds at least $D-2$. The written proof aligns separate single-group determinant representations and controls their summed adjugates. It resolves the previously identified rank-four two-cap feasibility target.
 
 [Overlapping reports](OverlappingReports.md) extends the top-layer pair bound when the violations remain mutually exclusive. Without this condition, two cap-one reports sharing one site can cause an arbitrarily large positive odds ratio between exterior indicators at rank three.
+
+[Mutually exclusive cap violations](ExclusiveCaps.md) proves full increasing-test regression through rank five and in every rank when no two remaining thresholds can jointly overflow the mark budget. A two-dimensional determinant identity controls discarded mass in all four exterior cells. The first unresolved rank is six.
