@@ -6,6 +6,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 **Corollary.** The conclusion of the proposal holds at Dobrushin coefficient zero: every pair is a reset and $L=1$. The theorem also covers some strictly positive coefficients. For instance let the public state alternate between two phases. In one phase use any action-dependent full redraw. In the other use $K(s,a,\theta)=\frac12\delta_\theta+\frac12 q_a$. With two or more joint types its row coefficient there is exactly $1/2$, and the reset gap is at most two.
 
+[Singular key links](SingularKeyLinks.md) give exact ordinary and delayed uniform values in a stopping-game family. They distinguish finite-delay equality, exponential approximation and a persistent value gap.
+
 ## Proof
 
 Start an episode immediately after a designated transition. Its public label $z=(s',q_{s,a})$ gives the new public state and the joint distribution of the new private types. Also include $(s_0,\beta)$ for the first episode. There are finitely many labels. Conditional on the entire history up to choosing the preceding action pair, and on the new public state, the fresh types have precisely the displayed law. This follows from the factorization of $T$ and $K$ and equality of the reset rows. Old private memories may remain correlated across players.
