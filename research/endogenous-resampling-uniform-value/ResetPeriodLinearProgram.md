@@ -44,3 +44,5 @@ The [LP generator](reset_period_lp.py) emits standard exact rational SMT-LIB con
 | 4 | $3/4$ | $-46785/173974$ |
 | 4 | $63/64$ | $-3/10$ |
 | 8 | $63/64$ | $-323953295102132611025602605/1424575095599461791513990106$ |
+
+For the two feasibility checks alone, run `python3 reset_period_lp.py 4 3/4 --verify-value=-46785/173974 | z3 -in`. The expected output is `sat` followed by `unsat`.

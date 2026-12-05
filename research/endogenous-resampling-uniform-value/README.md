@@ -12,6 +12,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Periodic private reinitialization](PeriodicPrivateReinitialization.md) gives a three-state game where resetting every $H$ stages changes the patient value by $2/15$ for every $H$, although all initial priors have the same uniform value in the original game. Its adversarial initialization bounds retain a strictly positive gap at every block length.
 
+[Undecidability of validating a periodic reset](ResetPriorUndecidability.md) gives a promise gap for two fixed, arbitrarily close full-support private priors. Both iterated limits exist on every input. The [adversarial block bounds](AutomatonBlockGap.md) have an undecidable gap-closure test on the same family.
+
 [Word-length criterion for periodic priors](ResetPriorWordCriterion.md) determines exactly which redraw priors recover the ordinary value in the masked automaton family. The period limit always exists, even when the strongest available private test oscillates with word length.
 
 [Bounds on uniform security for arbitrary kernels](UniformAdversarialBlocks.md) uses each player's actual within-block observations to produce finite lower and upper guarantees at every public state. When an autonomous private chain adds a state-dependent stage reward, the width has an exact formula. The total-variation bound is attained at every block length, including in a public game with strategically controlled absorption.

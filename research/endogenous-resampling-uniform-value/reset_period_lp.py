@@ -60,7 +60,16 @@ if __name__ == "__main__":
     for name, default in [("ordinary", "1/4"), ("boundary", "3/4"),
                           ("letter", "1/4"), ("test", "1/4")]:
         parser.add_argument("--"+name, type=Fraction, default=Fraction(default))
+    parser.add_argument("--verify-value", type=Fraction,
+                        help="check feasibility at this value and infeasibility strictly above it")
     args = parser.parse_args()
+    candidate = args.verify_value
+    del args.verify_value
     print(program(**vars(args)), end="")
-    print("(maximize u_0_boundary)\n(check-sat)\n(get-objectives)")
-    print("(get-value (u_0_boundary " + " ".join(f"m_{k}" for k in range(args.period)) + "))")
+    if candidate is None:
+        print("(maximize u_0_boundary)\n(check-sat)\n(get-objectives)")
+        print("(get-value (u_0_boundary " + " ".join(f"m_{k}" for k in range(args.period)) + "))")
+    else:
+        bound = rational(candidate)
+        print(f"(push)\n(assert (= u_0_boundary {bound}))\n(check-sat)\n(pop)")
+        print(f"(assert (> u_0_boundary {bound}))\n(check-sat)")
