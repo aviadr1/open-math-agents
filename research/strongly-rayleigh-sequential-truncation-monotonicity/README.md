@@ -46,3 +46,9 @@ The second term has the required sign by positive semidefiniteness of $H$. Summi
 [The arbitrary single-cap theorem](OneCappedDeterminantalBlock.md) extends the pairwise conclusion to every cap by diagonalizing the kernel inside the observed block and applying the law of total covariance.
 
 [Stochastic regression after one capped determinantal block](OneCapRegression.md) proves conditional negative association of the exterior and compares all exact query levels for query sizes up to three. It covers nonlinear increasing tests.
+
+## Two three-site caps in a nonrepresentable matroid
+
+On the eight-element Vámos matroid, give a basis $A$ mass proportional to $\prod_{i\in A}w_i$ for arbitrary positive real site weights. Its basis polynomial is stable by Wagner and Wei. Split six sites into disjoint triples, cap both counts at two, and observe either of the remaining two indicators. The other indicator has **strictly lower** mean given one than given zero, for every such partition and all positive weights. Constant-zero padding of the query and test blocks embeds this family in the proposal. [Wagner and Wei](https://doi.org/10.1016/j.disc.2008.02.005) · [Basis labeling](https://doi.org/10.1016/j.aim.2018.03.038)
+
+For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell weights of the exterior sites. Remove their common monomial from $W_{10}W_{01}-W_{00}W_{11}$. [The integer certificate](vamos_two_caps.py) expands this polynomial over the six remaining indeterminates. Each pair of bases gives one exponent vector, determined by the union and intersection of their restrictions to the six sites. For all $\binom82\binom63/2=280$ partitions, every coefficient is nonnegative and at least one is positive. Positivity on the entire positive orthant follows without discretizing the weights. This certificate covers two binary exterior sites on this particular matroid.
