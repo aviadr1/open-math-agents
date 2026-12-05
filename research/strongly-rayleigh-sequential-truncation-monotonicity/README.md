@@ -60,3 +60,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Rectangle certificates for diagonal pencils](DiagonalPencilRectangles.md) cover mixed degrees and any number of caps when the constant and count matrices can be simultaneously diagonalized by congruence. A two-cap determinantal witness with invertible aggregate matrix must fail the stated commutation test.
 
 [A bound under arbitrary interval reports](RectangularOddsBound.md) shows that the exterior odds ratio is at most $2(1-1/D)$ for input degree $D\ge2$. A one-step increase in a query count can raise a single exterior site's conditional probability by at most $3-2\sqrt2$. The loss above factor one is sharp for the Lorentzian relaxation used in this proof.
+
+[Interval reports in competing urns](CompetingUrnIntervals.md) gives a research proof of conditional negative association for nonidentical independent balls under log-concave occupancy weights, including Chan's interval-urn question. It proves full increasing-test regression for independent rows contributing at most one mark each, with any number of disjoint count reports.
