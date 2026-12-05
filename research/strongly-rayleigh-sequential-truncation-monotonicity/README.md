@@ -6,6 +6,8 @@ The proposal asks whether, after observing upper bounds on some block counts, a 
 
 A [local cubic criterion](CapThreeSymbol.md) treats arbitrary determinantal cut ranks and any number of correlated reports supported on counts zero through three. Its four-site active example has no independent internal eigenmode. A [higher-count extension](HigherCountSymbols.md) covers any cap when the indicated internal moment matrices commute, including an explicit cap of four at cut rank five.
 
+[Tree of reported groups](TreeOfReportedGroups.md) proves full regression and an adjacent-level deletion coupling for a query in one component, with one unrestricted log-concave report per vertex. It covers Hermitian likelihood ensembles with rank-one off-diagonal blocks on a forest. A [three-dimensional Schur-complement argument](RankOneBetweenReports.md) proves a binary comparison when the reported groups alone share a rank-one interaction and the probes couple freely to all of them. For general determinantal inputs, [matrix diminishing returns](MatrixDiminishingReturns.md) gives an equivalent positive-cone inequality and an explicit four-cell witness construction.
+
 ## 1. Arbitrary strongly Rayleigh laws and caps of zero, one, or full block size
 
 **Theorem.** Allow any number of disjoint capped blocks. If each cap is zero, one, or the size of its block, the proposed regression inequality holds for every strongly Rayleigh prior. This covers the full question at block size two, even for dependent blocks with asymmetric coordinates.
