@@ -50,3 +50,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Uniform finite-memory strategies](UniformBlockStrategies.md) secure the same limiting payoff for every sufficiently long horizon when the public transition preserves the limiting payoff at every action. The theorem covers action-independent public transitions with multiple recurrent classes and controlled public transitions that are unichain under every stationary profile.
 
 [A common return detected through private observations](CommonReturn.md) gives a scalar equation and finite-memory uniform strategies when the return probability may depend on both past private types. The example has genuine cross-player marginal dependence and joint Dobrushin coefficient $1/2$.
+
+[Ergodic games of redraw labels](ErgodicResetLabels.md) give a uniform calendar-time value under uniformly integrable episode lengths and controlled successor labels when the transition-only label game has only constant harmonic vectors. The proof combines the recession-operator criterion with a stopped-game bias and handles disjoint successor supports.
