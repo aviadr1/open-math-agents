@@ -2,6 +2,8 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
+[Two layers suffice for two exterior probes](RepeatedTwoDimensionalLayers.md) proves the binary sign at rank $2m$ when the whitened reported spans repeat an arrangement of lines across $m$ layers. This includes any number of pairwise-transverse triples at rank six in that geometry and arbitrary probe vectors.
+
 [Reducing an entire family to one report](CompressingAdjacentSpans.md) proves full increasing-test regression when the equal-rank spans within each family meet in codimension at most one and each family can have joint failures with at most one other family. With exactly three triples, one pair meeting in a plane suffices.
 
 [How much information one replacement preserves](RealAndComplexReportCompression.md) gives sharp bounds of five prescribed exterior statistics for real determinantal inputs and three for complex inputs. To preserve the whole law across every real exterior extension, a real loss matrix of rank $r$ needs exactly $\lceil r/2\rceil$ complex single-report branches.
