@@ -8,11 +8,11 @@ def mask(sites):
 
 
 def main():
-    # The law with weights det(V_S)^2 on four-site sets is the projection
+    # The law with weights det(V_S)^2 on three-site sets is the projection
     # DPP of the column space of V. Distinct nodes give nonzero Vandermondes.
     nodes = (1, 7, 3, 10, 4, 9, 2, 8, 5)
-    rows = [[x**p for p in range(4)] for x in nodes]
-    masses = {mask(s): det([rows[i] for i in s])**2 for s in combinations(range(9),4)}
+    rows = [[x**p for p in range(3)] for x in nodes]
+    masses = {mask(s): det([rows[i] for i in s])**2 for s in combinations(range(9),3)}
     tests = [event for event in range(256)
              if all((event >> b) & 1 for a in range(8) if (event >> a) & 1
                     for b in range(8) if (a & b) == a)]
@@ -31,7 +31,7 @@ def main():
             for low,high in combinations(range(4),2):
                 assert hits[low]*totals[high] >= hits[high]*totals[low]
                 checks += 1
-    print(f"{checks} exact comparisons on {len(masses)} supported four-site sets")
+    print(f"{checks} exact comparisons on {len(masses)} supported three-site sets")
 
 
 if __name__ == "__main__":
