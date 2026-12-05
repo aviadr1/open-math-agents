@@ -8,6 +8,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Singular key links](SingularKeyLinks.md) give exact ordinary and delayed uniform values in a stopping-game family. They distinguish finite-delay equality, exponential approximation and a persistent value gap.
 
+[Private stopping times](PrivateStopping.md) give a uniform value when either player can privately prepare a common reference law at its own clock. A [four-state example with an optimal waiting-cost bound](CriticalPrivateWords.md) quantifies the time required even under arbitrarily small joint row contraction.
+
 ## Proof
 
 Start an episode immediately after a designated transition. Its public label $z=(s',q_{s,a})$ gives the new public state and the joint distribution of the new private types. Also include $(s_0,\beta)$ for the first episode. There are finitely many labels. Conditional on the entire history up to choosing the preceding action pair, and on the new public state, the fresh types have precisely the displayed law. This follows from the factorization of $T$ and $K$ and equality of the reset rows. Old private memories may remain correlated across players.
