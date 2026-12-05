@@ -78,3 +78,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Finite-memory certificate gap](FiniteMemoryGap.md) computes the two optimized delayed-disclosure bounds in the private-tell stopping game. The upper bound stays zero at every delay, while the actual uniform value and lower bound equal $-s/(1+2s)$. The proof covers randomized controller updates and also gives a strict exchange-of-limits example without disclosure.
 
 [Discount-dependent controller bounds](DiscountDependentControllers.md) optimize the finite controller at each discount before taking its patient limit. These bounds have computable limits for rational data, tighten monotonically in both budgets and recover every discount in the private-tell example at fixed finite budgets.
+
+[Stale-key stopping](StaleKeyStopping.md) shows that disclosure of arbitrarily old physical types can change the optimized patient minimax value by exactly one third for every fixed delay, even with identical two-step hidden rows. Both fixed-controller and discount-dependent delayed-disclosure bounds therefore have counterexamples to universal gap closure.
