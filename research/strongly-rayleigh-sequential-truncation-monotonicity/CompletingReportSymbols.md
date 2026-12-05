@@ -21,6 +21,8 @@ Indeed three nonnegative fields of sum $s$ satisfy $e_2\le s^2/3$. Conversely us
 
 **A test for every active hand size.** Suppose the same $w_0,\ldots,w_t$ is to work for all $h\ge m$. A single completion with $s_j=w_j/(j!w_0)$ is necessary and sufficient. For necessity, divide fields from the size-$h$ representation by $h$. Their sums stay bounded, and their elementary symmetric polynomials converge to the stated list. A converging subsequence of the $m$-vectors gives the completion. For sufficiency, let $x_i$ realize that limiting list. Apply $\prod_{i=1}^{m}(1+x_i\partial_z)$ to $z^h$. This preserves real nonpositive roots by derivative interlacing (or the logarithmic derivative on the gaps between roots). The result is $\sum_{j=0}^m e_j(x)(h)_j z^{h-j}$ with falling factorial $(h)_j$. Dividing off $z^{h-m}$ gives a monic real-rooted completion with the required coefficients $\binom hj w_j/w_0$ for $j<m$. The coefficient of degree zero is free.
 
+[Four-field moment test](ThreeMarkReportMoments.md) gives the complete cap-three boundaries for fair independent sites. With three fair sites the largest active size passing compression is thirteen.
+
 ## A sharper quantitative test for ordinary caps
 
 Even without exact completion, for $1\le t<h$ set all $m=t+1$ retained fields equal to $a=(\binom ht/\binom mt)^{1/t}$. The multiplier on each surviving configuration of count $j$ is
