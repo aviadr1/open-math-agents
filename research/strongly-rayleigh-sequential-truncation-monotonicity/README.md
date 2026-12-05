@@ -25,3 +25,18 @@ Let $I$ be the new block whose count is observed. Symmetrize its coordinates, le
 **Proof.** Before conditioning on $K$, let $Y_j$ be the independent block counts. Each has a log-concave mass sequence with interval support, since its generating polynomial is a product of Bernoulli linear factors (Newton's inequalities suffice). Imposing the separate caps preserves independence and truncates each affected mass sequence to an interval, preserving log-concavity. Fix the query count $Y_i=c$. Under the fixed-total law, the remaining vector now has exactly the law of these independent, possibly truncated variables conditioned on their sum being $K-c$. The discrete Efron monotonicity theorem makes the expectation of any increasing function of that vector nondecreasing in its sum. Increasing $c$ decreases $K-c$. This proves the claimed order, including for a function that ignores every capped coordinate. Deterministic bits merely translate counts. [Efron, *Increasing Properties of Pólya Frequency Function*](https://doi.org/10.1214/aoms/1177700288) [Discrete formulation, §6](https://arxiv.org/abs/1404.5886)
 
 This is a fixed-total specialization of Efron's theorem. A stochastic comparison of signals alone does not determine a player's challenge incentives. For the probability question, any counterexample must use a law outside this deck family and at least one nonvacuous cap of two or more.
+
+## 3. Excluding a full block in a determinantal law
+
+**Lemma.** Let $X$ be a finite determinantal point process (DPP) with Hermitian marginal kernel $0\preceq K\preceq I$. For a block $B$, set $E=\{B\not\subseteq X\}$ and assume it has positive probability. Conditional on $E$, any two distinct indicators outside $B$ have nonpositive covariance. Consequently so do the counts of any two disjoint exterior blocks. This includes the first cap beyond Theorem 1 when $|B|=3$. Pairwise covariance tests only linear counts, while the conjecture quantifies over all increasing tests and exact query levels.
+
+**Proof.** Write $q=\Pr(B\subseteq X)=\det K_B$. If $q=0$ the ordinary DPP covariance formula gives the result. Otherwise $K_B$ is positive definite. For two exterior sites $J=\{i,j\}$ put $A=K_J$ and $H=K_{J,B}K_B^{-1}K_{B,J}\succeq0$. The one- and two-site inclusion probabilities given $B\subseteq X$ are the corresponding principal minors of $A-H$, by the block determinant identity. Unconditionally they are those of $A$. [Lyons, *Determinantal probability measures*](https://arxiv.org/abs/math/0204325)
+
+Write $A_{11}=x,A_{22}=y,A_{12}=a$ and $H_{11}=u,H_{22}=v,H_{12}=d$. Subtracting the mass on the excluded event from each inclusion probability and clearing the positive denominator gives
+
+$$
+(1-q)^2\operatorname{Cov}(1_{i\in X},1_{j\in X}\mid E)
+=-|(1-q)a+qd|^2-q(uv-|d|^2)\le0.
+$$
+
+The second term has the required sign by positive semidefiniteness of $H$. Summing over pairs proves the block-count corollary. [Lean check of the cleared identity and sign](ExcludedFullBlock.lean)
