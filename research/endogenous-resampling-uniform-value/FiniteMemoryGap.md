@@ -1,0 +1,36 @@
+# The optimized delayed-disclosure bounds can stay strictly apart
+
+In the [private-tell stopping game](RarePrivateTell.md), for **every** fixed disclosure delay $d\ge1$ the best patient lower and upper bounds from [time-homogeneous finite controllers](DelayedDisclosure.md) are respectively
+$$-\frac{s}{1+2s}\quad\text{and}\quad 0.$$
+The first number is the game's uniform value. The gap persists after optimizing over all finite memory sizes and sending the delay to infinity. It is already present if the opponent receives no extra information. The hidden transition rows have Dobrushin coefficient $\delta s$, and their two-step distributions are identical. In particular with $s=1/2$ the gap is $1/4$ for every $0<\delta<1$, with strictly positive rows and arbitrarily small contraction coefficient.
+
+This answers the completeness question for the finite-MDP certificates. The obstruction is the memory required for uniform play, even in a game whose discounted values converge. The classical Big Match already has a finite-memory obstruction. A controller here uses a finite memory and time-homogeneous action and update laws. A public unbounded clock changes that strategy class and the resulting control problem. [Hansen, Ibsen-Jensen and Neyman, *The Big Match with a Clock and a Bit of Memory*](https://livrepository.liverpool.ac.uk/3066682/)
+
+## A response against every finite minimizing controller
+
+At a live stage player 1 chooses a bit $A$ after seeing $X$. Player 2 can continue or guess $A$. On continuation the payoff is $0$ for $A=X$ and $-1$ otherwise. On a guess the permanent payoff is $-1$ if correct and $+1$ otherwise. The private key and tell affect how accurately player 2 can predict $A$. Fix any one time-homogeneous finite controller for player 2, including one with randomized memory updates.
+
+First let player 1 play independent fair bits, ignoring its observations. During this play the public state, both types and the fixed controller's memory form a finite homogeneous Markov chain. On any stage at which a guess is made, the simultaneously chosen fresh fair action gives expected permanent payoff zero conditional on all pre-action data and that guess. Thus the expected contribution of the absorbing sign on paths stopped before a fixed time $T$ is zero, even when stopping depends on a tell.
+
+A live recurrent class of this chain can never stop. Moreover, from that class player 1 can switch to $A=X$ without leaving it or triggering a guess. Each full-state transition possible under the switch was already possible during the fair play, which assigned each action positive probability at every type. The finite chain eventually reaches some recurrent class almost surely. Given $\varepsilon>0$, choose a deterministic $T$ such that the probability of being live outside the live recurrent classes at $T$ is at most $\varepsilon$.
+
+Now play fair bits until $T$ and always match $X$ thereafter. This response needs neither the opponent's memory nor an indication that a recurrent class has been entered. At each stage from $T$ on, paths stopped before $T$ together contribute zero in expectation, paths in the live recurrent classes pay zero, and the remaining paths contribute at least $-\varepsilon$. Thus the $n$-stage expected average for $n\ge T$ is at least $-T/n-\varepsilon$, and the normalized discounted payoff is at least $-(1-\gamma^T)-\varepsilon$. The argument even uses an ordinary response without the delayed disclosures. It shows every fixed finite minimizing controller has patient worst-response payoff at least zero. Always continuing gives an upper bound of zero at every horizon against every response, with or without extra information.
+
+## Matching lower certificate and quantifier order
+
+Following the current bit with fresh probability $m_*=(1+s)/(1+2s)$ is a finite maximizing controller. Its independent matching coin gives expected continuation-stage payoff $m_*-1=v$ where $v=-s/(1+2s)$. Even conditional on both complete **past** private histories, a deciphered tell has accuracy $(1+s)/2$ for the current bit and gives best-guess absorbing payoff $s(1-2m_*)=v$. A blank gives zero expected absorbing payoff. At the initial blank the same matching rule suffices. Disclosing a state at least one stage old adds nothing to these conditional bounds. Iteration gives lower security $v$ for every horizon and discount. No lower certificate can exceed the actual patient value, which is $v$ by the [uniform stopping strategy](UniformRareTell.md).
+
+There is also an exact exchange-of-limits consequence with **disclosure switched off**. At each fixed discount a finite minimizing controller is optimal: it stores its old key and stops on a tell with a fixed discount-dependent probability as in the [discounted calculation](RarePrivateTell.md). If $U_\gamma(C)$ is player 1's best-response payoff to a fixed finite minimizing controller, then
+$$\lim_{\gamma\uparrow1}\inf_C U_\gamma(C)=v<0=\inf_C\liminf_{\gamma\uparrow1}U_\gamma(C).$$
+The probing argument proves the lower bound on each individual liminf, regardless of controller parameters. The strategy always continuing attains zero. Therefore a scheme requiring one fixed finite controller to certify all patient discounts can miss a converging game by a fixed positive amount. A method for the proposal's pointwise discounted convergence can instead permit the controller to depend on patience.
+
+## The time scale a discount-dependent controller must have
+
+For a fixed controller let $q_T$ be the probability under fair probing of being live outside a live recurrent class at the start of stage $T$. Write $H_C=\sum_{T\ge0}q_T$ for the expected number of these transient live visits. It is finite and can be found from the transient matrix of the finite probe chain. The proof gives the quantitative best-response bounds
+$$ U_n(C)\ge -T/n-q_T\quad(0\le T\le n),\qquad
+U_\gamma(C)\ge -(1-\gamma^T)-\gamma^T q_T. $$
+In particular a controller which secures $U_n(C)\le -a$ at a specified horizon, $0<a\le1$, must have $H_C\ge a^2n/4$. Choose $T=\lfloor an/2\rfloor$. Then $q_T\ge a/2$, and the nonincreasing transient probabilities give $H_C\ge(T+1)q_T$. At discount $\gamma$, securing $U_\gamma(C)\le-a$ likewise requires
+$$H_C\ge \frac{a^2}{4(1-\gamma)}.$$
+Use $T=\lfloor a/[2(1-\gamma)]\rfloor$ and $1-\gamma^T\le T(1-\gamma)$.
+
+The discounted order is attained. For fixed $s,\delta$ and sufficiently high $\gamma$ the optimal controller stops with unconditional per-live-round probability $h_*=(1-\gamma)/(2s+1-\gamma)$ after the initial blank. Under fair probing all reachable live states are transient and $H_C=1+1/h_*$. Thus optimal finite controllers can keep their memory size fixed as patience increases, but their expected transient time must be of order at least $(1-\gamma)^{-1}$ and that order suffices. If a probe chain has $N\ge1$ transient live states and smallest positive transition entry $\pi$, every such state can reach an absorbing state or live recurrent class in at most $N$ steps with probability at least $\pi^N$. Hence $H_C\le N/\pi^N$. Uniform bounds on memory size and a positive lower bound on transition probabilities cannot coexist with patient security bounded strictly below zero.

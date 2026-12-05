@@ -74,3 +74,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Invariant occupations and the best public reward](PublicRewardCertificate.md) gives a finite LP with an exact dual witness: two invariant physical state-action laws with the same public frequencies. A zero gap yields uniform public security strategies even with recurrent, action-controlled private signals.
 
 [Delayed-disclosure certificates](DelayedDisclosure.md) check finite-memory security candidates by a finite MDP that gives their opponent delayed private states. A contracting binary game has explicit values at every delay, horizon and discount. Disclosure of arbitrarily old information can permanently hurt one optimal strategy, while optimizing the sender gives an exponentially shrinking gap in the same game.
+
+[Finite-memory certificate gap](FiniteMemoryGap.md) computes the two optimized delayed-disclosure bounds in the private-tell stopping game. The upper bound stays zero at every delay, while the actual uniform value and lower bound equal $-s/(1+2s)$. The proof covers randomized controller updates and also gives a strict exchange-of-limits example without disclosure.
