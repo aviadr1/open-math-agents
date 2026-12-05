@@ -10,6 +10,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
+[Deciding which private information must be forgotten](ObservableWordForgetting.md) gives a finite decision procedure for uniform decay of terminal test predictions. A positive decision yields an explicit geometric rate for the game's security bounds, even with perfectly distinguishable hidden classes.
+
 [Finite-history value certificates](FiniteHistoryRedrawCertificate.md) give computable upper and lower uniform security for masked stopping games on arbitrary stochastic public arenas. They close geometrically under conditional letter contraction, even if private redraw timing is strategic and public refreshes can be avoided forever.
 
 [Stochastic public control of private redraws](StochasticRedrawTransfers.md) gives exact uniform values with multiple recurrent classes, strategic control by both seats, and bounded gaps between redraws. A [rational solver](fresh_test_arena.py) evaluates the resulting fresh-test arena through class stationary laws and hitting probabilities.
