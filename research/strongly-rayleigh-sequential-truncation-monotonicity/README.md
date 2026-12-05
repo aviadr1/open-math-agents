@@ -106,3 +106,5 @@ The [conditioning construction](IndependentReportBlocks.md#removing-the-independ
 [Arbitrary-rank cap-two criterion](CapTwoSpectrum.md) tests the inactive part of the local odds matrix and its coupling to the active directions. It gives a sharp guarantee over exterior realizations and composes across arbitrarily many correlated groups. [Cubic moment criterion](RankThreeReport.md) treats general count likelihoods across three directions, including cases with no independent hidden sites.
 
 [Quantitative regression for arbitrary strongly Rayleigh priors](RegressionDistortion.md) bounds every increasing test at any pair of supported query levels. It computes the optimal likelihood range for replacing each interval by a stability-preserving weight and leaves one report unrestricted.
+
+[Exchangeable two-site interfaces](TwoSiteInterfaces.md) extend the tree regression and deletion coupling to edges with two matched bits at each endpoint and hidden uniform matching. A width-three leaf already encodes a second arbitrary three-site report, and its cap-two message can have nonreal roots.
