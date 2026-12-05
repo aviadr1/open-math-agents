@@ -46,3 +46,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Private type coupling without public redraws](PrivateTypeCoupling.md) proves the discounted and finite-average limits for factorized, action-controlled private kernels with a row contraction. The proof gives an explicit block approximation error, uniform over initial joint priors and allowing arbitrary public transitions.
 
 [A finite coupling criterion](LocalCouplingCriterion.md) extends the block proof to correlated kernels admitting locally implementable couplings with bounded expected total mismatches. It includes a correlated private-reset example and identifies a marginal-dependence obstruction to the method.
+
+[Uniform finite-memory strategies](UniformBlockStrategies.md) secure the same limiting payoff for every sufficiently long horizon when the public transition preserves the limiting payoff at every action. The theorem covers action-independent public transitions with multiple recurrent classes and controlled public transitions that are unichain under every stationary profile.
