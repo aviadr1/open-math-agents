@@ -19,7 +19,7 @@ else
   curl -fsSL --retry 2 'https://raw.githubusercontent.com/aviadr1/game-theory-lean/7cc685173fc86103061b3937f1ac6fa5b303a048/docs/lefttosolve/statements/challenge-enforced-protocol-deterrence.lean' -o "$work/ProtocolStatement.lean"
 fi
 (cd "$work" && echo '171d704691b87303b9bcbad9deae44523486e57ed0695c81c7368c41af307635  ProtocolStatement.lean' | sha256sum -c -)
-cp "$src/Disproof.lean" "$src/BountyThreshold.lean" "$work/"
+cp "$src/Disproof.lean" "$src/BountyThreshold.lean" "$src/ZeroBountySignals.lean" "$work/"
 cat > "$work/Audit.lean" <<'LEAN'
 import Disproof
 
@@ -35,7 +35,8 @@ lake env bash -eu -o pipefail -c '
   lean -o ProtocolStatement.olean ProtocolStatement.lean
   lean -o Disproof.olean Disproof.lean
   lean -o BountyThreshold.olean BountyThreshold.lean
-  leanchecker --verbose Disproof BountyThreshold
+  lean -o ZeroBountySignals.olean ZeroBountySignals.lean
+  leanchecker --verbose Disproof BountyThreshold ZeroBountySignals
   lean Audit.lean | tee audit.log
   grep -Fxq "'\''OMA.disproof'\'' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log
 ' bash "$work"

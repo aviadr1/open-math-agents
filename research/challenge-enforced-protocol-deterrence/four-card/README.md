@@ -61,6 +61,8 @@ The [table-size theorem](ManySeats.md) extends the reversal to every $n\ge3$ for
 
 For decks with exactly one unmarked card, the [bounty boundary](BountyBoundary.md) characterizes the minimum bluff rate under both protocols for all allowed bounties, including pooling. The original ordering holds at zero bounty throughout this family. At three seats, four cards and δ = 19/243 it reverses exactly when b > 24550/19683.
 
+The [three-seat zero-bounty theorem](ZeroBountySeveralMarks.md) extends the comparison to decks with several unmarked cards, gives conditions for strict sequential deterrence, and works out a five-card example.
+
 ## Verification and submission status
 
 [FourCard.lean](FourCard.lean) enumerates all four-card deals with the specified number of marks. Its `sequential_floor` theorem proves the three-mark lower bound from the reach-weighted best-reply inequalities over any linearly ordered commutative ring satisfying Lean's ordered-ring interface. This includes real-valued probabilities. Using ex ante weights drops constraints at zero-reach nodes; proving the bound for this larger class covers every PBE. The file also checks both three-mark witnesses and a two-mark numerical example using exact rational arithmetic. Every best reply compares the two pure actions; expected payoff is affine in the actor’s own mixing probability.

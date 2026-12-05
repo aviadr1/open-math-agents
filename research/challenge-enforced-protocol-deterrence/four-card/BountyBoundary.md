@@ -61,4 +61,4 @@ The first threshold accounts for pooling. The second compares the observers’ i
 
 For $n=3,D=4,\delta=19/243$ the constants are $W=143/243$, $H=50/243$, $u=9/10$, $v=1$, and $c=5639/5720$. The two thresholds are respectively $3839/9720$ and $24550/19683$. [BountyThreshold.lean](exact/BountyThreshold.lean) checks the capped-rate comparison over the reals, its zero-bounty corollary, and this numerical specialization. The derivation from the game to the two rate formulas is the mathematical argument above. [Disproof.lean](exact/Disproof.lean) separately verifies the original proposal’s failure at $b=2$ directly from its definitions.
 
-Decks with multiple unmarked cards remain the next test of the zero-bounty ordering. In those decks an unmarked observer can receive a bluff, which changes both the best replies and the information in an earlier pass.
+The [multiple-unmarked-card result](ZeroBountySeveralMarks.md) proves the zero-bounty ordering for three seats when one marked observer can supply the claimant’s break-even detection rate. Low mark prevalence beyond that condition remains open here.
