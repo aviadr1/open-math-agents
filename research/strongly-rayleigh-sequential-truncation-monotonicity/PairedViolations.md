@@ -53,3 +53,5 @@ In dimension $2m$ take a separate physical group for each $m$-subset of the coor
 This theorem concerns the determinantal subclass. An unrestricted strongly Rayleigh input need not supply a common projection representation for a pair of reports together with all of the other components.
 
 [Initial dependence of the probes](BaselineProbeDependence.md) gives a separate bound for arbitrary strongly Rayleigh priors. On the same graph it proves the binary sign whenever the two probed sites are independent before the reports.
+
+[Equal-span compression](CoincidentReportedSpans.md) extends the graph criterion to its quotient by coincident spans. At exhausted rank a separate [volume comparison](ExhaustedRankCollisions.md) handles complete failure graphs with distinct spans for binary probes.
