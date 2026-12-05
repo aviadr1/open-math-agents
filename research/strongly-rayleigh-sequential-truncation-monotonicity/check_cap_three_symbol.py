@@ -1,6 +1,7 @@
 """Check the cap-three polynomial against physical likelihood minors."""
 from fractions import Fraction as Q
-from itertools import product
+from itertools import combinations, product
+from math import comb, prod
 
 from check_independent_blocks import minor, subsets
 
@@ -58,6 +59,25 @@ def check_patterns():
     return 4*len(physical)**2
 
 
+def check_higher_cap():
+    spectrum = tuple(range(1,9))
+    def partial(values, k):
+        return sum(prod(part) for j in range(k+1) for part in combinations(values,j))
+    a, j_poly = [], []
+    for j in range(5):
+        losses = sum(partial(spectrum[:i]+spectrum[i+1:],2-j) for i in range(8))
+        a.append(comb(4,j)*(partial(spectrum,4-j)-losses))
+        j_poly.append(comb(4,j)*partial(spectrum,3-j))
+    assert a == [24032,19436,3450,148,1] and j_poly == [5119,2332,222,4,0]
+    # Endpoints are consecutive quarter-integers in this shared ordering.
+    for index,left in enumerate([-483,-170,-79,-41,-24,-13,-7]):
+        poly = j_poly if index%2 else a
+        def value(n):
+            return sum(c*Q(n,4)**j for j,c in enumerate(poly))
+        assert value(left)*value(left+1) < 0
+
+
 if __name__ == "__main__":
     check_poles()
+    check_higher_cap()
     print(f"Matched every exterior cell across {check_patterns()} physical patterns.")

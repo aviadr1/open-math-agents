@@ -4,7 +4,7 @@ The proposal asks whether, after observing upper bounds on some block counts, a 
 
 **Single-cap theorem.** For every strongly Rayleigh prior, [the moment representation and homogenization proof](SingleCapStronglyRayleigh.md) gives the full regression inequality for one arbitrary cap, with unrestricted query size and increasing test. Any number of the stability-preserving caps below can be eliminated first. The remaining general case has at least two blocks with caps strictly between one and full size.
 
-A [local cubic criterion](CapThreeSymbol.md) treats arbitrary determinantal cut ranks and any number of correlated reports supported on counts zero through three. Its four-site active example has no independent internal eigenmode.
+A [local cubic criterion](CapThreeSymbol.md) treats arbitrary determinantal cut ranks and any number of correlated reports supported on counts zero through three. Its four-site active example has no independent internal eigenmode. A [higher-count extension](HigherCountSymbols.md) covers any cap when the indicated internal moment matrices commute, including an explicit cap of four at cut rank five.
 
 ## 1. Arbitrary strongly Rayleigh laws and caps of zero, one, or full block size
 
