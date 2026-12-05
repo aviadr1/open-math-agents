@@ -2,7 +2,7 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
-[When several reports can fail on the same deal](PairedViolations.md) proves full stochastic regression for determinantal inputs when the graph of feasible simultaneous failures is a matching, with full exclusions at paired vertices. One rank-six family has twenty nonvacuous cap-two reports and ten pairs that can actually fail together.
+[When several reports can fail on the same deal](PairedViolations.md) proves full stochastic regression for determinantal inputs when the graph of feasible simultaneous failures is a matching, with full exclusions at paired vertices. One rank-six family has twenty nonvacuous cap-two reports and ten pairs that can actually fail together. For arbitrary strongly Rayleigh inputs, an [initial dependence bound](BaselineProbeDependence.md) proves the binary sign for initially independent probes.
 
 [Nested and crossing reports](LaminarReportOdds.md) characterize exactly which families of groups give a uniform bound on the posterior odds of two exterior cards. A local test using six adjacent count masses can also certify decreasing prediction for an exterior hand count.
 
