@@ -27,10 +27,12 @@ def verify(dim, seed, events):
     weights = [[0]*8 for _ in range(3)]
     groups = [set(range(i, i+3)) for i in (0, 3, 6, 9)]
     count_support = set()
+    bases = []
     for basis in combinations(range(len(vectors)), dim):
         mass = determinant([vectors[i] for i in basis])**2
         if not mass:
             continue
+        bases.append((frozenset(basis), mass))
         counts = tuple(len(g.intersection(basis)) for g in groups)
         count_support.add(counts)
         if max(counts[:2]) <= 2:
@@ -51,6 +53,31 @@ def verify(dim, seed, events):
         for lo, hi in combinations(range(3), 2):
             assert masses[lo]*sum(weights[hi]) >= masses[hi]*sum(weights[lo])
 
+    if dim == 6:
+        genuine = 0
+        for g, h in combinations(groups, 2):
+            outside = sorted(set(range(len(vectors))) - g - h)
+            for x, y in combinations(outside, 2):
+                cells = [0]*4
+                base = lost_g = lost_h = collision = 0
+                for basis, mass in bases:
+                    cell = int(x in basis) + 2*int(y in basis)
+                    vg, vh = g <= basis, h <= basis
+                    if not cell:
+                        base += mass
+                        lost_g += vg*mass
+                        lost_h += vh*mass
+                    if vg and vh:
+                        assert not cell
+                        collision += mass
+                    if not vg and not vh:
+                        cells[cell] += mass
+                a, b, c, d = cells
+                assert (a-collision)*d <= b*c
+                assert collision*base <= lost_g*lost_h
+                genuine += int(collision > 0 and min(cells) > 0)
+        assert genuine > 0
+
 
 if __name__ == '__main__':
     events = [{x for x in range(8) if mask & (1 << x)} for mask in range(256)]
@@ -59,4 +86,4 @@ if __name__ == '__main__':
     for dimension in (6, 7):
         for seed in range(4):
             verify(dimension, seed, increasing)
-    print("Verified 432 support-rank comparisons and 480 increasing-test comparisons.")
+    print("Verified 432 support-rank comparisons, 480 increasing-test comparisons and 504 six-mark collision bounds.")
