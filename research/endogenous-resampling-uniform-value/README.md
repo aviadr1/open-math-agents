@@ -40,3 +40,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Parity reports and an exact game value](ParityReports.md) give the corresponding obstruction in expectation: under a single reporting strategy the public posteriors stay apart on every history, in a game whose minimax value can be solved at all discounts.
 
 [Uniform value with unbounded times between redraws](UnboundedResetTimes.md) allows a uniformly integrable family of episode lengths when the successive public redraw labels have a strategy-independent transition matrix. The result includes a multichain class-value formula and explicit uniform guarantees in calendar time.
+
+[Controlled redraw labels](ControlledResetLabels.md) establishes discounted convergence with unbounded episode lengths and strategy-dependent transition supports, assuming each positive pure-plan successor probability is bounded away from zero. The proof approximates episode plans uniformly near discount one.
