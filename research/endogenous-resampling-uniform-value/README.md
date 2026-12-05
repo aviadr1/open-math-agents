@@ -56,3 +56,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Unilateral approximate steering](ApproximateSteering.md) proves a uniform value when either player can steer close to a common state without knowing whether steering succeeded. The theorem gives a finite-horizon approximation bound and covers a cross-player-dependent kernel with hidden erasures at every finite steering length.
 
 [Private preparation with multiple public classes](PrivatePreparation.md) proves discounted convergence under unilateral relative approximation to a reference private prior. A hidden parity example has cross-player marginal dependence, no action that exactly redraws the types, and arbitrary public transitions during ordinary play.
+
+[Finite lower and upper certificates](AdversarialBlockBounds.md) sandwich every prior and discount for arbitrary joint kernels. Their patient limits give nested bounds at dyadic block lengths and a uniform-value criterion for one public state.
