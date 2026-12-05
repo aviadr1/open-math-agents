@@ -8,6 +8,8 @@ The proposal asks whether, after observing upper bounds on some block counts, a 
 
 [Compressing a report to one full exclusion](CompletingReportSymbols.md) gives an exact polynomial test for a pair of softer caps. For two unrestricted four-site hands capped at two it bounds any upward change in an increasing test valued in $[0,1]$ by $1/17$. If each four-site hand has one independent site of any bias, the change is nonpositive.
 
+[Which reports can one full exclusion encode?](SingleExclusionRepresentation.md) reduces an arbitrary strongly Rayleigh auxiliary system to independent three-outcome choices. The resulting coefficient inequality rules out exact encoding of every unrestricted deeper cap. Its equality case gives an exact Bernoulli-noise threshold.
+
 **Single-cap theorem.** For every strongly Rayleigh prior, [the moment representation and homogenization proof](SingleCapStronglyRayleigh.md) gives the full regression inequality for one arbitrary cap, with unrestricted query size and increasing test. Any number of the stability-preserving caps below can be eliminated first. The remaining general case has at least two blocks with caps strictly between one and full size.
 
 [Distance from rank two](DistanceFromRankTwo.md) computes the local supporting margin for two capped counts. Its leading coefficient is one quarter of a weighted grid interaction variance. Straight perturbations can have quadratic, quartic or sextic margin, with exact examples of all three. The [complete-fiber theorem](FullFiberInteriority.md) characterizes interiority by matrix rank when every node of a complete-fiber rule carries positive mass. [Derivation of the curvature formula](CurvatureAtProductReports.md)
