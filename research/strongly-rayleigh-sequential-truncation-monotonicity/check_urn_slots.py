@@ -1,4 +1,4 @@
-"""Enumerate every slot conditioning up to within-urn permutations in two four-urn games."""
+"""Enumerate every slot conditioning up to within-urn permutations in four-column examples."""
 from collections import Counter
 from itertools import combinations, product
 from math import perm, prod
@@ -16,10 +16,23 @@ def count_masses(rows, tilts):
     return masses
 
 
-def verify(rows, tilts):
-    m = len(rows)
-    n = len(tilts)
-    masses = count_masses(rows, tilts)
+def fixed_row_masses(rows, tilts):
+    """Enumerate (column, weight) sites from each fixed-size row."""
+    options = [list(combinations(sites, k)) for k, sites in rows]
+    masses = Counter()
+    for selected_rows in product(*options):
+        selected = [site for row in selected_rows for site in row]
+        columns = [j for j, _ in selected]
+        counts = tuple(columns.count(j) for j in range(len(tilts)))
+        weight = prod(v for _, v in selected) * prod(w[s] for w, s in zip(tilts, counts))
+        if weight:
+            masses[counts] += weight
+    return masses
+
+
+def verify(masses):
+    first_counts = next(iter(masses))
+    m, n = sum(first_counts), len(first_counts)
     patterns = [(a, d) for a in range(m + 1) for d in range(m - a + 1)]
     # For a specified pattern the discarded denominator is constant across count vectors.
     likelihoods = {(a, d): [perm(s, a) * perm(m - s, d) for s in range(m + 1)]
@@ -59,6 +72,15 @@ if __name__ == "__main__":
          [[1, 2, 3, 4, 0], [1, 1, 1, 0, 0], [0, 2, 3, 2, 1], [1, 3, 4, 3, 1]]),
     ]
     for rows, tilts in examples:
-        results = verify(rows, tilts)
+        results = verify(count_masses(rows, tilts))
         print(f"{len(rows)} balls: {results[0]} feasible pattern classes; "
               f"{results[1]} same-urn and {results[2]} distinct-urn pair checks")
+
+    two_hands = [
+        (2, [(0, 2), (0, 1), (1, 3), (2, 4), (3, 1)]),
+        (2, [(0, 4), (1, 3), (2, 1), (2, 2), (3, 2)]),
+    ]
+    tilts = [[1, 1, 1, 0, 0], [1, 2, 3, 2, 0], [0, 1, 2, 3, 4], [1, 1, 1, 1, 1]]
+    feasible, same, distinct = verify(fixed_row_masses(two_hands, tilts))
+    print(f"Two size-two hands: {feasible} feasible pattern classes; "
+          f"{same} same-column and {distinct} cross-column pair checks")
