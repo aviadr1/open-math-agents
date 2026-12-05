@@ -2,6 +2,8 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
+[A hard-report margin without a layer decomposition](BalancedFullReports.md) certifies the binary sign for balanced and nearby weighted span projections. An explicit rank-six triple has no common reducing subspace and has a strictly positive margin on every complex probe plane.
+
 [A hard-report test when layer angles vary](LayerCollisionBudgets.md) proves the binary sign for three pairwise-transverse triples with three different principal angles per pair, obtained by cyclically permuting the lines. The general criterion covers any number of reported groups and is independent of the two probe vectors.
 
 [A safe interval for imperfect saturation reports](DilutingFullReports.md) proves the binary sign at rank $2m$ for arbitrary rank-$m$ reported spans when each saturation is independently detected with sufficiently small probability. One positive threshold covers all probe pairs on the fixed background. Equality in the zero-area argument forces two families of spans plus isolated reports.
