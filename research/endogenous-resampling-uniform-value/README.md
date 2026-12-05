@@ -12,6 +12,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Periodic private reinitialization](PeriodicPrivateReinitialization.md) gives a three-state game where resetting every $H$ stages changes the patient value by $2/15$ for every $H$, although all initial priors have the same uniform value in the original game. Its adversarial initialization bounds retain a strictly positive gap at every block length.
 
+[Word-length criterion for periodic priors](ResetPriorWordCriterion.md) determines exactly which redraw priors recover the ordinary value in the masked automaton family. The period limit always exists, even when the strongest available private test oscillates with word length.
+
 [Bounds on uniform security for arbitrary kernels](UniformAdversarialBlocks.md) uses each player's actual within-block observations to produce finite lower and upper guarantees at every public state. When an autonomous private chain adds a state-dependent stage reward, the width has an exact formula. The total-variation bound is attained at every block length, including in a public game with strategically controlled absorption.
 
 [Uniform strategies from fresh private signals](UniformSignalReduction.md) shows that each player can secure the patient limit with one strategy for all sufficiently long horizons at each tolerance. This holds for arbitrary public transitions and hidden stage rewards whenever both private signal comparison tests pass, including a positive-contraction example. The [discount-scale monitoring bound](MonitoringAtTheDiscountScale.md) isolates the unobserved transitions which can cause a uniform security deficit. A private-bit stopping game has exact uniform value $2/7$.
