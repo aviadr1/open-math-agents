@@ -44,3 +44,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Controlled redraw labels](ControlledResetLabels.md) establishes discounted convergence with unbounded episode lengths and strategy-dependent transition supports, assuming each positive pure-plan successor probability is bounded away from zero. The proof approximates episode plans uniformly near discount one.
 
 [Private type coupling without public redraws](PrivateTypeCoupling.md) proves the discounted and finite-average limits for factorized, action-controlled private kernels with a row contraction. The proof gives an explicit block approximation error, uniform over initial joint priors and allowing arbitrary public transitions.
+
+[A finite coupling criterion](LocalCouplingCriterion.md) extends the block proof to correlated kernels admitting locally implementable couplings with bounded expected total mismatches. It includes a correlated private-reset example and identifies a marginal-dependence obstruction to the method.
