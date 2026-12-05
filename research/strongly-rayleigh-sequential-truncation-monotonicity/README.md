@@ -80,3 +80,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Overlapping reports](OverlappingReports.md) extends the top-layer pair bound when the violations remain mutually exclusive. Without this condition, two cap-one reports sharing one site can cause an arbitrarily large positive odds ratio between exterior indicators at rank three.
 
 [Mutually exclusive cap violations](ExclusiveCaps.md) proves full increasing-test regression through rank five and in every rank when no two remaining thresholds can jointly overflow the mark budget. A two-dimensional determinant identity controls discarded mass in all four exterior cells. The first unresolved rank is six.
+
+[Support-based exclusivity](SupportExclusiveRegression.md) proves full regression at arbitrary total rank whenever simultaneous upper-cap violations are impossible in the actual support. Three matroid rank queries decide each pair. The proof uses M-convex support to remove the smoothing step from the two-indicator reduction.
