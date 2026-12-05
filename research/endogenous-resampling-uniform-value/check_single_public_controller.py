@@ -33,7 +33,16 @@ def verify():
     assert va == max(0, -1, (1+vb)/2)
     assert vb == min(0, 1, (va-1)/2)
     assert (va+vb)/2 == 0
-    assert 3 == 1+2  # one entrance step followed by at most two attempts in expectation
+    # For each possible move, exceptional cost plus expected successor
+    # potential is bounded by the current potential, even on a failed try.
+    potential = {"entry": 3, "A": 2, "B": 2, "win": 0, "lose": 0}
+    transitions = {"entry": [(1, ["A"]), (1, ["B"])],
+                   "A": [(0, ["A"]), (1, ["lose"]), (1, ["win", "B"])],
+                   "B": [(0, ["B"]), (1, ["win"]), (1, ["lose", "A"])]}
+    for state, moves in transitions.items():
+        for cost, outcomes in moves:
+            continuation = Q(sum(potential[t] for t in outcomes), len(outcomes))
+            assert cost + continuation <= potential[state]
     print("All four public policies verified; gains (1/4, 5/8), attempt budget 2; opposite-owner cyclic values (+1/3, -1/3).")
 
 
