@@ -90,3 +90,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Full six-mark regression for two complete-block reports](SixMarkFullReports.md) lifts the determinant pair inequality to arbitrary query sizes and increasing tests. A small external field on the query isolates its first positive count without requiring a determinantal representation after query symmetrization.
 
 [Arbitrary-rank determinantal regression](DeterminantalRegression.md) proves the full increasing-test conclusion after two disjoint complete-block exclusions. The proof uses the one-cap theorem to find a positively correlated exterior coordinate and a unitary query rotation to preserve the same test mean at two count levels.
+
+[Rank-two cross matrices](LowRankReport.md) allow two arbitrary count caps, including cap two on four-site groups of full internal rank. A single log-concave count likelihood preserves strong Rayleigh stability on the remaining sites when at most two kernel directions cross its cut. Three independent pairs show that this closure theorem is sharp.
