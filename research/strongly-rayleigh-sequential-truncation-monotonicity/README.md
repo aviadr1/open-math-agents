@@ -94,3 +94,7 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Rank-two cross matrices](LowRankReport.md) allow two arbitrary count caps, including cap two on four-site groups of full internal rank. A single log-concave count likelihood preserves strong Rayleigh stability on the remaining sites when at most two kernel directions cross its cut. Three independent pairs show that this closure theorem is sharp.
 
 [Sharp independent-count thresholds](IndependentCountNoise.md) give exact tests for upper caps when some of the counted sites are independent hidden bits. One fair bit suffices at cap two for any active group size. Every fixed finite cap eventually preserves exterior stability, and the sharp fair-bit thresholds through cap twelve are verified by exact root counting.
+
+[Independent report blocks](IndependentReportBlocks.md) admit arbitrarily many ordinary caps at arbitrary thresholds. Exterior pairs are negatively correlated at every cross rank. Cross rank at most two per report gives strong Rayleigh stability on the whole exterior, including when the report directions overlap there.
+
+The [conditioning construction](IndependentReportBlocks.md#removing-the-independence-assumption-at-cross-rank-two) removes independence between reports when each group's full cross matrix has rank at most two. It embeds the input in a larger determinantal law and keeps the auxiliary sites through the stability argument.
