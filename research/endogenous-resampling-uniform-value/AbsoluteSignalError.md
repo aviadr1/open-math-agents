@@ -1,0 +1,27 @@
+# An absolute signal error bound from the public transition law
+
+The [rare-tell example](RarePrivateTell.md) makes a vanishing absolute error in hidden rows worth a fixed patient payoff when an action can select an absorbing class. Here are two conditions on the public transition under which absolute error gives a horizon-independent estimate. The hidden actions and private memories remain unrestricted.
+
+Use the reference experiments and two unilateral comparisons of [Private signal reduction](PrivateSignalReduction.md), with rewards bounded by one. For each label, old pair and comparison direction, suppose the two probability tables on $(u_i,y_{-i})$ are at total variation distance at most $d$. For the reward tables assume the sum over cells of the largest absolute residual over action pairs is at most $e$. Fix the local decoder and auxiliary simulator used by these inequalities. In the special case of a fresh reference law $q_{s,a}$ on the original types, if $\mathrm{TV}(K(s,a,x),q_{s,a})\le d$, identity decoders and the original reward give $e\le2d$. One may average the rows at each public pair and take $d$ equal to the joint Dobrushin coefficient of the private kernel.
+
+**Theorem.** Compare actual and reference normalized values at any discount or finite horizon, using the specified initial private law and reward in both games at the first stage. Each of the following bounds holds uniformly over initial priors.
+* If the public transition is action-independent, the absolute value difference is at most $e+2d$. The public chain may have several closed classes.
+* If the total variation distance between any two public transition rows, allowing different states and actions, is at most $\alpha<1$, the difference is at most $e+2d/(1-\alpha)$. At discount $\gamma$ the post-transition bound sharpens to $e+2\gamma d/(1-\gamma\alpha)$.
+
+In particular, for action-independent public transitions the patient values of the hidden game lie within $4\rho$ of the computable fresh-reference limit when the private row coefficient is at most $\rho$. This includes a single public state with action-controlled hidden dynamics and different row supports. At positive $\rho$ the enclosure alone leaves convergence open. A sequence of finite reference comparisons with $e,d\to0$ under either public hypothesis proves a common limit for finite averages and discounts.
+
+## Proof
+
+Let $j_\gamma(z)$ be the finite reference discounted value after the initial stage, at label $z=(s_{\rm old},a_{\rm old},s)$. Define the continuation attached to the *actual* public action pair by
+$$M_\gamma(s,a)=\sum_{s'}T(s,a)(s')j_\gamma(s,a,s').$$
+For fixed $s$ the transition-only Bayesian matrix with these action payoffs has the ordinary public matrix value $\operatorname{val}_a M_\gamma(s,a)$, independently of the current private law. Either player can ignore its signal and use a public matrix security strategy. Adding a one-stage reward in $[-1,1]$ therefore gives
+$$|j_\gamma(z)-\gamma\operatorname{val}_a M_\gamma(s,a)|\le 1-\gamma.$$
+Thus two labels with the same current public state have values within $2(1-\gamma)$. This bound is valid even when their reference private laws are mutually singular.
+
+Under each unilateral comparison, fix any full pre-draw history and use a reference saddle prescription on the decoded signal. Its opponent induces an admissible simulated reference response. Passing both probability tables through their action rules cannot increase total variation. Hence the error in expected $M_\gamma(s,a)$ is at most $d\operatorname{osc}_a M_\gamma(s,a)$, where oscillation is maximum minus minimum. The expected immediate reward error is at most $e$ by the cell assumption. Telescope the two one-sided saddle inequalities with normalized discounted weights. This bounds the post-transition value error by
+$$e+\frac{\gamma d}{1-\gamma}\max_s\operatorname{osc}_a M_\gamma(s,a).$$
+The initial Bayesian stage has identical prior and immediate reward, so propagation of the subsequent error costs at most its discount factor.
+
+For action-independent $T$ compare the two possible continuations at a state by drawing the same next public state. The same-state label bound gives $\operatorname{osc}_a M_\gamma(s,a)\le2(1-\gamma)$. For the second claim put $O=\operatorname{osc}_{s,a}M_\gamma(s,a)$. All label values lie in an interval of length at most $2(1-\gamma)+\gamma O$ by the transition-only bound. Couple any two public transition rows maximally. On matched successor states use the same-state estimate, and on unmatched states use the global interval. This gives $O\le2(1-\gamma)+\alpha\gamma O$ and proves the discounted bound.
+
+For $k$ remaining stages use unnormalized reference values $U_k$ and continuations $M_k(s,a)=\sum_{s'}T(s,a)(s')U_k(s,a,s')$, with $U_0=M_0=0$. The corresponding inequalities are $|U_k(z)-\operatorname{val}_a M_{k-1}(s,a)|\le1$ and same-state span at most two. Under the second public hypothesis $O_k=\operatorname{osc}_{s,a}M_k(s,a)\le2+\alpha O_{k-1}$. Under the first the within-state action span of $M_k$ is at most two for each $k$. Each unnormalized stage costs at most $e+d\max_s\operatorname{osc}_a M_{k-1}(s,a)$, so summing and dividing by the horizon yields the claimed bounds. Finite stochastic-game asymptotics gives the common reference limit as in the exact signal theorem. [Bewley and Kohlberg](https://doi.org/10.1287/moor.1.3.197)
