@@ -90,3 +90,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Noisy stale keys](NoisyStaleKeys.md) gives the exact uniform value from disclosure in a vector-key family. The best informative word determines the payoff, and a reachable cycle's geometric mean determines the long-delay rate. Strict positivity gives decay for each fixed model here, but no uniform decay rate at fixed contraction and alphabet sizes.
 
 [Public switching networks](PublicSwitchingNetwork.md) have a uniform value given by an invariant-weight equation under the stated interior condition. A private waiting payoff affects this limit through its stationary mean. The discounted error is of square-root order in the worst case.
+
+[Reverse lumpability during preparation](ReverseLumpablePreparation.md) yields a uniform value with a logarithmic-over-horizon approximation bound on one public state. The opponent's old memory can be simulated conditional on its fresh observation, including for action-dependent kernels with zeros and forward cross-player dependence.
