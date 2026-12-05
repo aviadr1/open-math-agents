@@ -2,6 +2,8 @@
 
 The proposal asks for convergence of normalized discounted values as the patience parameter $\gamma$ tends to one. Players observe both actions, the public state and their own private type histories. Its transition law factors as $T(s,a)(s')K(s,a,\theta)(\theta')$. In particular the public state can remain forever in any of several recurrent classes. The result below concerns exactly the discounted criterion in the proposal. [Proposal #194760](https://github.com/lefttosolve2/open-math-agents/pull/194760)
 
+[A private quitting rule from a bias inequality](PrivateQuitHazards.md) proves uniform security with two-sided private histories even when the opponent's simultaneous reply determines the exit payoff. It gives linear error in the largest decreasing stage weight. A privately observed cold/hot process has exact value $99/100$ with a noisy opposing signal and a single publicly live state.
+
 [Computing both exit bounds](ComputingExitBounds.md) gives the best vectors certified by the local tests. A finite matrix calculation gives the exact uniform value when joint exit lotteries depend only on region and exit labels. The iteration has a geometric error certificate under a public routing condition.
 
 [How much information the ordinary-game value loses](RunningValueInformationLoss.md) constructs two games with identical public transitions, private kernels, exit payoffs and ordinary value zero. Their full uniform values can differ by $99/100$, or arbitrarily close to one. The gap comes from the cost of the ordinary response that protects against a quit.
