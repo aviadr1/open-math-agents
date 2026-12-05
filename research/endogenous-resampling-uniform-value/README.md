@@ -64,3 +64,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [A rare private tell](RarePrivateTell.md) gives the exact discounted value of a stopping game. A hidden kernel and its row average differ by arbitrarily little in total variation and agree after two steps, yet their patient values stay a fixed distance apart.
 
 [Uniform play with a rare private tell](UniformRareTell.md) gives a horizon-independent stopping strategy, the exact finite-horizon recursion and its crossover profile. At fixed accuracy, matching bounds show that the required number of stages grows as the reciprocal of tell frequency.
+
+[A finite signal comparison](PrivateSignalReduction.md) gives a linear certificate for exact reduction to a finite public game at every discount and finite horizon. It permits payoff-relevant discarded signals and cross-player marginal dependence. An approximate reward certificate also gives an error bound uniform in the horizon.
