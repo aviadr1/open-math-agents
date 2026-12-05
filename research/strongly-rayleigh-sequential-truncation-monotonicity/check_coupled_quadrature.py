@@ -70,18 +70,12 @@ def power_error(x, radius, degree):
     return degree * (abs(x)+radius)**(degree-1)*radius
 
 
-def check():
-    A, B = pencil()
-    assert min(A.values()) > 0 and sum(B[i, j] for i, j in product(range(3), repeat=2)) == 0
+def verify_nodes(A, B, locations):
+    """Certify a full-rank positive 15-node rule at the indicated real fibers."""
     assert B[2, 2] != 0
-    # z=n/15, w bracketed in [k/1000,(k+1)/1000].
-    locations = [(-47,-3562), (-35,-2462), (-34,948), (-32,603), (-31,-2617),
-                 (-19,3223), (-15,-798), (-15,831), (10,-2040), (11,964),
-                 (13,-1234), (13,839), (14,-2118), (17,-2168), (19,-1333)]
     nodes = []
     signs = []
-    for numerator, start in locations:
-        z = Q(numerator, 15)
+    for z, start in locations:
         w, rad = bracket(specialize(B, z), start)
         coeffs = specialize(A, z)
         av = evaluate(coeffs, w)
@@ -98,6 +92,17 @@ def check():
     coeffs = [sum(a for a, (i, j) in zip(row, basis) if i < 3 and j < 3) for row in inv]
     err = max(map(abs, coeffs))*kappa/(1-kappa)
     assert all(w*sign > err for w, sign in zip(coeffs, signs))
+
+
+def check():
+    A, B = pencil()
+    assert min(A.values()) > 0 and sum(B[i, j] for i, j in product(range(3), repeat=2)) == 0
+    assert B[2, 2] != 0
+    # z=n/15, w bracketed in [k/1000,(k+1)/1000].
+    locations = [(-47,-3562), (-35,-2462), (-34,948), (-32,603), (-31,-2617),
+                 (-19,3223), (-15,-798), (-15,831), (10,-2040), (11,964),
+                 (13,-1234), (13,839), (14,-2118), (17,-2168), (19,-1333)]
+    verify_nodes(A, B, [(Q(n, 15), start) for n, start in locations])
     print('15 algebraic nodes, all masses strictly positive; inverse perturbation < 10^-12')
     print('15 independent moment equations; the centered zero-curve equation implies the 16th')
 
