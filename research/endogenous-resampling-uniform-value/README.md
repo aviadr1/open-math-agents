@@ -58,3 +58,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Private preparation with multiple public classes](PrivatePreparation.md) proves discounted convergence under unilateral relative approximation to a reference private prior. A hidden parity example has cross-player marginal dependence, no action that exactly redraws the types, and arbitrary public transitions during ordinary play.
 
 [Finite lower and upper certificates](AdversarialBlockBounds.md) sandwich every prior and discount for arbitrary joint kernels. Their patient limits give nested bounds at dyadic block lengths and a uniform-value criterion for one public state.
+
+[Small contraction with common support](SmallContractionBound.md) bounds all discounted accumulation values by an explicit neighborhood of a finite fresh-type game's value. It applies without steering or marginal locality and distinguishes a small positive bound from a proof of convergence.
