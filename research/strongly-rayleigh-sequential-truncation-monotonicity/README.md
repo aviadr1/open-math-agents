@@ -10,6 +10,8 @@ The proposal asks whether, after observing upper bounds on some block counts, a 
 
 [The exact all-field empty-mass threshold](ExteriorEmptyMassThreshold.md) gives a convex quadratic test for regression with two spare holes. The [sharp universal stability repair](SharpStableEmptyDamping.md) keeps every nonempty mass and multiplies the empty mass by $(d+2)/(2(d+1))$, where $d$ is the largest mandatory count. A family of admissible single reports attains this bound at every $d$.
 
+[The largest possible upward prediction shift](TwoHoleRegressionDefect.md) is determined by two-site odds. For rational two-hole laws this worst shift has [algebraic degree at most four](AlgebraicRegressionDefect.md), and four sites attain the bound.
+
 [Differentiating mandatory hole counts](ResidualHoleRegression.md) gives a strongly Rayleigh comparison for any number of disjoint upper caps. With two spare holes all correction is confined to the empty exterior configuration. A scalar threshold then tests all query sets and increasing exterior tests for each prior.
 
 [Coupling all query levels at once](SimultaneousQueryCouplings.md) shows that after two four-site caps at two, the exterior configurations at any $r$ supported levels can be drawn together with probability at least $8r/(9r-1)$ of a nested path. Each additional query mark then costs at most one exterior deletion. The guarantee follows from a sharp transfer inequality for marginal density ranges.
