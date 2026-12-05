@@ -49,7 +49,7 @@ def check(seed, bridges, aligned=False):
     accumulated = [sum(w for bit,w in enumerate(direct) if bit & mask == bit)
                    for mask in range(4)]
     assert values == accumulated
-    if bridges == 1 or aligned:
+    if bridges <= 2 or aligned:
         a,b,c,d = direct
         assert min(direct) > 0 and b*c >= a*d
 
@@ -59,4 +59,4 @@ if __name__ == '__main__':
         for bridges in (1, 2, 3):
             check(seed, bridges)
             check(seed, bridges, aligned=True)
-    print("Verified 144 determinant evaluations and 24 positive-collision odds checks.")
+    print("Verified 144 determinant evaluations and 30 positive-collision odds checks.")

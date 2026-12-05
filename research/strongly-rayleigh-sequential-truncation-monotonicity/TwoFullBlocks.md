@@ -1,8 +1,8 @@
 # Two full-block violations in a determinantal basis measure
 
 **Theorem.** In dimension $2m$ let two disjoint reported groups $G,H$ each consist of $m$ columns of a complex determinant basis measure (basis weights are squared absolute determinants). Condition on at most $m-1$ selected sites in each group. Take any two exterior test sites. Form $S$ from the outer products of all columns except the two test sites, including unused columns. If the combined reported columns form a basis and
-$$\operatorname{rank}(G^*S^{-1}H)\le1,$$
-then the two test indicators have nonpositive conditional covariance. Here $G,H$ also denote the matrices of their columns and any external site weights are absorbed into the columns. If the reported columns together are dependent, the same covariance conclusion follows from [exclusive violations](ExclusiveCaps.md). At $m=3$ this gives a case of the six-mark question with a positive collision probability and a nonzero interaction between the reported spaces. The result is a two-indicator theorem at the specified pair and background.
+$$\operatorname{rank}(G^*S^{-1}H)\le2,$$
+then the two test indicators have nonpositive conditional covariance. Here $G,H$ also denote the matrices of their columns and any external site weights are absorbed into the columns. If the reported columns together are dependent, the same covariance conclusion follows from [exclusive violations](ExclusiveCaps.md). At $m=3$ this gives a case of the six-mark question with a positive collision probability and up to two independent interactions between the reported spaces. The result is a two-indicator theorem at the specified pair and background.
 
 ## Removing the two full events
 
@@ -15,7 +15,7 @@ $$a=1-p-q+pqD,\qquad u^*Tu,\qquad v^*Tv,\qquad
 \langle w,Bw\rangle,$$
 where $w=u\wedge v$, $T=I-pP-qQ$, and $B=I-p\bigwedge^2 P-q\bigwedge^2 Q$. The difference of the two cell cross products is $|u^*Tv|^2+\langle w,Kw\rangle$ for
 $$K=\bigwedge^2 T-aB.$$
-These identities hold at arbitrary principal angles. We prove $K\succeq0$ when at most one principal cosine is nonzero.
+These identities hold at arbitrary principal angles. When at most one principal cosine is nonzero we prove $K\succeq0$. With two, the required nonnegativity on decomposable wedges follows by an additional reduction below.
 
 ## Two-dimensional blocks
 
@@ -33,7 +33,15 @@ $$(1-p)\langle b,(I-pP_i)^{-1}b\rangle
 =1-p+pc_i^2=1-pd_i\le1-pD.$$
 The endpoint $p=1$ follows by continuity of the matrix expression. The $Q_j$ line gives the same inequality with $p,P$ and $q,Q$ exchanged. This proves positivity on every sector and the claimed odds inequality.
 
-**Where the general case remains.** When two principal cosines are nonzero, their four-dimensional product sector no longer splits into the two lines used above. The exact cross-product identity still applies; only its sign on decomposable wedges is needed for the original question. Larger reported groups may violate a cap of two without being completely selected and have different loss operators.
+## Removing orthogonal directions and the two-direction theorem
+
+Let $r$ be the number of nonzero principal cosines. If $r>0$, set $L$ equal to the sum of their $r$ principal planes. All product sectors involving an inactive plane have the nonnegative operator proved above, and all within-plane lines are nonnegative. It remains to control $K$ on $\bigwedge^2 L$. The projection of a decomposable vector $u\wedge v$ onto this space is $(\Pi_Lu)\wedge(\Pi_L v)$, still decomposable. Inactive angles have $d_j=1$, so $D$ is unchanged by their removal.
+
+There is a **physical determinant model in dimension $2r$** giving exactly the same $p,q,D$ and the same restrictions of $P,Q$. To construct it, compress $UU^*$ and $VV^*$ to $L$. They have ranges equal to the two active reported spans, each of dimension $r$, and their sum is at most the identity by whitening. The product of the positive eigenvalues of the first compression is at least $p$: in an orthonormal basis of the original reported span extending its active subspace, the full determinant is $p$. Hadamard–Fischer bounds it by the product of the principal determinants on active and inactive directions, and the inactive determinant is at most one. Apply the same reasoning to $q$. Scale down each compressed matrix independently until its positive eigenvalue product is exactly $p$ or $q$. Realize each as $r$ rank-one columns. Their sum remains at most the identity, so fill the remainder with unused columns from its spectral decomposition. This yields a whitened $2r$-dimensional model with two complete $r$-column events and the asserted data.
+
+If the smaller model satisfies the odds inequality for arbitrary exterior vectors, its $K$ is nonnegative on every decomposable wedge. Indeed, on any two-plane diagonalize the compression of $T$ in an orthonormal basis. In that basis the extra square $|u^*Tv|^2$ vanishes and the unit wedge spans the plane's exterior square. The asserted sign now follows for every multiple of that wedge. Together with the inactive sector estimates this transfers the smaller-model conclusion back to dimension $2m$.
+
+For $r=2$ the smaller problem has two groups of size two with caps of one. Each cap can be eliminated preserving stability by the [signal elimination lemma](SignalElimination.md). Concretely, on a symmetrized two-site block the specialization of its polarized variables at zero and two keeps the degree-zero and degree-one count coefficients unchanged and kills degree two. Thus the remaining exterior pair has the required odds inequality for every choice of vectors. This proves the two-direction theorem. In particular any strict two-indicator reversal for two complete triples in dimension six requires **all three principal cosines to be positive**. The unrestricted rank-six problem also permits groups larger than three.
 
 **A rank-six example.** Use the six coordinate columns in two triples. Add the unused column $e_1+e_4$ and positive-weight unused coordinate columns. The cross block of $S^{-1}$ has rank one and is nonzero. The six reported columns themselves form a basis and can be jointly selected. The theorem permits arbitrary two additional exterior test vectors. More generally, if in coordinates making the two groups the two coordinate subspaces the background Gram has cross block of rank at most one, the same bound holds for its inverse by the block inverse formula.
 
@@ -47,4 +55,4 @@ The first two determinants vanish since $e$ and $f$ are unit eigenvectors of the
 $$-\det(P_E-Q_E)=\frac{(1-\|Qe\|^2)(1-\|Pf\|^2)}{1-|\langle e,f\rangle|^2}\ge D.$$
 For the inequality take the joint Gram matrix of orthonormal bases for $\operatorname{ran}P,\operatorname{ran}Q$ beginning with $e,f$. Its determinant is $D$ by the principal cosines. The principal minor on all vectors in $\operatorname{ran}Q$ together with $e$ is $1-\|Qe\|^2$, and the reversed minor is $1-\|Pf\|^2$. The Hadamard–Fischer inequality says their product is at least the determinant on their union times the determinant on their intersection, the two vectors $e,f$. This proves the display. Thus $\det T_E-aC\ge pqD(1-C)\ge0$, and the Gram identity on $E$ completes the proof.
 
-[Exact basis enumeration](check_full_blocks.py) verifies the four evaluations of the inclusion-exclusion determinant on 36 rank-six instances, each with a genuine collision, and checks the odds sign in 24 instances covered by the two sufficient conditions.
+[Exact basis enumeration](check_full_blocks.py) verifies the four evaluations of the inclusion-exclusion determinant on 36 rank-six instances, each with a genuine collision, and checks the odds sign in 30 instances covered by the two sufficient conditions.
