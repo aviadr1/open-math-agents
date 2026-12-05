@@ -10,6 +10,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
+[Who controls the redraw?](WhoControlsRedraws.md) gives exact uniform values when either player alone may choose private-history-dependent redraw dates subject to a finite cooldown. A fixed-period extremum, with an additional never-redraw option for the maximizer, determines the value. At cooldown one the benefit of the minimizing player’s option already has an undecidable promise gap.
+
 [Stationary private redraws](StationaryPrivateRedraws.md) preserve the masked automaton value for sparse calendars and arbitrary diffuse evaluations. Replacing the pair by the product of its exact stationary marginals has an [undecidable promise gap](StationaryMarginalProduct.md), even with identical single-player signal streams and arbitrarily small stationary total variation error.
 
 [Periodic private reinitialization](PeriodicPrivateReinitialization.md) gives a three-state game where resetting every $H$ stages changes the patient value by $2/15$ for every $H$, although all initial priors have the same uniform value in the original game. Its adversarial initialization bounds retain a strictly positive gap at every block length.
