@@ -17,3 +17,5 @@ $$ -\frac{p}{2+(1-p)\sum_{j\ge1}p^j/(1-2^{-j})}. $$
 All its nonzero tests are active since their strength is at least $1/2$ and the root magnitude is at most $1/3$. This value is strictly below the actual value at both choices of $p$. Moreover arbitrary private words do not forget the initial state even for predicting one test: along an all-$G$ word, pure off and hot have test scores zero and one at every length. The pure-start interval and the uniform word-forgetting test both leave this example undecided.
 
 [Exact rational window values and independent enumeration](check_unilateral_histories.py)
+
+[A rational subfamily with provably irrational values](LambertHistoryValues.md)

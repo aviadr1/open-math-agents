@@ -37,3 +37,5 @@ On the coupled perpetual public path write $S_t=\sum_{u<t}r_{s_\infty(h_u)}(l)$.
 **Effectiveness.** On rational input each suffix has finitely many internal words, and its root is computed exactly, for example by enumerating the finite recurrent-class roots. There is no algorithm that returns a sufficiently large $K$ for a fixed error $1/30$ on every input, even with one public self-loop and a prescribed physical mixing bound. Otherwise evaluating $l_K$ would contradict the [fixed-gap automaton reduction](AutomatonValue.md). A decreasing sequence of upper bounds coexists with this impossibility; the theorem does not assert that a finite *two-sided* interval always closes.
 
 [Worked stochastic example](UnilateralHistoryExample.md)
+
+[Removing the communication assumption](MultichainUnilateralControl.md) · [Allowing control to switch between regions](RegionalPublicControllers.md)

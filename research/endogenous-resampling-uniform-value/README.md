@@ -10,6 +10,12 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
+[Two-sided public control in a single recurrent region](OrderedTwoSidedHistories.md) gives a public saddle when attainable test strength is ordered along public histories and the selected chance kernel is monotone. With rational data and active choices for both seats the uniform value can be $-1/(6+2L_2)$, where $L_2$ is the Erdős–Borwein constant.
+
+[State-dependent values on arbitrary unilateral public graphs](MultichainUnilateralControl.md) reduce to a public commitment decision between recurrent regions. [Different regions may assign control to different seats](RegionalPublicControllers.md); the computation then proceeds in reverse order of reachability.
+
+[An irrational value from rational private tests](LambertHistoryValues.md) expresses an iid-public game in terms of the Erdős–Borwein constant and rules out any exact finite rational fresh-test representation.
+
 [Unilateral public control with unbounded private word memory](UnilateralPublicHistories.md) gives a uniform value on every communicating live graph for either owner of the public controls. The value is the decreasing limit of computable attainable-test bounds. A [three-state private example](UnilateralHistoryExample.md) has a strictly positive limiting gap in the earlier two-sided certificate.
 
 [Deciding which private information must be forgotten](ObservableWordForgetting.md) gives a finite decision procedure for uniform decay of terminal test predictions. A positive decision yields an explicit geometric rate for the game's security bounds, even with perfectly distinguishable hidden classes.
