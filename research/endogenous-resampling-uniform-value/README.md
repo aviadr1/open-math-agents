@@ -68,3 +68,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [A finite signal comparison](PrivateSignalReduction.md) gives a linear certificate for exact reduction to a finite public game at every discount and finite horizon. It permits payoff-relevant discarded signals and cross-player marginal dependence. An approximate reward certificate also gives an error bound uniform in the horizon.
 
 [Absolute signal approximation](AbsoluteSignalError.md) bounds all horizons from absolute private-signal errors when public transitions are exogenous, their rows mix uniformly, or one player controls the public transition at each state. With exogenous public states, arbitrary action-controlled hidden rows of coefficient $\rho$ give error at most $4\rho$ from a fresh-type game even with different supports.
+
+[Arbitrary errors on transient labels](TransientSignalErrors.md) allows unrestricted private information and simultaneous public control on exceptional labels. A public linear program gives the visit budget $H$ and a finite-horizon error of at most $2H/n$; exact comparison elsewhere gives the same patient limit.
