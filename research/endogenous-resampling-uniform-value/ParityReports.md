@@ -17,3 +17,5 @@ $$v_\gamma(p)=-\frac12-|p-1/2|\frac{1-\gamma}{1-\gamma\rho}.$$
 It converges uniformly in the initial prior to $-1/2$. This identifies a distinction relevant to the open problem: a bound on expected filtering error over *all* strategy profiles can fail even in a game where the equilibrium value loses its dependence on the prior at an explicit rate.
 
 The observation mechanism is related to classical parity counterexamples in nonlinear filtering. Here the parity is transmitted by an admissible history-dependent action and the stage game puts a value on guessing the hidden bit. [Rebeschini and van Handel, Example 2.1](https://doi.org/10.1214/EJP.v20-3281)
+
+[Finite check](check_parity_reports.py) enumerates the controlled bit process under a receiver that responds to past public actions. It checks both posterior formulas on all reached histories through eight stages for two rational priors, then checks the optimal guessing probabilities under the constant report.
