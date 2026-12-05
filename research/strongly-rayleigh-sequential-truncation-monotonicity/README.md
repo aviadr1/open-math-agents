@@ -98,3 +98,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Independent report blocks](IndependentReportBlocks.md) admit arbitrarily many ordinary caps at arbitrary thresholds. Exterior pairs are negatively correlated at every cross rank. Cross rank at most two per report gives strong Rayleigh stability on the whole exterior, including when the report directions overlap there.
 
 The [conditioning construction](IndependentReportBlocks.md#removing-the-independence-assumption-at-cross-rank-two) removes independence between reports when each group's full cross matrix has rank at most two. It embeds the input in a larger determinantal law and keeps the auxiliary sites through the stability argument.
+
+[Arbitrary-rank cap-two criterion](CapTwoSpectrum.md) tests the inactive part of the local odds matrix and its coupling to the active directions. It gives a sharp guarantee over exterior realizations and composes across arbitrarily many correlated groups. [Cubic moment criterion](RankThreeReport.md) treats general count likelihoods across three directions, including cases with no independent hidden sites.
