@@ -13,3 +13,5 @@ Summing over $j$ and evaluating the geometric series gives the displayed formula
 For a rational approximation replace $J$ by $\min(J,k)$ for $k\ge1$. The value-magnitude error is at most $p^{k+2}/[2(q^k-1)]$ by the reciprocal-strength tail estimate. These special instances have an explicit rate despite the general computational obstruction.
 
 [Exact word and interval checks](check_unilateral_histories.py)
+
+[Memory lower and upper bounds for sender security in the iid case](ExactSenderMemory.md)
