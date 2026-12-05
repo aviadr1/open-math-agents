@@ -66,3 +66,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Fixed-size rows with crossing count reports](FixedRowSamples.md) extends the competing-urn result to a product of externally weighted fixed-rank samples. The row partition and the reported groups can overlap arbitrarily. The proof compares orientations of a bipartite multigraph with prescribed balanced degrees at the row vertices.
 
 [Network terminal counts](NetworkTerminalCounts.md) gives a short urn representation for weighted unit-capacity flows with arbitrary internal balance intervals. It proves conditional regression for the set of items occupied by a weighted matching that covers its left vertices, even with multiple coarse reports on item groups.
+
+[Which signals preserve inference](ReportLikelihoods.md) characterizes the count likelihoods that preserve negative association for every independent allocation. It gives a two-random-ball necessity witness, a conditional bluff-posterior cutoff and a four-card monotone-pass example in which holding a mark lowers the posterior chance of a bluff.
