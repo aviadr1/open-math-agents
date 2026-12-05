@@ -33,3 +33,5 @@ $$ -\frac{\sum_{k:\,h_k>0} W_k s_k h_k}{\sum_k W_k[\lambda+(1-\lambda)h_k]}. $$
 The denominator telescopes to $1-\gamma^H\prod_k(1-h_k)$, including when a sender changes strategy across cycles. For $f>0$, $\lambda H\to0$, so $W_k=1+o(1)$ uniformly, and $h_s/\lambda\to1/(2s)$. Using the late hazard gives the first branch; omitting it gives the second. The receiver can use the better bound.
 
 When $f=0$ the receiver can use strength $e$ everywhere: at a block start degrade the guaranteed boundary test from $b$ to $e$ and accept it with probability $h_e$; at every later position accept ordinary tests as in the late schedule. The constant hazard identity gives $v(e)$ exactly as an upper bound. This completes the joint-limit proof. It describes a family with an existing original uniform value; the full resampling conjecture remains open.
+
+[Linear program and exact plateau boundary at finite discount](ResetPeriodLinearProgram.md)
