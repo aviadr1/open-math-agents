@@ -56,3 +56,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Reduction to two exterior indicators](TwoIndicatorReduction.md) shows that the universal problem with at most $r$ caps is equivalent to testing the sign of a single two-by-two odds determinant after rectangular coefficient summation. The first open case needs just two count variables and two affine indicator variables.
 
 [The homogeneous two-cap theorem](HomogeneousRectangle.md) proves the rectangular odds inequality in every fixed total degree. A two-cap witness must mix degrees after all unused sites have been marginalized.
+
+[Rectangle certificates for diagonal pencils](DiagonalPencilRectangles.md) cover mixed degrees and any number of caps when the constant and count matrices can be simultaneously diagonalized by congruence. A two-cap determinantal witness with invertible aggregate matrix must fail the stated commutation test.
