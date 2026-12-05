@@ -54,3 +54,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Ergodic games of redraw labels](ErgodicResetLabels.md) give a uniform calendar-time value under uniformly integrable episode lengths and controlled successor labels when the transition-only label game has only constant harmonic vectors. The proof combines the recession-operator criterion with a stopped-game bias and handles disjoint successor supports.
 
 [Unilateral approximate steering](ApproximateSteering.md) proves a uniform value when either player can steer close to a common state without knowing whether steering succeeded. The theorem gives a finite-horizon approximation bound and covers a cross-player-dependent kernel with hidden erasures at every finite steering length.
+
+[Private preparation with multiple public classes](PrivatePreparation.md) proves discounted convergence under unilateral relative approximation to a reference private prior. A hidden parity example has cross-player marginal dependence, no action that exactly redraws the types, and arbitrary public transitions during ordinary play.
