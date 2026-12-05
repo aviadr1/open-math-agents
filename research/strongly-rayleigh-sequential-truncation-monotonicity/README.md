@@ -2,6 +2,8 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
+[Removing tight reports at the highest query count](TightReadoutsAtQueryMaximum.md) uses a matroid rank formula to remove an entire collection of lower quotas. For three nonempty reports, any drop in the maximum query count suffices for the top-step regression inequality. A rank allowance of one extra mark gives an exact stability-preserving elimination.
+
 [Optimal approximation by two jointly designed readouts](SharpJointReadoutDistortion.md) settles the multiplier distortion at $9/8$ for two four-site caps at two and gives the exact answer for every pair of hand sizes at least three. If one hand uses both available readouts to achieve its maximum rank drop, the other hand has a strongly Rayleigh law on that boundary slice.
 
 [Three reported triples under every exterior field](AllExteriorFieldsAtSixMarks.md) gives an open family of rank-six complex determinantal priors with all three pair collisions. An exact polynomial certificate covers all simultaneous exterior reweightings, every query and every increasing test. Splitting exterior directions preserves the result.
