@@ -38,3 +38,5 @@ Take a single public state, player 1's types $u,v,f$, and one type for player 2.
 Thus a bound tending to zero uniformly over positive-probability public histories cannot follow from row contraction alone. The separating histories become rare. Both discounted values in this example are zero, so it leaves open a proof using *expected* forgetting or bounds on the effect of posterior differences on payoffs.
 
 [Parity reports and an exact game value](ParityReports.md) give the corresponding obstruction in expectation: under a single reporting strategy the public posteriors stay apart on every history, in a game whose minimax value can be solved at all discounts.
+
+[Uniform value with unbounded times between redraws](UnboundedResetTimes.md) allows a uniformly integrable family of episode lengths when the successive public redraw labels have a strategy-independent transition matrix. The result includes a multichain class-value formula and explicit uniform guarantees in calendar time.
