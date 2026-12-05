@@ -76,3 +76,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Finite witnesses at bounded rank](BoundedRankReduction.md) keeps the rank bound throughout the reduction to two indicators. The rank-four, two-cap case reduces to a 41-coefficient real-algebraic decision problem with both caps equal to two, or at most ten active binary sites.
 
 [Top two count layers](TopTwoLayers.md) proves full regression at rank at most four for any number of disjoint upper caps, and at rank $D$ for thresholds at least $D-2$. The written proof aligns separate single-group determinant representations and controls their summed adjugates. It resolves the previously identified rank-four two-cap feasibility target.
+
+[Overlapping reports](OverlappingReports.md) extends the top-layer pair bound when the violations remain mutually exclusive. Without this condition, two cap-one reports sharing one site can cause an arbitrarily large positive odds ratio between exterior indicators at rank three.
