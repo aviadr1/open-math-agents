@@ -10,6 +10,12 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
+[Finite-history value certificates](FiniteHistoryRedrawCertificate.md) give computable upper and lower uniform security for masked stopping games on arbitrary stochastic public arenas. They close geometrically under conditional letter contraction, even if private redraw timing is strategic and public refreshes can be avoided forever.
+
+[Stochastic public control of private redraws](StochasticRedrawTransfers.md) gives exact uniform values with multiple recurrent classes, strategic control by both seats, and bounded gaps between redraws. A [rational solver](fresh_test_arena.py) evaluates the resulting fresh-test arena through class stationary laws and hitting probabilities.
+
+[Exact reduction to a public mean-payoff arena](MeanPayoffRedrawArena.md) handles two-sided public control with privately chosen actions and bounded gaps between redraws. With fresh tests on every edge the threshold problems are polynomial-time equivalent. [Optimal timing at fixed mean test bias](TestTimingBudget.md) gives sharp schedules for both seats.
+
 [Who controls the redraw?](WhoControlsRedraws.md) gives exact uniform values when either player alone may choose private-history-dependent redraw dates subject to a finite cooldown. A fixed-period extremum, with an additional never-redraw option for the maximizer, determines the value. At cooldown one the benefit of the minimizing player’s option already has an undecidable promise gap.
 
 [Stationary private redraws](StationaryPrivateRedraws.md) preserve the masked automaton value for sparse calendars and arbitrary diffuse evaluations. Replacing the pair by the product of its exact stationary marginals has an [undecidable promise gap](StationaryMarginalProduct.md), even with identical single-player signal streams and arbitrarily small stationary total variation error.
