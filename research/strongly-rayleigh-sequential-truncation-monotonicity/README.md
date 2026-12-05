@@ -4,6 +4,8 @@ The proposal asks whether, after observing upper bounds on some block counts, a 
 
 **Single-cap theorem.** For every strongly Rayleigh prior, [the moment representation and homogenization proof](SingleCapStronglyRayleigh.md) gives the full regression inequality for one arbitrary cap, with unrestricted query size and increasing test. Any number of the stability-preserving caps below can be eliminated first. The remaining general case has at least two blocks with caps strictly between one and full size.
 
+[Distance from rank two](DistanceFromRankTwo.md) computes the local supporting margin for two capped counts. Its leading coefficient is one quarter of a weighted grid interaction variance. Straight perturbations can have quadratic, quartic or sextic margin, with exact examples of all three. The [complete-fiber theorem](FullFiberInteriority.md) characterizes interiority by matrix rank when every node of a complete-fiber rule carries positive mass. [Derivation of the curvature formula](CurvatureAtProductReports.md)
+
 [An exact semidefinite test](TwoCountSemidefiniteTest.md) decides quadrature existence for each admissible two-count pencil by one linear matrix inequality of size $d(h+1)$. The symmetric two-triple pencil has a rational positive definite 12-by-12 certificate. A nonrectangular report exercises the opposite, strict-separation certificate.
 
 [Bounds on the total number of nodes](NodeBoundsOnTwoCountCurves.md) show that a safe two-count pencil of capacities $d,h$ has a positive rule on at most $dh+1$ nodes, including when its zero curve is reducible. Full-count exclusions can force a unique rule on $dh$ nodes. For two triples the worst-case minimum is nine or ten.
