@@ -43,4 +43,47 @@ theorem diagonal_discount {s : ℝ} (hs : 0 < s) :
   have hu : (1-s^2)*(s/(1+s))+s^2 = s := by field_simp; ring
   rw [hu]
 
+/-- Equalizing public strategies when mutual continuation moves to a
+different live state of value z.  Each omitted pure-action payoff is v
+directly from the corresponding coordinate of the mix. -/
+theorem switching_equalizers {x z v : ℝ} (hx : 0 < x) (hv : 0 < v)
+    (half : v < 1/2) (small : z < x) (eqn : v*(1+2*x-z) = x) :
+    (0 < 1-2*v ∧ 0 < v/x ∧ 0 < v*(1-z/x)) ∧
+    (v+v+(1-2*v) = 1 ∧ v/x+v*(1-z/x)+v = 1) ∧
+    (v*z+(1-2*v)*x = v ∧ z*(v/x)+v*(1-z/x) = v ∧ x*(v/x) = v) := by
+  have hn : x ≠ 0 := ne_of_gt hx
+  refine ⟨⟨by linarith, div_pos hv hx, mul_pos hv (sub_pos.mpr ((div_lt_one hx).2 small))⟩,
+    ⟨by ring, ?_⟩, ⟨by nlinarith only [eqn], by ring, ?_⟩⟩
+  · field_simp
+    nlinarith only [eqn]
+  · field_simp
+
+theorem two_mode_values :
+    let a : ℝ := (13 - Real.sqrt 73)/12
+    let b := 1/(4-2*a)
+    (1/3 < a ∧ a < 1/2) ∧ (0 < b ∧ b < 1/3) ∧
+    (a*(3-b) = 1 ∧ b*(2-a) = 1/2) := by
+  let a : ℝ := (13 - Real.sqrt 73)/12
+  change (1/3 < a ∧ a < 1/2) ∧ (0 < 1/(4-2*a) ∧ 1/(4-2*a) < 1/3) ∧ _
+  have sq := Real.sq_sqrt (show (0:ℝ) ≤ 73 by norm_num)
+  have nn := Real.sqrt_nonneg (73:ℝ)
+  have lo : 1/3 < a := by
+    dsimp [a]
+    nlinarith [sq_nonneg (Real.sqrt 73 - 9)]
+  have hi : a < 1/2 := by
+    dsimp [a]
+    by_contra! contra
+    nlinarith [mul_nonneg nn (show 0 ≤ 7 - Real.sqrt 73 by linarith)]
+  have quad : 6*a^2-13*a+4=0 := by dsimp [a]; nlinarith
+  have hd : 0 < 4-2*a := by linarith
+  refine ⟨⟨lo, hi⟩, ⟨div_pos zero_lt_one hd, (div_lt_iff₀ hd).2 (by linarith)⟩, ?_, ?_⟩
+  · change a*(3-1/(4-2*a))=1
+    have transfer : 3-1/(4-2*a) = (3*(4-2*a)-1)/(4-2*a) := by
+      rw [sub_div, mul_div_cancel_right₀ _ (ne_of_gt hd)]
+    rw [transfer, ← mul_div_assoc, div_eq_iff (ne_of_gt hd)]
+    nlinarith
+  · change 1/(4-2*a)*(2-a)=1/2
+    field_simp
+    ring
+
 end QuittingMatrix
