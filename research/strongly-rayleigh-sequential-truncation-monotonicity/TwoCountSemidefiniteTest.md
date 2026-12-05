@@ -1,6 +1,6 @@
 # An exact semidefinite test for two reported counts
 
-Fix an admissible centered pencil $A+iB$ and a coefficient functional $L$ as in the [two-probe criterion](QuadratureOnInterlacerZeros.md), of capacities $d,h>0$. Positive quadrature for this pencil is equivalent to feasibility of **one** linear matrix inequality of size $d(h+1)$ with linear equalities. The other orientation gives size $h(d+1)$. The certificate uses the coefficients of $B,L$ alone once admissibility has been established. It covers every pencil at these capacities, including cases with no short-fiber rule. Varying the pencil is still the open universal problem.
+Fix an admissible centered pencil $A+iB$ and a coefficient functional $L$ as in the [two-probe criterion](QuadratureOnInterlacerZeros.md), of capacities $d,h>0$. Positive quadrature for this pencil is equivalent to feasibility of **one** linear matrix inequality of size $d(h+1)$ with linear equalities. The other orientation gives size $h(d+1)$. The certificate uses the coefficients of $B,L$ alone once admissibility has been established. It covers every pencil at these capacities, including cases with no short-fiber rule. For two full-count exclusions the [universal coefficient bound](FullExclusionGlobalMargin.md) now proves the sign for all admissible pencils. General thresholds still require the universal test.
 
 For any section $D$ in the degree box form the symmetric $d$-by-$d$ polynomial matrix $M_D(w)$ by the identity
 $$
