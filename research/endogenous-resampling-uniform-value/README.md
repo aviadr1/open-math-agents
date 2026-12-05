@@ -88,3 +88,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Stale-key stopping](StaleKeyStopping.md) shows that disclosure of arbitrarily old physical types can change the optimized patient minimax value by exactly one third for every fixed delay, even with identical two-step hidden rows. Both fixed-controller and discount-dependent delayed-disclosure bounds therefore have counterexamples to universal gap closure.
 
 [Noisy stale keys](NoisyStaleKeys.md) gives the exact uniform value from disclosure in a vector-key family. The best informative word determines the payoff, and a reachable cycle's geometric mean determines the long-delay rate. Strict positivity gives decay for each fixed model here, but no uniform decay rate at fixed contraction and alphabet sizes.
+
+[Public switching networks](PublicSwitchingNetwork.md) have a uniform value given by an invariant-weight equation under the stated interior condition. A private waiting payoff affects this limit through its stationary mean. The discounted error is of square-root order in the worst case.
