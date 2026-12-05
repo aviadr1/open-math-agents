@@ -27,3 +27,5 @@ Bad sources restart the controller with fresh draws, so realized continued rewar
 One may use only rational transition and action probabilities. Replace $x$ by a rational $y\le x$ in all matching probabilities except $m_0^*=1$. This only makes guesses safer and loses at most $2(x-y)$ in mean running payoff, since all matching coefficients multiplying $x$ are at most two. The [Lambert-series bounds](LambertHistoryValues.md) compute such a $y$ at any required precision. This claim counts states, not bits of probability precision.
 
 [Exact finite checks](check_private_sender_memory.py)
+
+[Memory reports with a fixed delay](DelayedSenderState.md) · [Lean guess bounds](ThinningSecurity.lean)
