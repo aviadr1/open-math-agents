@@ -10,6 +10,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
+[Unilateral public control with unbounded private word memory](UnilateralPublicHistories.md) gives a uniform value on every communicating live graph for either owner of the public controls. The value is the decreasing limit of computable attainable-test bounds. A [three-state private example](UnilateralHistoryExample.md) has a strictly positive limiting gap in the earlier two-sided certificate.
+
 [Deciding which private information must be forgotten](ObservableWordForgetting.md) gives a finite decision procedure for uniform decay of terminal test predictions. A positive decision yields an explicit geometric rate for the game's security bounds, even with perfectly distinguishable hidden classes.
 
 [Finite-history value certificates](FiniteHistoryRedrawCertificate.md) give computable upper and lower uniform security for masked stopping games on arbitrary stochastic public arenas. They close geometrically under conditional letter contraction, even if private redraw timing is strategic and public refreshes can be avoided forever.
