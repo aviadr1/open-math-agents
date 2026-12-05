@@ -2,6 +2,8 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
+[Reducing an entire family to one report](CompressingAdjacentSpans.md) proves full increasing-test regression for two families of arbitrary size when the equal-rank spans within each meet in codimension at most one. All cross-family pairs may fail together, even with no coincident spans.
+
 [Merging reports on a common column span](CoincidentReportedSpans.md) preserves the entire exterior law and gives full regression for complete bipartite failure graphs of arbitrary size. Equality of spans is necessary for this exact one-report replacement across all outside extensions.
 
 [When every pair of reports can fail together](ExhaustedRankCollisions.md) gives a binary-probe inequality at exhausted rank. Even with a complete failure graph the sign holds if every reported span projects onto at most one probe direction. A strict reversal needs two incident pairs that each fail an explicit volume bound.
