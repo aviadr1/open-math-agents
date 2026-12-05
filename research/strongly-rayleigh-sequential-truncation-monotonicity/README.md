@@ -2,6 +2,8 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
+[Three reported triples under every exterior field](AllExteriorFieldsAtSixMarks.md) gives an open family of rank-six complex determinantal priors with all three pair collisions. An exact polynomial certificate covers all simultaneous exterior reweightings, every query and every increasing test. Splitting exterior directions preserves the result.
+
 [A finite deletion test for the full six-mark inequality](DeletingExteriorSites.md) promotes exterior pair checks to all query counts and increasing tests for three reported triples. All 240 integer certificates are strict on a fifteen-site example, giving an open family with three pairwise-transverse triples. [Support-preserving query rotation](PinningSupportedQueryLevels.md) also tests feasible collisions at the particular query level without regularizing a singular determinantal prior.
 
 [A hard-report margin without a layer decomposition](BalancedFullReports.md) certifies the binary sign for balanced and nearby weighted span projections. An explicit rank-six triple has no common reducing subspace and has a strictly positive margin on every complex probe plane.
