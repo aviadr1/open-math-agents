@@ -1,0 +1,34 @@
+# What can the public transition alone certify about private play?
+
+Fix a finite public stochastic game with simultaneous public actions and transition $T(s,a,b)$. A set of public absorbing states has known constant payoffs $w(s)\in[-M,M]$. On every other stage allow **arbitrary** private payoffs bounded by $M$ and arbitrary finite private type dynamics as in the proposal. The public transition conditional on the actual state and actions must still be $T$. Rewards start at the current state; entering a terminal state at the end of stage $t$ pays its terminal reward from stage $t+1$. The live states can have any public graph. There may be runs which stay live forever under some strategy pairs.
+
+On vectors with the specified boundary values define the public operator
+$$ (Fx)(s)=\operatorname{val}_{a,b}\sum_{s'}T(s,a,b)(s')x(s') $$
+at live states, keeping boundary values fixed. Initialize $l_0=-M,u_0=M$ on live states and $l_0=u_0=w$ on the boundary. Iterate $l_{h+1}=Fl_h$, $u_{h+1}=Fu_h$. The limits $l,u$ exist, and are the least and greatest fixed points in the box: monotonicity gives monotone iterates and bounds every fixed point between them; finite matrix minimax gives continuity.
+
+**Theorem.** From any public state $s$, the exact range of possible uniform values, across private games with these same public data that have a uniform value, is $[l(s),u(s)]$. Moreover:
+
+1. Every such private model, including one whose value is unknown, has uniform lower security at least $l(s)$ and uniform upper security at most $u(s)$ for every private prior. For fixed $h$ the two strategies secure $l_h(s)-2Mh/n$ and $u_h(s)+2Mh/n$ at every horizon $n\ge h$.
+2. Thus equality $l(s)=u(s)$ is necessary and sufficient for all bounded private games to have the **same** uniform value from $s$. Equality need only hold at that starting state. Contraction of private kernels plays no role.
+3. For rational public data this equality is decidable, even without a known rate of convergence of the two iterations. Two distinct fixed points differing at $s$ witness failure. The matrix minimax inequalities for two vectors and their statewise saddle strategies are a finite real feasibility formula with rational coefficients. Existence of a strictly ordered pair at $s$ is equivalent to $l(s)<u(s)$.
+
+**Proof.** Run the public $h$-step maximizing strategy for terminal payoff $l_0$ at the state reached after $h$ transitions. The opponent's conditional action distribution given the public record defines a feasible public response. The security player's fresh behavioral coin is independent of it and the subsequent public row is $T$. The expected terminal test payoff is therefore at least $l_h(s)$. If absorption has occurred by time $h$, all rewards after stage $h$ equal that test payoff. Otherwise the test pays $-M$, a lower bound for every future stage on every path. Allow a total loss of $2Mh$ on the first $h$ stages. The strategy can play arbitrary moves thereafter. Reverse signs for the upper bound. Fix $h$ at the required tolerance before taking $n$ large. Abel averaging gives the same uniform bounds for patient normalized discounts.
+
+For sharpness take the actual running reward identically $-M$. The minimizer uses at every live state a fresh optimal matrix mix for $Fl=l$. The process $l(s_t)$ is then a bounded supermartingale, with any opposing private history, and the actual stage reward is at most $l(s_t)$. This gives an upper guarantee $l(s)$ for every horizon. The preceding lower strategy proves equality for this model. The same argument with $+M$ gives uniform value $u(s)$. Keep the same private kernels for all these examples, even if a fixed contraction bound is required. For each constant live reward $c\in[-M,M]$ the finite public game has a uniform value; both seats' public strategies transfer with the same payoffs. Changing $c$ by $\delta$ changes any average payoff by at most $|\delta|$, so its value is continuous and covers the whole interval. [Mertens and Neyman](https://doi.org/10.1007/BF01769259)
+
+The extremal iterations are public reachability calculations (rescale $w$ to a terminal success probability for the lower test and reverse signs for the upper one). The private-game conclusion uses the entire interval, with the two extreme running games attaining its endpoints. This test answers what follows from the public transition and terminal payoffs alone. A positive width is compatible with a uniform value for a particular hidden reward model. [Concurrent reachability games](https://www2.eecs.berkeley.edu/Pubs/TechRpts/1998/Archive/ERL-98-33.pdf) · [Private running games with sparse public exits](PrivateRunningGames.md)
+
+## A recurrent public example with an explicit horizon bound
+
+Take two live modes. In mode $i$ there are three choices per seat. At the top-left entry of the following matrix move to the *other* live mode. Every other entry leads to absorption with the indicated payoff. Use $x_1=1$, $x_2=1/2$.
+$$ M_x(z)=\begin{pmatrix} z&1&0\\0&0&1\\x&0&0\end{pmatrix}. $$
+The private kernel and every live payoff may depend arbitrarily on the state, both types and the action pair. The two players can keep play alive forever by both choosing the first action. Nonetheless the values at the two modes are
+$$ v_1=(13-\sqrt{73})/12,\qquad v_2=1/(4-2v_1). $$
+
+Indeed $1/3<v_1<1/2$ by the signs of $6v^2-13v+4$ at those endpoints and the smaller-root formula. Hence $0<v_2<1/3$, and both equations
+$$v_1=1/(3-v_2),\qquad v_2=1/(4-2v_1)$$
+hold. For $z=v_{3-i}$, $x=x_i$, $v=v_i$, these equations say $v=x/(1+2x-z)$. At both modes $0<z<x$ and $0<v<\min(x,1/2)$. The row mix $(v,v,1-2v)$ and column mix $(v/x,v(1-z/x),v)$ equalize every opposing action at $v$. Both have unit mass. Thus while either seat uses its indicated strategy, the potential equal to $v_i$ at live modes and the terminal payoff elsewhere is a martingale against any opponent. The strategies use only the public mode.
+
+At each live stage the probability of continued play is at most $q=\max_i\{v_i,v_i/x_i\}<1$ under either security strategy against any response, including a response based on all private observations. The expected number of live stages is at most $1/(1-q)$. Replacing stage rewards by the potential consequently changes the average expectation by at most $2M/[n(1-q)]$ and the normalized discounted expectation by at most $2M\lambda/(1-q)$ with first-stage weight $\lambda$. This directly verifies both uniform values and shows why a cycle in the public graph does not obstruct the certificate. Compare the [single-mode matrix analysis](QuittingMatrix.md).
+
+The unqualified proposal remains open. In a closed public class with no prescribed boundary, this public-only test can return the entire payoff range. Results using the actual private transition and private rewards are needed there.

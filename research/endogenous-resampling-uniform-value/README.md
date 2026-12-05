@@ -6,6 +6,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Which exit payoffs determine the value?](QuittingMatrix.md) gives an exact matrix test. When the best unilateral exit for the maximizer pays at least the best unilateral exit for the minimizer, the game has a uniform value independent of all hidden play during continuation. The test composes on an acyclic network.
 
+[Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
+
 [Bounds on uniform security for arbitrary kernels](UniformAdversarialBlocks.md) uses each player's actual within-block observations to produce finite lower and upper guarantees at every public state. When an autonomous private chain adds a state-dependent stage reward, the width has an exact formula. The total-variation bound is attained at every block length, including in a public game with strategically controlled absorption.
 
 [Uniform strategies from fresh private signals](UniformSignalReduction.md) shows that each player can secure the patient limit with one strategy for all sufficiently long horizons at each tolerance. This holds for arbitrary public transitions and hidden stage rewards whenever both private signal comparison tests pass, including a positive-contraction example. The [discount-scale monitoring bound](MonitoringAtTheDiscountScale.md) isolates the unobserved transitions which can cause a uniform security deficit. A private-bit stopping game has exact uniform value $2/7$.
