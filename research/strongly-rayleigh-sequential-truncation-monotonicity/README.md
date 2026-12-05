@@ -4,6 +4,8 @@ The proposal asks whether, after observing upper bounds on some block counts, a 
 
 **Single-cap theorem.** For every strongly Rayleigh prior, [the moment representation and homogenization proof](SingleCapStronglyRayleigh.md) gives the full regression inequality for one arbitrary cap, with unrestricted query size and increasing test. Any number of the stability-preserving caps below can be eliminated first. The remaining general case has at least two blocks with caps strictly between one and full size.
 
+[Bounds on the total number of nodes](NodeBoundsOnTwoCountCurves.md) show that a safe two-count pencil of capacities $d,h$ has a positive rule on at most $dh+1$ nodes, including when its zero curve is reducible. Full-count exclusions can force a unique rule on $dh$ nodes. For two triples the worst-case minimum is nine or ten.
+
 [Eliminating a rank-two count](EliminatingCenteredRankTwo.md) reduces a centered quadrature problem with any number of reports to one fewer count. It suffices that the imaginary-part matrix across the removed count have rank two. Any strict reversal therefore needs at least two counts with rank at least three. A three-triple example has ranks $(2,2,4)$.
 
 [Two boundary sections](BoundaryFiberCriterion.md) decide whether a positive rule on few outer fibers exists for two full-count exclusions, under explicit nondegeneracy conditions and inner capacity at least three. The criterion works at arbitrary matrix rank and is equivalent to positive definiteness of a [rational Bézout matrix](boundary_fiber_test.py) computed from two univariate polynomials. It proves the inequality throughout admissible families with identical boundary sections, including a rank-three two-triple pencil.
