@@ -94,6 +94,30 @@ def check_filters():
     print(f"{cases} exact joint-path comparisons; relative bounds verified through eight reports")
 
 
+def check_extremal_words(t, r, depth):
+    """Traverse all words with fixed first report zero, comparing both starting rows."""
+    determinant = r * (t*t - 1)
+    first = ((r*t, 1), (r, t))
+    rows = first
+    alternating = []
+    for _ in range(depth):
+        alternating.append(tuple(sum(row) for row in rows))
+        rows = tuple((r*(a+t*b), t*a+b) for a, b in rows)
+    def visit(rows, length):
+        sums = tuple(sum(row) for row in rows)
+        assert all(x >= y for x, y in zip(sums, alternating[length-1]))
+        (a, b), (c, d) = rows
+        assert abs(a*d-b*c) == determinant**length
+        if length == depth:
+            return 1
+        predicted = [(t*a+b, a+t*b) for a, b in rows]
+        same = tuple((r*p, q) for p, q in predicted)
+        different = tuple((r*q, p) for p, q in predicted)
+        return 1 + visit(same, length+1) + visit(different, length+1)
+    words = visit(first, 1)
+    print(f"t={t}, r={r}: {words} words up to complement; alternating minimizes both row masses")
+
+
 def posterior(reports):
     weights = [sum(channel(h[0], reports[0]) * path_weight(h[0], h[1:], reports[1:])
                    for h in product(BITS, repeat=len(reports)) if h[-1] == j)
@@ -104,6 +128,8 @@ def posterior(reports):
 if __name__ == "__main__":
     check_kernel()
     check_filters()
+    for t, r in [(3, 3), (2, 5), (4, 7)]:
+        check_extremal_words(t, r, 12)
     assert [posterior(w) for w in [(1,), (1, 1), (0, 1)]] == [
         Fraction(3, 4), Fraction(5, 6), Fraction(9, 14)]
     print("Stationary endpoint posteriors 3/4, 5/6 and 9/14")
