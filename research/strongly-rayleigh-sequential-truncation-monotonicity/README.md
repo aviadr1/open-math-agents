@@ -86,3 +86,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Two basis families with colliding caps](BasisFamilies.md) proves full regression under arbitrary disjoint interval reports for nonnegative Grassmannian first-power Plücker weights, and for weighted bases of iterated two-sums of uniform matroids. Both include genuine simultaneous six-mark violations.
 
 [Two full-block violations](TwoFullBlocks.md) proves the two-indicator inequality for every finite determinantal law after two disjoint reports that neither group is fully selected. A weighted sum of four-dimensional inequalities covers arbitrary principal angles, group sizes and ambient rank. This includes the six-mark collision of two complete triples.
+
+[Full six-mark regression for two complete-block reports](SixMarkFullReports.md) lifts the determinant pair inequality to arbitrary query sizes and increasing tests. A small external field on the query isolates its first positive count without requiring a determinantal representation after query symmetrization.
