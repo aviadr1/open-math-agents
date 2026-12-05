@@ -74,3 +74,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Noisy fixed-size samples](NoisyHomogeneousRectangles.md) proves the exact two-indicator inequality for two interval reports after independent count-channel errors. It extends the homogeneous theorem to log-concave likelihoods and includes a symbolic Vámos certificate for arbitrary sitewise thinning under the two full-triple exclusions.
 
 [Finite witnesses at bounded rank](BoundedRankReduction.md) keeps the rank bound throughout the reduction to two indicators. The rank-four, two-cap case reduces to a 41-coefficient real-algebraic decision problem with both caps equal to two, or at most ten active binary sites.
+
+[Top two count layers](TopTwoLayers.md) proves full regression at rank at most four for any number of disjoint upper caps, and at rank $D$ for thresholds at least $D-2$. The written proof aligns separate single-group determinant representations and controls their summed adjugates. It resolves the previously identified rank-four two-cap feasibility target.
