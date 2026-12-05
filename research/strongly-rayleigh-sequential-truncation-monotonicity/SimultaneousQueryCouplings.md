@@ -29,3 +29,5 @@ At level $j_i$, under the actual conditional law the density of the reference ex
 **A finite certificate on any specified input.** Compute the exact best simultaneous success probability by a layered max-flow. At level $i$ split each configuration vertex into an input and output joined by an edge of capacity $\mu_i(x)$. Join successive levels by edges of capacity greater than one exactly for allowed inclusions and deletion sizes, with a source and sink at the two ends. A successful sublaw is a feasible flow. Conversely decompose any flow into paths and fill the residual marginals as above. Thus a minimum vertex cut gives the exact attainable mass and a list of configuration sets witnessing the upper bound. This also applies when some supported levels are skipped.
 
 [Lean checks of the finite-sum transfer bound](SimultaneousQueryCouplings.lean)
+
+[Bounds from report entry at adjacent query levels](QueryBoundaryFlux.md) give an alternative certificate for any number of further upper caps when the query-conditioned report probabilities are available.
