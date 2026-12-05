@@ -110,3 +110,5 @@ The [conditioning construction](IndependentReportBlocks.md#removing-the-independ
 [Exchangeable two-site interfaces](TwoSiteInterfaces.md) extend the tree regression and deletion coupling to edges with two matched bits at each endpoint and hidden uniform matching. A width-three leaf already encodes a second arbitrary three-site report, and its cap-two message can have nonreal roots.
 
 [Elimination with two binary probes](SeparableCountAtTwoProbes.md) gives a coefficient-table independence test for the two-cap problem. If the two counts factor at one nonnegative specialization of the probes, any one log-concave report preserves stability in the remaining count and both probes. This applies to general strongly Rayleigh priors.
+
+[Queries drawn from two reported groups](RoutedQuery.md) have a one-deletion coupling after both arbitrary log-concave reports. The source counts may remain dependent. Allowing two diversion probabilities within one source already recovers the unrestricted two-cap question.
