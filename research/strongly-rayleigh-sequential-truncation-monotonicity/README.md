@@ -2,6 +2,8 @@
 
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
+**Single-cap theorem.** For every strongly Rayleigh prior, [the moment representation and homogenization proof](SingleCapStronglyRayleigh.md) gives the full regression inequality for one arbitrary cap, with unrestricted query size and increasing test. Any number of the stability-preserving caps below can be eliminated first. The remaining general case has at least two blocks with caps strictly between one and full size.
+
 ## 1. Arbitrary strongly Rayleigh laws and caps of zero, one, or full block size
 
 **Theorem.** Allow any number of disjoint capped blocks. If each cap is zero, one, or the size of its block, the proposed regression inequality holds for every strongly Rayleigh prior. This covers the full question at block size two, even for dependent blocks with asymmetric coordinates.
