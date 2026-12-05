@@ -1,5 +1,7 @@
 # Two full-block violations in a determinantal basis measure
 
+The [arbitrary-rank theorem](DeterminantalRegression.md) now gives the full increasing-test conclusion for both reports.
+
 **Theorem.** In a finite determinantal basis measure with squared absolute determinant weights, take two disjoint groups $G,H$. Report that neither group is fully selected. Any two exterior site indicators have nonpositive conditional covariance, whenever the reports have positive probability. The group sizes, ambient rank, background column weights and principal angles are unrestricted. Marginalizing unused sites is allowed. In particular this settles the two-indicator, two-triple cap-two case for determinantal inputs at rank six, including simultaneous violations. The [rank-six corollary](SixMarkFullReports.md) establishes full increasing-test regression for two such reports. Larger groups with a cap below size minus one impose a different event.
 
 We first take dimension $2m$ and two $m$-column groups whose concatenation is a basis. For a fixed exterior pair let $S$ be the sum of the column outer products excluding the two test sites. Earlier steps below give a direct proof when at most two principal directions interact. The pairwise decomposition then removes that restriction. The final reduction handles general dimensions and group sizes.

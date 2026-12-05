@@ -1,5 +1,7 @@
 # Full stochastic regression at six marks for two complete-block exclusions
 
+The [arbitrary-rank theorem](DeterminantalRegression.md) now gives the full increasing-test conclusion for both reports.
+
 **Theorem.** Take any rank-at-most-six finite determinantal law. On two disjoint groups observe that neither is fully occupied. Conditional on these reports, the mean of every increasing function on unreported sites outside a query group decreases as the query count increases through its supported levels. This includes arbitrary query sizes and unused sites. In particular it settles the six-mark determinantal problem with two triples capped at two. The [arbitrary-rank determinant proof](TwoFullBlocks.md) supplies the scalar input.
 
 ## Negative association on the unreported exterior
