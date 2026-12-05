@@ -40,3 +40,5 @@ $$
 $$
 
 The second term has the required sign by positive semidefiniteness of $H$. Summing over pairs proves the block-count corollary. [Lean check of the cleared identity and sign](ExcludedFullBlock.lean)
+
+[The arbitrary single-cap theorem](OneCappedDeterminantalBlock.md) extends the pairwise conclusion to every cap by diagonalizing the kernel inside the observed block and applying the law of total covariance.
