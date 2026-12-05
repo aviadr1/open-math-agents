@@ -6,6 +6,8 @@ The proposal asks whether, after observing upper bounds on some block counts, a 
 
 [An explicit margin from count coefficients](FullExclusionGlobalMargin.md) proves the two-exclusion sign directly. For every centered pencil the report lies in the relative interior of its moment hull exactly at coefficient rank at least three. A singular value of the translated coefficient table bounds the normalized margin from below, even when no complete-fiber rule exists.
 
+[Differentiating mandatory hole counts](ResidualHoleRegression.md) gives a strongly Rayleigh comparison for any number of disjoint upper caps. With two spare holes all correction is confined to the empty exterior configuration. A scalar threshold then tests all query sets and increasing exterior tests for each prior.
+
 [Coupling all query levels at once](SimultaneousQueryCouplings.md) shows that after two four-site caps at two, the exterior configurations at any $r$ supported levels can be drawn together with probability at least $8r/(9r-1)$ of a nested path. Each additional query mark then costs at most one exterior deletion. The guarantee follows from a sharp transfer inequality for marginal density ranges.
 
 [Compressing a report to one full exclusion](CompletingReportSymbols.md) gives an exact polynomial test for a pair of softer caps. For two unrestricted four-site hands capped at two it bounds any upward change in an increasing test valued in $[0,1]$ by $1/17$. If each four-site hand has one independent site of any bias, the change is nonpositive.
