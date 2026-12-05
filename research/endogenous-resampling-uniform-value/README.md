@@ -10,6 +10,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
+[The leading constant for the heating spectrum](HeatingSpectrumConstant.md) determines the optimal linear approximation rank for independent algebraic heating rates. With one rate $q$, the $h$th eigenvalue lies between two explicit constant multiples of $q^{h^2}$ at every $h$.
+
 [A hierarchy of sender memory exponents](MultiplicativeRankMemory.md) gives the sharp exponent $d/(d+1)$ for rational heating rates of multiplicative rank $d$. The [Hankel spectrum](HeatingHankelSpectrum.md) extends the result to algebraic rates. For a fixed computable real transition parameter the [memory exponent can oscillate](OscillatingSenderComplexity.md) between subsequential limits $1/2$ and $2/3$.
 
 [Sharp sender memory](SharpPrivateSenderMemory.md) in the iid Lambert game is Θ(√log(1/ε)) private states for security within ε. When the receiver can reconstruct the current sender state, the [sharp public-memory cost](PublicSenderMemoryCost.md) is Θ(log(1/ε)). Both results allow randomized matching. The [exact-security obstruction](ExactSenderMemory.md) follows from the rank of the required conditional matching probabilities. [Delayed state disclosure](DelayedSenderState.md) gives a quantitative tradeoff between memory and the age of the receiver’s latest report.
