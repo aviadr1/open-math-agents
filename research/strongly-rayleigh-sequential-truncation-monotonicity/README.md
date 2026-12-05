@@ -82,3 +82,7 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Mutually exclusive cap violations](ExclusiveCaps.md) proves full increasing-test regression through rank five and in every rank when no two remaining thresholds can jointly overflow the mark budget. A two-dimensional determinant identity controls discarded mass in all four exterior cells. The first unresolved rank is six.
 
 [Support-based exclusivity](SupportExclusiveRegression.md) proves full regression at arbitrary total rank whenever simultaneous upper-cap violations are impossible in the actual support. Three matroid rank queries decide each pair. The proof uses M-convex support to remove the smoothing step from the two-indicator reduction.
+
+[Two basis families with colliding caps](BasisFamilies.md) proves full regression under arbitrary disjoint interval reports for nonnegative Grassmannian first-power Plücker weights, and for weighted bases of iterated two-sums of uniform matroids. Both include genuine simultaneous six-mark violations.
+
+[Two full-block violations](TwoFullBlocks.md) proves the two-indicator inequality directly for squared-minor basis laws when two complementary reported blocks interact in at most one principal direction. It includes a nonorthogonal, positive-collision six-mark case and gives the exact exterior-square comparison at arbitrary principal angles.
