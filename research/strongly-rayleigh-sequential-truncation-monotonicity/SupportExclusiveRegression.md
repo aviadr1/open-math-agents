@@ -23,3 +23,16 @@ For a proof take the basis matroid of the homogeneous support and restrict it to
 For example, the two triples of columns $(e_1,e_2,e_3)$ and $(e_3,e_4,e_5)$ in a determinant basis measure can each violate a cap of two; their union has rank five. Add any exterior columns giving full row rank, including columns mixing those five directions with further directions. Full regression holds for the two caps at any total rank. At rank six, a first counterexample must have a pair of cap-two groups supporting an independent transversal of three marks from each. This criterion applies to matroidal support even without a matrix representation.
 
 [Reproducible check](check_support_exclusive.py). Exact determinant enumeration covers 432 pair-rank feasibility comparisons and all 480 increasing-test comparisons in eight rank-six and rank-seven examples with two nonvacuous caps.
+
+## If simultaneous violations are possible but rare
+
+There is also a quantitative test at the first unresolved boundary. Assume each pair of remaining violation thresholds satisfies $k_i+k_j\ge D$ for total rank bound $D$, now allowing equality. Take two exterior indicators $X,Y$. Normalize the table before the reports so its empty-exterior cell has mass one, and write $a,b,c,d$ for the four surviving masses in the order $00,10,01,11$. If the original empty cell vanishes there can be no positive reversal. Let $\pi_i$ be the probability of violating report $i$ conditional on $X=Y=0$ before the reports. Write $L$ for the sum of the probabilities of pair violations under that same conditioning. Let $J$ contain only pairs with $k_i+k_j=D$ and union rank at least $D$ and both individual ranks large enough.
+
+Every joint violation exhausts the rank, so triple violations are impossible and pair intersections add back mass only to cell $00$. The [plane determinant argument](ExclusiveCaps.md) through its sign aggregation still applies to the single-report data because $c_j$-losses on double occupancy remain disjoint. It gives $bc\ge(a-L)d$. Also
+$$L\le\sum_{(i,j)\in J}\pi_i\pi_j,$$
+since the prior conditioned on both exterior zeros is strongly Rayleigh, hence negatively associated on increasing violation events in disjoint groups. For $a>0$ put $x=L/a$. If $x<1$, the posterior odds ratio is at most $1/(1-x)$ in the cross-product sense, including singular cells. As a result
+$$\Pr(Y=1\mid X=1,\text{reports})-\Pr(Y=1\mid X=0,\text{reports})
+\le\frac{1-\sqrt{1-x}}{1+\sqrt{1-x}}$$
+when both query levels survive. This follows by the [odds-to-probability calculation](RectangularOddsBound.md). If $a=0$ the difference is nonpositive.
+
+Only individual overflow probabilities and support ranks are needed for a conservative certificate: replace $x$ by $\sum_{J}\pi_i\pi_j/(1-\sum_i\pi_i)$ when the denominator is positive and the replacement is below one. This uses the union bound for $a$. In particular any possible upward change is quadratic in the total pre-report overflow probability sum as that sum tends to zero. At six marks this applies to arbitrary disjoint upper caps after eliminating thresholds below two. The bound concerns a binary exterior test; the exact theorem above covers all increasing tests when $L$ vanishes for support reasons.
