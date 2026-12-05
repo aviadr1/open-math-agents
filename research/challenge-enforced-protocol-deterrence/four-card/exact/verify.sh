@@ -36,7 +36,9 @@ lake env bash -eu -o pipefail -c '
   lean -o Disproof.olean Disproof.lean
   lean -o BountyThreshold.olean BountyThreshold.lean
   lean -o ZeroBountySignals.olean ZeroBountySignals.lean
-  leanchecker --verbose Disproof BountyThreshold ZeroBountySignals
+  for module in Disproof BountyThreshold ZeroBountySignals; do
+    leanchecker --verbose "$module"
+  done
   lean Audit.lean | tee audit.log
   grep -Fxq "'\''OMA.disproof'\'' depends on axioms: [propext, Classical.choice, Quot.sound]" audit.log
 ' bash "$work"
