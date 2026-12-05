@@ -1,0 +1,16 @@
+# Which signals can be eliminated before the last count report?
+
+For a block of $d$ binary sites let $w(0),\ldots,w(d)$ be a nonzero nonnegative likelihood vector. Write
+$$W(t)=\sum_{k=0}^d\binom dk w(k)t^k.$$
+The following is a specialization of the stability-preserving operator criterion. **Weighting by $w$ and discarding the block preserves strong Rayleigh for every strongly Rayleigh input of positive posterior mass if and only if $W$ has only real zeros.** The criterion gives an explicit elimination rule, including for noisy signals. [Polarization and stability operations](https://arxiv.org/abs/0707.2340)
+
+**Sufficiency.** Merge all block variables into one variable $z$, obtaining $P(z,\mathbf x)=\sum_k p_k(\mathbf x)z^k$. Its degree-$d$ polarization is stable and replaces $z^k$ by $e_k(z_1,\ldots,z_d)/\binom dk$. If $W(0)>0$, write $W(t)=w(0)\prod_{i=1}^d(1+r_i t)$ with $r_i\ge0$, padding with zeros. Specialize the polarized variables at $r_1,\ldots,r_d$ and multiply by $w(0)$. The result is exactly $\sum_k w(k)p_k(\mathbf x)$, hence stable or zero. When $W(0)=0$, apply the argument with $W(t+\varepsilon)$ and pass to the coefficientwise limit. Its coefficients are nonnegative and its zeros negative for each $\varepsilon>0$.
+
+**Necessity.** Use $d$ independent fair balls, ball $i$ selecting either its own site in the block or its own exterior site. The prior has stable generating polynomial proportional to $\prod_i(z_i+x_i)$. After weighting and deleting the block, specializing all exterior variables at $t$ gives $t^d W(1/t)$. If $W$ has a nonreal root then so does the exterior specialization, disproving universal preservation.
+
+For an interval indicator $w=\mathbf1_{[a,b]}$ with $0\le a\le b\le d$, the criterion holds precisely for $b-a\le1$ or $[a,b]=[0,d]$. For a proper interval of width $h=b-a\ge2$, remove the factor $t^a$ from $W$. At any interior index $1\le i<h$, the ratio of the square of its coefficient to the product of its neighbors is
+$$\left(1+\frac1{a+i}\right)\left(1+\frac1{d-a-i}\right)
+<\left(1+\frac1i\right)\left(1+\frac1{h-i}\right).$$
+The strict inequality follows since either $a>0$ or $d>b$. This violates Newton's inequality for degree $h$. Constants, linear factors and the full interval give the positive cases immediately.
+
+**Consequences for the research question.** A realized history with disjoint report blocks has full stochastic regression for every strongly Rayleigh input if all reports pass the real-root test except possibly one whose likelihood is log-concave with interval support. Eliminate the real-rooted reports in any order, then use the [one-block regression theorem](SingleCapStronglyRayleigh.md). For just one block, log-concavity with interval support is also *necessary* for universal regression over strongly Rayleigh inputs: the two-ball and support-gap witnesses in the [likelihood criterion](ReportLikelihoods.md) have strongly Rayleigh priors. For a prescribed block size, use one site per ball in the reported block and pad unused sites by deterministic zeros. Thus the exact one-report characterization for the full class is weaker than preservation of stability. For example $w=(1,1,1,0)$ gives regression but fails the real-root test. Two disjoint reports of this last kind remain the first unrestricted obstruction.

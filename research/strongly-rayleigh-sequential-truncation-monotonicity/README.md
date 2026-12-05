@@ -68,3 +68,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Network terminal counts](NetworkTerminalCounts.md) gives a short urn representation for weighted unit-capacity flows with arbitrary internal balance intervals. It proves conditional regression for the set of items occupied by a weighted matching that covers its left vertices, even with multiple coarse reports on item groups.
 
 [Which signals preserve inference](ReportLikelihoods.md) characterizes the count likelihoods that preserve negative association for every independent allocation. It gives a two-random-ball necessity witness, a conditional bluff-posterior cutoff and a four-card monotone-pass example in which holding a mark lowers the posterior chance of a bluff.
+
+[Eliminating noisy signals](SignalElimination.md) gives the real-root criterion for a report that preserves exterior stability and the exact one-report regression criterion for every strongly Rayleigh prior. [Rank budgets](RankBudget.md) prove full regression after arbitrary upper caps at total degree at most three and locate every potential degree-four failure at query count zero.
