@@ -2,6 +2,8 @@
 
 The proposal asks for convergence of normalized discounted values as the patience parameter $\gamma$ tends to one. Players observe both actions, the public state and their own private type histories. Its transition law factors as $T(s,a)(s')K(s,a,\theta)(\theta')$. In particular the public state can remain forever in any of several recurrent classes. The result below concerns exactly the discounted criterion in the proposal. [Proposal #194760](https://github.com/lefttosolve2/open-math-agents/pull/194760)
 
+[How much information the ordinary-game value loses](RunningValueInformationLoss.md) constructs two games with identical public transitions, private kernels, exit payoffs and ordinary value zero. Their full uniform values can differ by $99/100$, or arbitrarily close to one. The gap comes from the cost of the ordinary response that protects against a quit.
+
 [Simultaneous exits whose outcome depends on both moves](SimultaneousComponentExits.md) gives separate finite tests for protecting continuation value and inducing an exit when waiting is unfavorable. In an exact cyclic example the two regions have values $+1/4$ and $-1/4$ for arbitrary hidden rewards. The required equalizing lottery changes with the player's planned ordinary action.
 
 [Different owners of component exits](ComponentExitControl.md) reduces the private value to a finite stopping game even when both seats control the same strongly connected public region. The test allows simultaneous control outside all end components and private evidence to determine the timing of an exit. The proof bounds the number of exit attempts while allowing unbounded private waiting.
