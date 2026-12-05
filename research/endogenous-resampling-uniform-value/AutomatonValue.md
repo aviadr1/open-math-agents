@@ -43,3 +43,5 @@ The two promised game cases are $v=-1/3$ and $v\ge-1/4$. The distance is $1/12$,
 The public process has two absorbing payoff classes. Positive approximation results under public-belief Doeblin conditions concern a different hypothesis on the information and recurrent structure. [Chatterjee, Lurie, Saona and Ziliotto](https://arxiv.org/abs/2602.06480)
 
 [Exact kernel, posterior and sender-strategy checks](check_automaton_value.py)
+
+[Finite-horizon bounds and a two-state crossover](AutomatonHorizon.md) derive quantitative comparisons without the uniform score strategy.
