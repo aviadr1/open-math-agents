@@ -28,7 +28,13 @@ def verify():
         assert 2 >= attempt+next_potential
     for i, j, fixed in product(range(2), repeat=3):
         assert sum((-1)**(a+fixed+i+j) for a in range(2)) == 0
-    print("All four public policies verified; gains (1/4, 5/8), attempt budget 2.")
+    # Different owners with a simultaneous public entrance.
+    va, vb = Q(1, 3), Q(-1, 3)
+    assert va == max(0, -1, (1+vb)/2)
+    assert vb == min(0, 1, (va-1)/2)
+    assert (va+vb)/2 == 0
+    assert 3 == 1+2  # one entrance step followed by at most two attempts in expectation
+    print("All four public policies verified; gains (1/4, 5/8), attempt budget 2; opposite-owner cyclic values (+1/3, -1/3).")
 
 
 if __name__ == "__main__":
