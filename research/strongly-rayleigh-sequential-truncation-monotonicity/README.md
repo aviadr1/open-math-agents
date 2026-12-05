@@ -72,3 +72,5 @@ For a reproducible finite proof write $W_{ij}$ for the four unnormalized cell we
 [Eliminating noisy signals](SignalElimination.md) gives the real-root criterion for a report that preserves exterior stability and the exact one-report regression criterion for every strongly Rayleigh prior. [Rank budgets](RankBudget.md) prove full regression after arbitrary upper caps at total degree at most three and locate every potential degree-four failure at query count zero.
 
 [Noisy fixed-size samples](NoisyHomogeneousRectangles.md) proves the exact two-indicator inequality for two interval reports after independent count-channel errors. It extends the homogeneous theorem to log-concave likelihoods and includes a symbolic Vámos certificate for arbitrary sitewise thinning under the two full-triple exclusions.
+
+[Finite witnesses at bounded rank](BoundedRankReduction.md) keeps the rank bound throughout the reduction to two indicators. The rank-four, two-cap case reduces to a 41-coefficient real-algebraic decision problem with both caps equal to two, or at most ten active binary sites.
