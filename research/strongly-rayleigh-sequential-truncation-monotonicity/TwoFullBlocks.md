@@ -1,8 +1,8 @@
 # Two full-block violations in a determinantal basis measure
 
-**Theorem.** In dimension $2m$ let two disjoint reported groups $G,H$ each consist of $m$ columns of a complex determinant basis measure (basis weights are squared absolute determinants). Condition on at most $m-1$ selected sites in each group. Take any two exterior test sites. Form $S$ from the outer products of all columns except the two test sites, including unused columns. If the combined reported columns form a basis and
-$$\operatorname{rank}(G^*S^{-1}H)\le2,$$
-then the two test indicators have nonpositive conditional covariance. Here $G,H$ also denote the matrices of their columns and any external site weights are absorbed into the columns. If the reported columns together are dependent, the same covariance conclusion follows from [exclusive violations](ExclusiveCaps.md). At $m=3$ this gives a case of the six-mark question with a positive collision probability and up to two independent interactions between the reported spaces. The result is a two-indicator theorem at the specified pair and background.
+**Theorem.** In a finite determinantal basis measure with squared absolute determinant weights, take two disjoint groups $G,H$. Report that neither group is fully selected. Any two exterior site indicators have nonpositive conditional covariance, whenever the reports have positive probability. The group sizes, ambient rank, background column weights and principal angles are unrestricted. Marginalizing unused sites is allowed. In particular this settles the two-indicator, two-triple cap-two case for determinantal inputs at rank six, including simultaneous violations. The claim is about two exterior indicators; larger groups with a cap below size minus one impose a different event.
+
+We first take dimension $2m$ and two $m$-column groups whose concatenation is a basis. For a fixed exterior pair let $S$ be the sum of the column outer products excluding the two test sites. Earlier steps below give a direct proof when at most two principal directions interact. The pairwise decomposition then removes that restriction. The final reduction handles general dimensions and group sizes.
 
 ## Removing the two full events
 
@@ -43,6 +43,34 @@ If the smaller model satisfies the odds inequality for arbitrary exterior vector
 
 For $r=2$ the smaller problem has two groups of size two with caps of one. Each cap can be eliminated preserving stability by the [signal elimination lemma](SignalElimination.md). Concretely, on a symmetrized two-site block the specialization of its polarized variables at zero and two keeps the degree-zero and degree-one count coefficients unchanged and kills degree two. Thus the remaining exterior pair has the required odds inequality for every choice of vectors. This proves the two-direction theorem. In particular any strict two-indicator reversal for two complete triples in dimension six requires **all three principal cosines to be positive**. The unrestricted rank-six problem also permits groups larger than three.
 
+## Combining four-dimensional inequalities at arbitrary angles
+
+For a fixed $w=u\wedge v$ write $w_i$ for its component on the within-plane line $i$ and $w_{ij}$ for its component on the product sector $i,j$. Let $K_{ij}(t)$ denote the displayed product-sector operator with $1-p-q+pqt$ in place of $a$. It is affine in $t$. Write $D_{ij}=d_i d_j$ and $\lambda_{ij}=\prod_{k\ne i,j}d_k$. Then
+$$K_{ij}(D)=\lambda_{ij}K_{ij}(D_{ij})+(1-\lambda_{ij})K_{ij}(0).$$
+The second term is positive semidefinite even on unrestricted vectors. Indeed put $\bar P_i=I-P_i$, $\bar Q_i=I-Q_i$. Expanding gives
+$$K_{ij}(0)=p(1-q)\bar P_i\otimes\bar P_j+
+q(1-p)\bar Q_i\otimes\bar Q_j+
+pq(\bar P_i\otimes\bar Q_j+\bar Q_i\otimes\bar P_j).$$
+Both $p,q$ belong to $[0,1]$ as inclusion probabilities.
+
+For each pair $i,j$ apply the compression-and-rescaling construction above with $L$ equal to just those two planes (regardless of the remaining angles). The compressed positive operators have ranks two on their respective reported spans: the original restrictions to the full reported spans are positive definite. The construction realizes exactly $p,q$ and cosines $c_i,c_j$. It gives a physical four-dimensional model with two two-column blocks capped at one. Hence its $K$ form is nonnegative on the decomposable projection of $w$ to these four dimensions. Written out, this is
+$$
+\langle w_{ij},K_{ij}(D_{ij})w_{ij}\rangle+
+pq\,d_i(1-d_j)\|w_i\|^2+
+pq\,d_j(1-d_i)\|w_j\|^2\ge0.
+$$
+This includes zero projections and imposes no positivity requirement on $K_{ij}(D_{ij})$ alone.
+
+Multiply these inequalities by $\lambda_{ij}$ and sum. The within-plane coefficient spent at plane $i$ is at most the available $pq(d_i-D)$, because
+$$\sum_{j\ne i}(1-d_j)\prod_{k\ne i,j}d_k\le1-\prod_{k\ne i}d_k.$$
+For independent Bernoulli failures of probabilities $1-d_k$ on the indices other than $i$, the left side counts exactly one failure and the right side at least one. The unused within-plane coefficients and all terms $(1-\lambda_{ij})K_{ij}(0)$ are nonnegative. This proves $\langle w,Kw\rangle\ge0$ for every decomposable $w$, as required. For $m=1$ the within-plane computation already proves the assertion.
+
+## General dimensions, unequal groups and singular backgrounds
+
+If the reported columns are dependent as a combined family, simultaneous violation has zero mass. The [exclusive-violations scalar proof](ExclusiveCaps.md) applies. Otherwise, when the ambient dimension exceeds the combined size, let $F$ be the orthogonal complement of the combined whitened span, $R$ its projection, and $L=F^\perp$. In the inclusion-exclusion formula the joint event now contributes its coefficient $p q D$ times the two-direction determinant compressed to $F$. Thus the linear-cell operator is $T=I-pP-qQ+pqDR$ and the double-cell operator is $B=I-p\bigwedge^2P-q\bigwedge^2Q+pqD\bigwedge^2R$. On $L$ the preceding calculation applies. On $F$, $T=aI$; on $L\otimes F$, $B=T|_L\otimes I$; on $\bigwedge^2 F$, $B=aI$. It follows that $\bigwedge^2 T-aB$ vanishes on the latter two sectors. The projection of $w$ to $\bigwedge^2 L$ is decomposable.
+
+For unequal sizes, first add one new, independent coordinate column in its own new dimension to the smaller group for each missing dimension, extending all other columns by zeros. Every basis must select all these new columns, so the two full events and every exterior cell are unchanged. This equalizes group sizes before whitening. If $S$ is singular, add unused columns with Gram $\epsilon I$, apply the proved inequality, and take $\epsilon\downarrow0$ in the unnormalized polynomial cells. The proof also covers ordinary finite DPPs: an $L$-ensemble has polynomial $\det(I+\sum_i z_i v_iv_i^*)$ up to normalization when $L$ is the Gram matrix of the $v_i$. Realize the identity by unused columns. A Hermitian marginal kernel with eigenvalues equal to one is a limit of kernels with all eigenvalues below one.
+
 **A rank-six example.** Use the six coordinate columns in two triples. Add the unused column $e_1+e_4$ and positive-weight unused coordinate columns. The cross block of $S^{-1}$ has rank one and is nonzero. The six reported columns themselves form a basis and can be jointly selected. The theorem permits arbitrary two additional exterior test vectors. More generally, if in coordinates making the two groups the two coordinate subspaces the background Gram has cross block of rank at most one, the same bound holds for its inverse by the block inverse formula.
 
 ## A second case with arbitrarily many nonzero principal cosines
@@ -55,4 +83,4 @@ The first two determinants vanish since $e$ and $f$ are unit eigenvectors of the
 $$-\det(P_E-Q_E)=\frac{(1-\|Qe\|^2)(1-\|Pf\|^2)}{1-|\langle e,f\rangle|^2}\ge D.$$
 For the inequality take the joint Gram matrix of orthonormal bases for $\operatorname{ran}P,\operatorname{ran}Q$ beginning with $e,f$. Its determinant is $D$ by the principal cosines. The principal minor on all vectors in $\operatorname{ran}Q$ together with $e$ is $1-\|Qe\|^2$, and the reversed minor is $1-\|Pf\|^2$. The Hadamard–Fischer inequality says their product is at least the determinant on their union times the determinant on their intersection, the two vectors $e,f$. This proves the display. Thus $\det T_E-aC\ge pqD(1-C)\ge0$, and the Gram identity on $E$ completes the proof.
 
-[Exact basis enumeration](check_full_blocks.py) verifies the four evaluations of the inclusion-exclusion determinant on 36 rank-six instances, each with a genuine collision, and checks the odds sign in 30 instances covered by the two sufficient conditions.
+[Exact basis enumeration](check_full_blocks.py) verifies the four evaluations of the inclusion-exclusion determinant on 36 rank-six instances, each with a genuine collision, and checks the odds sign in all 36, including three interacting principal directions with unrestricted exterior vectors.
