@@ -10,6 +10,8 @@ The proposal asks for convergence of normalized discounted values as the patienc
 
 [Exact bounds from public absorption](PublicBoundaryValues.md) extends the exit test to arbitrary recurrent public graphs. Two public reachability iterations give the sharp range of uniform values as private running rewards vary. A two-mode cycle has distinct irrational values and public strategies with an explicit horizon bound.
 
+[Stationary private redraws](StationaryPrivateRedraws.md) preserve the masked automaton value for sparse calendars and arbitrary diffuse evaluations. Replacing the pair by the product of its exact stationary marginals has an [undecidable promise gap](StationaryMarginalProduct.md), even with identical single-player signal streams and arbitrarily small stationary total variation error.
+
 [Periodic private reinitialization](PeriodicPrivateReinitialization.md) gives a three-state game where resetting every $H$ stages changes the patient value by $2/15$ for every $H$, although all initial priors have the same uniform value in the original game. Its adversarial initialization bounds retain a strictly positive gap at every block length.
 
 [Undecidability of validating a periodic reset](ResetPriorUndecidability.md) gives a promise gap for two fixed, arbitrarily close full-support private priors. Both iterated limits exist on every input. The [adversarial block bounds](AutomatonBlockGap.md) have an undecidable gap-closure test on the same family.
