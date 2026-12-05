@@ -80,3 +80,5 @@ Thus a bound tending to zero uniformly over positive-probability public historie
 [Discount-dependent controller bounds](DiscountDependentControllers.md) optimize the finite controller at each discount before taking its patient limit. These bounds have computable limits for rational data, tighten monotonically in both budgets and recover every discount in the private-tell example at fixed finite budgets.
 
 [Stale-key stopping](StaleKeyStopping.md) shows that disclosure of arbitrarily old physical types can change the optimized patient minimax value by exactly one third for every fixed delay, even with identical two-step hidden rows. Both fixed-controller and discount-dependent delayed-disclosure bounds therefore have counterexamples to universal gap closure.
+
+[Noisy stale keys](NoisyStaleKeys.md) gives the exact uniform value from disclosure in a vector-key family. The best informative word determines the payoff, and a reachable cycle's geometric mean determines the long-delay rate. Strict positivity gives decay for each fixed model here, but no uniform decay rate at fixed contraction and alphabet sizes.
