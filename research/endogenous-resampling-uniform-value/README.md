@@ -2,6 +2,8 @@
 
 The proposal asks for convergence of normalized discounted values as the patience parameter $\gamma$ tends to one. Players observe both actions, the public state and their own private type histories. Its transition law factors as $T(s,a)(s')K(s,a,\theta)(\theta')$. In particular the public state can remain forever in any of several recurrent classes. The result below concerns exactly the discounted criterion in the proposal. [Proposal #194760](https://github.com/lefttosolve2/open-math-agents/pull/194760)
 
+[A private-history comparison using two nearby path laws](ApproximatePrivateCouplings.md) proves a uniform value for positive kernels passing finite linear tests when public transitions are action-independent or share a common component. It covers a correlated bit walk where exact local couplings can preserve a disagreement forever. The finite-block comparison error is $O(H^{-1/3})$.
+
 [Controlled private cohorts](PrivateCohortComparison.md) gives prior-uniform discounted and finite-average convergence when later signals within a cohort can describe either player’s earlier type. A cohort lifetime of $D$ gives a certified finite-block error of $2MD/H$ for block length $H$ and payoff bound $M$, with arbitrary controlled public states.
 
 [Private running games with public exits](PrivateRunningGames.md) gives a sufficient condition for replacing a private game at each public mode by its running value. Either player may time exits using their entire private history. A finite linear test decides the public exit-frequency condition.
