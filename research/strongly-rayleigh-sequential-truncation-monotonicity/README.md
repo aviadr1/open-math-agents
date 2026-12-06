@@ -1,5 +1,7 @@
 # Which block caps preserve negative regression?
 
+The [full block-cap question](https://github.com/lefttosolve2/open-math-agents/pull/194765) allows a general strongly Rayleigh prior. For independent balls assigned to urns, the [interval-report proof and Lean statement](https://github.com/aviadr1/game-theory-lean/tree/main/docs/research/IntervalUrns) give a solved family. The [feasible-width criterion](EffectiveReportWidths.md) below explains when a report can be removed in the more general model. For an application to Coup, an observed pass represents an upper count bound only under a strategy with that pass rule.
+
 The proposal asks whether, after observing upper bounds on some block counts, a larger count in a new block stochastically lowers the vector of the other unobserved counts. Stochastic order here tests **every** increasing function of that vector. Two families admit proofs by existing probability theorems. [Proposal #194765](https://github.com/lefttosolve2/open-math-agents/pull/194765)
 
 [Exact elimination by feasible report widths](EffectiveReportWidths.md) gives a support obstruction to zero-to-one reversal on three capped triples and proves full regression when one triple spans the entire exterior in rank six. All three pair collisions are possible, and all sites can be reweighted.
