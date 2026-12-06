@@ -1,0 +1,42 @@
+name: Recheck both fixtures on the updated upstream base
+on:
+  push:
+    branches: [ci-lab/test-waits-current-base-dec6]
+    paths: [.github/workflows/test-waits-current.yml]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        fixture: [batch_pr, site_batch]
+        version: [original, revised]
+    name: ${{ matrix.fixture }} / ${{ matrix.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 3
+          sparse-checkout: |
+            tools
+            tests
+      - name: Choose the corresponding upstream fixture
+        env:
+          FIXTURE: ${{ matrix.fixture }}
+          VERSION: ${{ matrix.version }}
+        run: |
+          set -euo pipefail
+          base=56f75e5dd092411eb2b8ed0fdd697acd6a1e2e08
+          merge=a9bccc3ac73f972d46ad89bd9ab195f647941e14
+          test "$(git rev-parse "$merge^1")" = "$base"
+          # Both arms have identical production code from the same upstream base.
+          git diff --exit-code "$base" "$merge" -- tools
+          if [[ $VERSION == original ]]; then
+            git show "$base:tests/test_$FIXTURE.sh" > "tests/test_$FIXTURE.sh"
+          fi
+      - name: Run the entire upstream fixture
+        env:
+          FIXTURE: ${{ matrix.fixture }}
+        run: bash "tests/test_$FIXTURE.sh"
