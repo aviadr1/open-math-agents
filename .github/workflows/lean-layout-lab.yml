@@ -18,6 +18,7 @@ jobs:
     - &id001
       uses: actions/checkout@v4
       with:
+        fetch-depth: 2
         sparse-checkout: |-
           data
           tools
@@ -32,6 +33,22 @@ jobs:
         git -C "$OMA_FC" fetch -q --depth=1 https://github.com/google-deepmind/formal-conjectures "$pin"
         git -C "$OMA_FC" checkout -q FETCH_HEAD
         echo "PIN=$pin" >> "$GITHUB_ENV"
+    - name: Look up tree
+      uses: actions/cache/restore@v4
+      with:
+        path: |-
+          /mnt/oma/elan
+          /mnt/oma/fc/.lake
+        key: fork-layout-v1-47665131268-tree
+        lookup-only: 'true'
+      id: lookup_tree
+    - name: Look up image
+      uses: actions/cache/restore@v4
+      with:
+        path: /mnt/oma/lean.sqfs
+        key: fork-layout-v1-47665131268-image
+        lookup-only: 'true'
+      id: lookup_image
     - name: Build the upstream trusted tree
       run: |
         retry() { for i in 1 2 3 4; do "$@" && return 0; echo "attempt $i failed: $*"; sleep $((i * 20)); done; return 1; }
@@ -43,13 +60,17 @@ jobs:
         # refuse to save a tree that a check would have to rebuild (it would compile Mathlib, for hours)
         "$ELAN_HOME/bin/lake" build --no-build FormalConjecturesUtil FormalConjecturesForMathlib
         du -sh "$ELAN_HOME" "$OMA_FC/.lake"
+      if: steps.lookup_tree.outputs.cache-hit != 'true' || steps.lookup_image.outputs.cache-hit
+        != 'true'
     - name: Save tree
       uses: actions/cache/save@v4
       with:
         path: |-
           /mnt/oma/elan
           /mnt/oma/fc/.lake
-        key: fork-layout-v1-${{ github.run_id }}-tree
+        key: fork-layout-v1-47665131268-tree
+      if: steps.lookup_tree.outputs.cache-hit != 'true' || steps.lookup_image.outputs.cache-hit
+        != 'true'
     - name: Pack the same tree into a filesystem image
       run: |
         set -euo pipefail
@@ -57,11 +78,15 @@ jobs:
         df -h /mnt/oma
         mksquashfs "$ELAN_HOME" "$OMA_FC/.lake" /mnt/oma/lean.sqfs -noappend -comp zstd -Xcompression-level 3 -b 256K -processors 3 -no-progress
         stat -c 'image_bytes=%s' /mnt/oma/lean.sqfs
+      if: steps.lookup_tree.outputs.cache-hit != 'true' || steps.lookup_image.outputs.cache-hit
+        != 'true'
     - name: Save image
       uses: actions/cache/save@v4
       with:
         path: /mnt/oma/lean.sqfs
-        key: fork-layout-v1-${{ github.run_id }}-image
+        key: fork-layout-v1-47665131268-image
+      if: steps.lookup_tree.outputs.cache-hit != 'true' || steps.lookup_image.outputs.cache-hit
+        != 'true'
   pilot:
     needs: prepare
     runs-on: ubuntu-latest
@@ -86,14 +111,14 @@ jobs:
         path: |-
           /mnt/oma/elan
           /mnt/oma/fc/.lake
-        key: fork-layout-v1-${{ github.run_id }}-tree
+        key: fork-layout-v1-47665131268-tree
         fail-on-cache-miss: 'true'
     - name: Restore image
       uses: actions/cache/restore@v4
       if: matrix.arm == 'image'
       with:
         path: /mnt/oma/lean.sqfs
-        key: fork-layout-v1-${{ github.run_id }}-image
+        key: fork-layout-v1-47665131268-image
         fail-on-cache-miss: 'true'
     - name: Mount the writable image view
       if: matrix.arm == 'image'
@@ -128,6 +153,7 @@ jobs:
         mkdir -p proofs
         for file in "$first" "$second"; do
           git show "HEAD:$file" > "$file"
+          python3 -I tools/proof_checkout.py "$file"
           run_check "$file" accepted
         done
         # Same source and statement, with an ill-typed proof body. Require a real compiler rejection.
@@ -175,14 +201,14 @@ jobs:
         path: |-
           /mnt/oma/elan
           /mnt/oma/fc/.lake
-        key: fork-layout-v1-${{ github.run_id }}-tree
+        key: fork-layout-v1-47665131268-tree
         fail-on-cache-miss: 'true'
     - name: Restore image
       uses: actions/cache/restore@v4
       if: matrix.arm == 'image'
       with:
         path: /mnt/oma/lean.sqfs
-        key: fork-layout-v1-${{ github.run_id }}-image
+        key: fork-layout-v1-47665131268-image
         fail-on-cache-miss: 'true'
     - name: Mount the writable image view
       if: matrix.arm == 'image'
@@ -217,6 +243,7 @@ jobs:
         mkdir -p proofs
         for file in "$first" "$second"; do
           git show "HEAD:$file" > "$file"
+          python3 -I tools/proof_checkout.py "$file"
           run_check "$file" accepted
         done
         # Same source and statement, with an ill-typed proof body. Require a real compiler rejection.
