@@ -1,0 +1,8 @@
+# Batch checkout and shared Lean prerequisites
+
+The batch worker must reach a verdict on each submitted file, including its axiom audit. This benchmark records two fork experiments on accepted proofs and a deliberately ill-typed submission. It reports the time to the first verdict, the last verdict and the whole hosted job.
+
+- **Source checkout.** Compare eager checkout of merged statements and reductions with fetching the exact prerequisites as a batch uses them. Exercise the worker's full-source fallback afterwards. [Three paired runs](https://github.com/aviadr1/open-math-agents/actions/runs/47690175577) · [Full-history replication](https://github.com/aviadr1/open-math-agents/actions/runs/47690722515)
+- **Compiled dependencies.** Two different proofs share an Erdős 1052 reduction chain. Compare isolated checks with a worker that first compiles the trusted common prefix. Charge preparation to the same batch. The production-matched experiment starts both arms with all four previously warmed problem modules and changes an ancestor after the timed run to test stale-artifact handling. [Core-cache experiment](https://github.com/aviadr1/open-math-agents/actions/runs/47690400187) · [Production-matched experiment](https://github.com/aviadr1/open-math-agents/actions/runs/47690960920)
+
+[Results, individual job receipts, phase timings and executable workflows](https://github.com/aviadr1/open-math-agents/tree/evidence/lean-cache-layout-dec6/docs/ci-experiments/batch-prerequisite-replay) · [Repository workload that motivated these experiments](https://github.com/aviadr1/open-math-agents/tree/61bbed406663ba57333bcbf7e01708cdde6aa455/docs/ci-experiments/submission-locality)
