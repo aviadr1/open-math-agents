@@ -1,5 +1,7 @@
 # Conditional Negative Association for Interval Reports and Log-Concave Tilts in Generalized Competing Urns
 
+This directory preserves the zero-Mathlib proof, whose headline Lean theorem takes `BrandenHuhULCHyp R` as a hypothesis. The [maintained manuscript, PDF and Lean proof over the reals](https://github.com/aviadr1/game-theory-lean/tree/main/docs/research/IntervalUrns) discharge the interval-report result in the optional Mathlib project. The [general block-cap problem](https://github.com/lefttosolve2/open-math-agents/pull/194765) remains open beyond the competing-urn setting.
+
 A proof and pure Lean 4.36.0 formalization resolving **Chan (2025/2026, `arXiv:2509.06273`, Question 7.1)** and **Kahn–Neiman (2012, `arXiv:1001.0610`, §5)**, while recovering Chan's Theorems 1.2 (threshold reports) and 1.3 (exact-count reports) and generalizing to arbitrary non-identical ball laws (including zero probabilities) and product log-concave tilts with interval support.
 
 ## Main Results
