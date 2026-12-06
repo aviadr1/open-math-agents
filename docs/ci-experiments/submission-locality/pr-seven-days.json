@@ -1,0 +1,2326 @@
+[
+  {
+    "number": 215072,
+    "createdAt": "2026-12-06T18:54:02Z",
+    "files": [
+      {
+        "path": "proofs/mo-161728.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215071,
+    "createdAt": "2026-12-06T18:54:00Z",
+    "files": [
+      {
+        "path": "proofs/mo-160796.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215070,
+    "createdAt": "2026-12-06T18:53:46Z",
+    "files": [
+      {
+        "path": "proofs/mo-438546.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215069,
+    "createdAt": "2026-12-06T18:53:16Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a127441.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215068,
+    "createdAt": "2026-12-06T18:53:13Z",
+    "files": [
+      {
+        "path": "proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215067,
+    "createdAt": "2026-12-06T18:53:06Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a087200.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215066,
+    "createdAt": "2026-12-06T18:52:58Z",
+    "files": [
+      {
+        "path": "proofs/mo-278600.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-375813.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-386732.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-497373.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215065,
+    "createdAt": "2026-12-06T18:52:57Z",
+    "files": [
+      {
+        "path": "proofs/mo-446494.R3.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215064,
+    "createdAt": "2026-12-06T18:52:56Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a262526.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215063,
+    "createdAt": "2026-12-06T18:52:51Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a066888.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215062,
+    "createdAt": "2026-12-06T18:52:41Z",
+    "files": [
+      {
+        "path": "proofs/Erdos101.erdos_101.R1.H1.R1.H1.R4.H1.R3.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215061,
+    "createdAt": "2026-12-06T18:52:34Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a347228.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215060,
+    "createdAt": "2026-12-06T18:52:18Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a319178.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215059,
+    "createdAt": "2026-12-06T18:52:09Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2505.08211.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215058,
+    "createdAt": "2026-12-06T18:51:59Z",
+    "files": [
+      {
+        "path": "proofs/PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215057,
+    "createdAt": "2026-12-06T18:51:52Z",
+    "files": [
+      {
+        "path": "proofs/Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R3.H2.R1.H3.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/arxiv-2002.08737.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/arxiv-2003.13166.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/arxiv-2003.14233.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-328565.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/wp-nagata-s-conjecture-on-curves.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215056,
+    "createdAt": "2026-12-06T18:51:44Z",
+    "files": [
+      {
+        "path": "proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215055,
+    "createdAt": "2026-12-06T18:51:40Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a101349.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215054,
+    "createdAt": "2026-12-06T18:51:27Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a101349.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215053,
+    "createdAt": "2026-12-06T18:51:26Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a300869.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199271,
+    "createdAt": "2026-12-05T18:51:57Z",
+    "files": [
+      {
+        "path": "proofs/mo-105711.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199270,
+    "createdAt": "2026-12-05T18:51:54Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 199263,
+    "createdAt": "2026-12-05T18:49:38Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a331012.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 199258,
+    "createdAt": "2026-12-05T18:48:26Z",
+    "files": [
+      {
+        "path": "proofs/mo-203850.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199257,
+    "createdAt": "2026-12-05T18:48:21Z",
+    "files": [
+      {
+        "path": "proofs/mo-428499.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199256,
+    "createdAt": "2026-12-05T18:48:12Z",
+    "files": [
+      {
+        "path": "proofs/mo-125470.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199252,
+    "createdAt": "2026-12-05T18:46:57Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2607.14837.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199250,
+    "createdAt": "2026-12-05T18:46:24Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2606.29993.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2609.39917.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/arxiv-2606.29993.R1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/arxiv-2609.39917.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199244,
+    "createdAt": "2026-12-05T18:44:26Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a284352.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 199243,
+    "createdAt": "2026-12-05T18:44:25Z",
+    "files": [
+      {
+        "path": "proofs/mo-236590.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199240,
+    "createdAt": "2026-12-05T18:43:40Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2206.05572.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2309.00190.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2501.09455.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/arxiv-2206.05572.R1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/arxiv-2309.00190.R1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/arxiv-2501.09455.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199237,
+    "createdAt": "2026-12-05T18:43:08Z",
+    "files": [
+      {
+        "path": "proofs/mo-132005.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199235,
+    "createdAt": "2026-12-05T18:43:07Z",
+    "files": [
+      {
+        "path": "proofs/mo-224874.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199236,
+    "createdAt": "2026-12-05T18:43:07Z",
+    "files": [
+      {
+        "path": "reductions/Erdos19.erdos_19.R1.H1.R1.H2.R1.H1.R1.H4.R1.H1.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199234,
+    "createdAt": "2026-12-05T18:43:03Z",
+    "files": [
+      {
+        "path": "proofs/opg-chords-of-longest-cycles.R2.H2.R1.H1.R1.H2.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/opg-chords-of-longest-cycles.R2.H2.R1.H1.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199233,
+    "createdAt": "2026-12-05T18:43:00Z",
+    "files": [
+      {
+        "path": "proofs/mo-301559.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-301559.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199220,
+    "createdAt": "2026-12-05T18:39:21Z",
+    "files": [
+      {
+        "path": "proofs/Erdos200.erdos_200.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199218,
+    "createdAt": "2026-12-05T18:39:18Z",
+    "files": [
+      {
+        "path": "proofs/Erdos200.erdos_200.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199217,
+    "createdAt": "2026-12-05T18:39:07Z",
+    "files": [
+      {
+        "path": "proofs/Erdos1142.erdos_1142.R2.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/oeis-a088643.R1.H1.R2.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/oeis-a248593.R1.H2.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/oeis-a383580.R2.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 199215,
+    "createdAt": "2026-12-05T18:39:07Z",
+    "files": [
+      {
+        "path": "proofs/mo-209900.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193215,
+    "createdAt": "2026-12-04T18:54:00Z",
+    "files": [
+      {
+        "path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R2.H2.R3.H2.R1.H1.R2.H2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193214,
+    "createdAt": "2026-12-04T18:53:41Z",
+    "files": [
+      {
+        "path": "proofs/mo-369959.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-59173.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-369959.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-59173.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193213,
+    "createdAt": "2026-12-04T18:53:37Z",
+    "files": [
+      {
+        "path": "proofs/mo-206832.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-458299.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-506363.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/oeis-a159619.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/oeis-a279419.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/oeis-a352446.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/oeis-a382946.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/wp-are-there-infinitely-many-prime-quadruplets.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 193212,
+    "createdAt": "2026-12-04T18:53:30Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a137675.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193211,
+    "createdAt": "2026-12-04T18:52:48Z",
+    "files": [
+      {
+        "path": "proofs/mo-468334.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193210,
+    "createdAt": "2026-12-04T18:52:36Z",
+    "files": [
+      {
+        "path": "proofs/mo-489584.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193209,
+    "createdAt": "2026-12-04T18:52:21Z",
+    "files": [
+      {
+        "path": "proofs/mo-498158.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193207,
+    "createdAt": "2026-12-04T18:51:20Z",
+    "files": [
+      {
+        "path": "proofs/mo-19486.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-19486.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193205,
+    "createdAt": "2026-12-04T18:51:13Z",
+    "files": [
+      {
+        "path": "proofs/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R2.H2.R1.H4.R1.H2.R2.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193206,
+    "createdAt": "2026-12-04T18:51:12Z",
+    "files": [
+      {
+        "path": "proofs/WeierstrassCurve.Affine.Rat.weakBSD.R3.H1.R3.H1.R1.H1.R1.H1.R1.H2.R1.H3.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193204,
+    "createdAt": "2026-12-04T18:51:04Z",
+    "files": [
+      {
+        "path": "proofs/mo-327731.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-327731.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193203,
+    "createdAt": "2026-12-04T18:50:46Z",
+    "files": [
+      {
+        "path": "proofs/mo-360759.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193202,
+    "createdAt": "2026-12-04T18:50:38Z",
+    "files": [
+      {
+        "path": "proofs/mo-259540.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-259540.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193200,
+    "createdAt": "2026-12-04T18:50:04Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-1911.12041.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2309.01893.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193199,
+    "createdAt": "2026-12-04T18:49:42Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a338790.R1.H2.R1.H2.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/wp-perfect-1-factorization-conjecture.R1.H2.R1.H2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193198,
+    "createdAt": "2026-12-04T18:49:24Z",
+    "files": [
+      {
+        "path": "proofs/mo-348763.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193197,
+    "createdAt": "2026-12-04T18:49:08Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a002760.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 193196,
+    "createdAt": "2026-12-04T18:48:39Z",
+    "files": [
+      {
+        "path": "proofs/Erdos393.erdos_393.R1.H2.R1.H2.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/Erdos393.erdos_393.variants.infinitely_often_one.R1.H2.R1.H2.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/oeis-a093328.R1.H2.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/oeis-a108069.R3.H2.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/oeis-a389835.R2.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193195,
+    "createdAt": "2026-12-04T18:48:33Z",
+    "files": [
+      {
+        "path": "content/proposals/ouyang-one-sided-restricted-sumsets-all-primes.json",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 193194,
+    "createdAt": "2026-12-04T18:48:32Z",
+    "files": [
+      {
+        "path": "content/proposals/rainbow-partite-matching-exact-minimum-offset.json",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187532,
+    "createdAt": "2026-12-03T18:53:38Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2303.15045.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187531,
+    "createdAt": "2026-12-03T18:53:22Z",
+    "files": [
+      {
+        "path": "proofs/mo-282319.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187530,
+    "createdAt": "2026-12-03T18:53:05Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a400277.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187529,
+    "createdAt": "2026-12-03T18:51:29Z",
+    "files": [
+      {
+        "path": "proofs/mo-380524.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187528,
+    "createdAt": "2026-12-03T18:51:11Z",
+    "files": [
+      {
+        "path": "proofs/mo-369793.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187527,
+    "createdAt": "2026-12-03T18:51:06Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a208249.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187526,
+    "createdAt": "2026-12-03T18:50:16Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a145376.R2.H3.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187525,
+    "createdAt": "2026-12-03T18:50:14Z",
+    "files": [
+      {
+        "path": "proofs/mo-459677.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-461210.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-459677.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-461210.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187524,
+    "createdAt": "2026-12-03T18:50:09Z",
+    "files": [
+      {
+        "path": "proofs/mo-235697.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187523,
+    "createdAt": "2026-12-03T18:49:40Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-1905.03369.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2012.15478.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-120589.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-13805.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-138353.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-215062.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-230176.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-248275.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-252352.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-262348.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-273641.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-308706.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-344658.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-348612.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-350238.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-365760.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-369505.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-376639.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-402282.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-434018.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-457634.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-484571.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187522,
+    "createdAt": "2026-12-03T18:47:29Z",
+    "files": [
+      {
+        "path": "proofs/Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H2.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H3.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/Erdos1.erdos_1.variants.least_N_9.R2.H2.R1.H2.R1.H3.R1.H1.R1.H4.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187521,
+    "createdAt": "2026-12-03T18:47:25Z",
+    "files": [
+      {
+        "path": "proofs/Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1.H3.R1.H2.R2.H2.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 187520,
+    "createdAt": "2026-12-03T18:47:06Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2509.02365.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187519,
+    "createdAt": "2026-12-03T18:47:05Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2505.08296.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187518,
+    "createdAt": "2026-12-03T18:47:02Z",
+    "files": [
+      {
+        "path": "proofs/mo-452771.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187517,
+    "createdAt": "2026-12-03T18:46:58Z",
+    "files": [
+      {
+        "path": "proofs/mo-352320.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187516,
+    "createdAt": "2026-12-03T18:46:03Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-1910.02916.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2101.04517.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2112.01268.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2203.11037.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2209.11874.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2302.13040.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2502.02143.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2602.04034.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2604.15189.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2611.02025.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-233082.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-281165.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-287569.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-30976.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-482783.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-507083.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-80910.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-96334.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187515,
+    "createdAt": "2026-12-03T18:46:00Z",
+    "files": [
+      {
+        "path": "reductions/mo-105613.R2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187514,
+    "createdAt": "2026-12-03T18:45:23Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a182167.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 187513,
+    "createdAt": "2026-12-03T18:43:59Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a179481.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184976,
+    "createdAt": "2026-12-02T18:53:23Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2609.08431.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-163851.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-236372.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-269516.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-372794.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-410046.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-420574.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-479063.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184975,
+    "createdAt": "2026-12-02T18:53:21Z",
+    "files": [
+      {
+        "path": "reductions/Erdos128.erdos_128.R3.H2.R3.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184974,
+    "createdAt": "2026-12-02T18:53:18Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-1803.08417.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2103.13182.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/arxiv-2511.22346.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-309980.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-77549.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184973,
+    "createdAt": "2026-12-02T18:53:17Z",
+    "files": [
+      {
+        "path": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R3.H2.R2.H1.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184971,
+    "createdAt": "2026-12-02T18:51:37Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-1803.08417.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184970,
+    "createdAt": "2026-12-02T18:51:33Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-1806.08497.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184969,
+    "createdAt": "2026-12-02T18:51:23Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-1905.02045.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-232650.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-299939.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-354390.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-383132.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-387071.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-402900.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-436269.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-57962.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184967,
+    "createdAt": "2026-12-02T18:51:08Z",
+    "files": [
+      {
+        "path": "proofs/mo-187495.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-244100.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-371184.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-456634.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-511701.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-89072.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-187495.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-244100.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-371184.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-456634.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-511701.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mo-89072.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184962,
+    "createdAt": "2026-12-02T18:50:00Z",
+    "files": [
+      {
+        "path": "proofs/mse-1045712.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1069918.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1207037.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1309677.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1324627.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1460704.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1468612.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1530157.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1588116.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1599165.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1640914.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1683475.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-172140.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1733683.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-1986502.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2063459.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2137701.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2235034.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2245022.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-226855.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2272182.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2318571.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2585128.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2941015.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-2981975.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-310528.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-3238575.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-330891.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-3404897.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-3778987.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-3860567.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-389725.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-3983738.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-403090.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-4145654.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-4230110.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-4346355.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-4677613.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-4694159.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-4769278.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-513889.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-557748.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-568517.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-619186.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-728801.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-742358.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-818472.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-871266.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-98665.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-99345.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1045712.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1069918.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1207037.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1309677.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1324627.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1460704.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1468612.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1530157.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1588116.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1599165.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1640914.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1683475.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-172140.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1733683.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1986502.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2063459.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2137701.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2235034.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2245022.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-226855.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2272182.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2318571.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2585128.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2941015.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-2981975.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-310528.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-3238575.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-330891.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-3404897.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-3778987.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-3860567.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-389725.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-3983738.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-403090.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-4145654.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-4230110.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-4346355.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-4677613.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-4694159.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-4769278.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-513889.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-557748.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-568517.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-619186.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-728801.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-742358.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-818472.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-871266.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-98665.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-99345.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184959,
+    "createdAt": "2026-12-02T18:46:32Z",
+    "files": [
+      {
+        "path": "proofs/mo-209974.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184958,
+    "createdAt": "2026-12-02T18:46:31Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2608.18402.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184957,
+    "createdAt": "2026-12-02T18:46:30Z",
+    "files": [
+      {
+        "path": "proofs/mo-129351.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-369054.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184955,
+    "createdAt": "2026-12-02T18:45:13Z",
+    "files": [
+      {
+        "path": "proofs/mo-374511.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184953,
+    "createdAt": "2026-12-02T18:42:56Z",
+    "files": [
+      {
+        "path": "proofs/mo-75127.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184952,
+    "createdAt": "2026-12-02T18:42:06Z",
+    "files": [
+      {
+        "path": "proofs/mo-323458.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184951,
+    "createdAt": "2026-12-02T18:42:05Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2402.00158.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184950,
+    "createdAt": "2026-12-02T18:42:04Z",
+    "files": [
+      {
+        "path": "proofs/mo-273748.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184940,
+    "createdAt": "2026-12-02T18:34:33Z",
+    "files": [
+      {
+        "path": "proofs/mo-368023.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184939,
+    "createdAt": "2026-12-02T18:34:18Z",
+    "files": [
+      {
+        "path": "proofs/mo-225412.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-98322.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 184938,
+    "createdAt": "2026-12-02T18:34:18Z",
+    "files": [
+      {
+        "path": "proofs/mse-1330815.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-15188.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-368552.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-496784.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mse-881654.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-1330815.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-15188.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-368552.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-496784.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "statements/mse-881654.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172726,
+    "createdAt": "2026-12-01T18:54:08Z",
+    "files": [
+      {
+        "path": "proofs/mo-393090.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172724,
+    "createdAt": "2026-12-01T18:54:07Z",
+    "files": [
+      {
+        "path": "proofs/mo-421926.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172723,
+    "createdAt": "2026-12-01T18:54:03Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a019319.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172721,
+    "createdAt": "2026-12-01T18:53:42Z",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R1.H2.R1.H1.R2.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 172720,
+    "createdAt": "2026-12-01T18:53:35Z",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 172719,
+    "createdAt": "2026-12-01T18:53:34Z",
+    "files": [
+      {
+        "path": "statements/mo-144917.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172718,
+    "createdAt": "2026-12-01T18:53:30Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a000522.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 172717,
+    "createdAt": "2026-12-01T18:53:29Z",
+    "files": [
+      {
+        "path": "proofs/Erdos101.erdos_101.R1.H1.R2.H2.R2.H2.R2.H3.R2.H2.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/Erdos101.erdos_101.R1.H2.R2.H2.R3.H1.R1.H3.R1.H1.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/Erdos101.erdos_101.R3.H2.R2.H2.R2.H2.R3.H2.R1.H2.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R2.H2.R2.H2.R3.H1.R3.H1.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R2.H2.R3.H1.R1.H1.R2.H1.R2.H1.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R2.H1.R1.H1.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H1.R2.H2.R1.H2.R2.H1.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R2.H2.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 172716,
+    "createdAt": "2026-12-01T18:53:26Z",
+    "files": [
+      {
+        "path": "reductions/oeis-a203527.R1.H1.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172715,
+    "createdAt": "2026-12-01T18:53:25Z",
+    "files": [
+      {
+        "path": "reductions/Erdos82.erdos_82.R3.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172714,
+    "createdAt": "2026-12-01T18:53:24Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a107393.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 172711,
+    "createdAt": "2026-12-01T18:53:23Z",
+    "files": [
+      {
+        "path": "proofs/OeisA259667.conjecture_1.R1.H2.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172712,
+    "createdAt": "2026-12-01T18:53:23Z",
+    "files": [
+      {
+        "path": "reductions/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R1.H2.R1.H3.R2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172713,
+    "createdAt": "2026-12-01T18:53:23Z",
+    "files": [
+      {
+        "path": "reductions/opg-sets-with-distinct-subset-sums.R2.H2.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172710,
+    "createdAt": "2026-12-01T18:53:22Z",
+    "files": [
+      {
+        "path": "proofs/Erdos1160.erdos_1160.variants.sum.R2.H2.R1.H3.R1.H1.R1.H2.R1.H1.R1.H2.R1.H3.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 172709,
+    "createdAt": "2026-12-01T18:53:18Z",
+    "files": [
+      {
+        "path": "proofs/arxiv-2609.13765.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 172708,
+    "createdAt": "2026-12-01T18:53:01Z",
+    "files": [
+      {
+        "path": "proofs/Erdos142.erdos_142.variants.lower.R13.H2.R2.H2.R1.H1.R1.H2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172707,
+    "createdAt": "2026-12-01T18:52:58Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a229110.R1.H2.R2.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172706,
+    "createdAt": "2026-12-01T18:52:42Z",
+    "files": [
+      {
+        "path": "content/proposals/minc-wang-nonvanishing-hadamard-permanent.json",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 172705,
+    "createdAt": "2026-12-01T18:52:32Z",
+    "files": [
+      {
+        "path": "statements/mo-167994.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162697,
+    "createdAt": "2026-11-30T18:54:05Z",
+    "files": [
+      {
+        "path": "proofs/MonochromaticQuantumGraph.eqSystem6_no_solution_ge3.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 162696,
+    "createdAt": "2026-11-30T18:53:47Z",
+    "files": [
+      {
+        "path": "statements/mo-422909.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162694,
+    "createdAt": "2026-11-30T18:53:38Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a269329.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162692,
+    "createdAt": "2026-11-30T18:53:34Z",
+    "files": [
+      {
+        "path": "statements/mo-156496.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162691,
+    "createdAt": "2026-11-30T18:53:32Z",
+    "files": [
+      {
+        "path": "reductions/oeis-a196779.R2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162690,
+    "createdAt": "2026-11-30T18:53:32Z",
+    "files": [
+      {
+        "path": "reductions/oeis-a099118.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162689,
+    "createdAt": "2026-11-30T18:53:30Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a269329.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162688,
+    "createdAt": "2026-11-30T18:53:30Z",
+    "files": [
+      {
+        "path": "statements/mo-214610.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162687,
+    "createdAt": "2026-11-30T18:53:26Z",
+    "files": [
+      {
+        "path": "proofs/OeisA259667.conjecture_1.R1.H2.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162686,
+    "createdAt": "2026-11-30T18:53:18Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a003459.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 162684,
+    "createdAt": "2026-11-30T18:52:25Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a250162.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 162683,
+    "createdAt": "2026-11-30T18:52:23Z",
+    "files": [
+      {
+        "path": "proofs/EllipticCurveRank.RatEllipticCurve.half_rank_zero_and_half_rank_one.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162681,
+    "createdAt": "2026-11-30T18:52:20Z",
+    "files": [
+      {
+        "path": "proofs/oeis-a387731.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162682,
+    "createdAt": "2026-11-30T18:52:20Z",
+    "files": [
+      {
+        "path": "statements/mo-449939.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162680,
+    "createdAt": "2026-11-30T18:52:16Z",
+    "files": [
+      {
+        "path": "proofs/mo-370799.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162679,
+    "createdAt": "2026-11-30T18:52:07Z",
+    "files": [
+      {
+        "path": "reductions/oeis-a223942.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162678,
+    "createdAt": "2026-11-30T18:51:57Z",
+    "files": [
+      {
+        "path": "proofs/mo-194606.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162675,
+    "createdAt": "2026-11-30T18:51:21Z",
+    "files": [
+      {
+        "path": "statements/mo-14321.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162674,
+    "createdAt": "2026-11-30T18:51:14Z",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H2.R1.H3.R1.H1.R41.H2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 162673,
+    "createdAt": "2026-11-30T18:51:10Z",
+    "files": [
+      {
+        "path": "reductions/oeis-a066881.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  }
+]

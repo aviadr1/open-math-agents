@@ -1,0 +1,1455 @@
+{
+  "OMAReductions.R_AlgebraicNormality_irrational_algebraic_absolutely_normal_R1": {
+    "blob": "10b8744551f9571a5a2a5a2aa4adee855fb2950a",
+    "imports": [
+      "FormalConjectures.Wikipedia.AlgebraicNormality"
+    ],
+    "path": "reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.lean"
+  },
+  "OMAReductions.R_AlgebraicNormality_irrational_algebraic_absolutely_normal_R1_H3_R1": {
+    "blob": "f05c3526aeb72f2d80841aea8f8e5282ed27efee",
+    "imports": [
+      "OMAReductions.R_AlgebraicNormality_irrational_algebraic_absolutely_normal_R1"
+    ],
+    "path": "reductions/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.lean"
+  },
+  "OMAReductions.R_CunninghamChain_infinitely_many_firstKind_chains_R1": {
+    "blob": "7288dbedc1c73999fbeedea891520384ddfdd10f",
+    "imports": [
+      "FormalConjectures.Arxiv.\u00ab1104.1579\u00bb.CunninghamChain"
+    ],
+    "path": "reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.lean"
+  },
+  "OMAReductions.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1": {
+    "blob": "21a569bcd9e542babeb86ecf895711ae80a02831",
+    "imports": [
+      "OMAReductions.R_CunninghamChain_infinitely_many_firstKind_chains_R1",
+      "Mathlib.FieldTheory.Finite.Basic"
+    ],
+    "path": "reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1_H1_R1": {
+    "blob": "38e1cf58172bfdc9f6094eb46d009907ff8ce41c",
+    "imports": [
+      "OMAReductions.R_CunninghamChain_infinitely_many_firstKind_chains_R1_H2_R1"
+    ],
+    "path": "reductions/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_Erdos101_erdos_101_R1": {
+    "blob": "2a248dc3a627d1cac790dd49d5fd759cc994ddcf",
+    "imports": [
+      "FormalConjectures.ErdosProblems.\u00ab101\u00bb",
+      "Mathlib.Algebra.MvPolynomial.Polynomial"
+    ],
+    "path": "reductions/Erdos101.erdos_101.R1.lean"
+  },
+  "OMAReductions.R_Erdos101_erdos_101_R1_H1_R1": {
+    "blob": "94873fa299c47769adc692db39c94390d3982984",
+    "imports": [
+      "OMAReductions.R_Erdos101_erdos_101_R1"
+    ],
+    "path": "reductions/Erdos101.erdos_101.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_Erdos101_erdos_101_R1_H1_R1_H1_R4": {
+    "blob": "8707d0bb8f426366c8612ec5cd87cd1b0c4f746f",
+    "imports": [
+      "OMAReductions.R_Erdos101_erdos_101_R1_H1_R1"
+    ],
+    "path": "reductions/Erdos101.erdos_101.R1.H1.R1.H1.R4.lean"
+  },
+  "OMAReductions.R_Erdos101_erdos_101_R1_H1_R1_H1_R4_H1_R3": {
+    "blob": "28524de6679575d0339584d6f4f2bbbc1281a9fe",
+    "imports": [
+      "OMAReductions.R_Erdos101_erdos_101_R1_H1_R1_H1_R4"
+    ],
+    "path": "reductions/Erdos101.erdos_101.R1.H1.R1.H1.R4.H1.R3.lean"
+  },
+  "OMAReductions.R_Erdos101_erdos_101_R1_H1_R6": {
+    "blob": "16c93698350de756ac2a0a4eee8ad751cb4a63b3",
+    "imports": [
+      "OMAReductions.R_Erdos101_erdos_101_R1"
+    ],
+    "path": "reductions/Erdos101.erdos_101.R1.H1.R6.lean"
+  },
+  "OMAReductions.R_Erdos101_erdos_101_R1_H1_R6_H2_R1": {
+    "blob": "1dd14ada5cda61e21d4300f10c1c18fd4b89e0b3",
+    "imports": [
+      "OMAReductions.R_Erdos101_erdos_101_R1_H1_R6"
+    ],
+    "path": "reductions/Erdos101.erdos_101.R1.H1.R6.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos101_erdos_101_R1_H1_R6_H2_R1_H2_R3": {
+    "blob": "e9645272ea699c5467db0b81b99787230e6f8f13",
+    "imports": [
+      "OMAReductions.R_Erdos101_erdos_101_R1_H1_R6_H2_R1"
+    ],
+    "path": "reductions/Erdos101.erdos_101.R1.H1.R6.H2.R1.H2.R3.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1": {
+    "blob": "10c01c7ff558c9e08596993653aaa0a764ad4189",
+    "imports": [
+      "FormalConjectures.ErdosProblems.\u00ab1052\u00bb"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1": {
+    "blob": "9a775dfe13dc1cb9b6a25ce9198272af8b55f882",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2": {
+    "blob": "7b946a2f549cf79ebedf91c85916757e76a19ba4",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H1_R3": {
+    "blob": "965747079509639464d1a2b94c59f7540452b90f",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R3.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H1_R3_H3_R1": {
+    "blob": "f5914bd3c8adb9f19ab724e216422f978e5ea2f2",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H1_R3",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R3.H3.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1": {
+    "blob": "cbb272e2262aaf49f5015d219d5770e1862bd0b9",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1_H1_R2": {
+    "blob": "47d067a9431e423d93156f468e1fdd03adc51782",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H1.R2.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1_H2_R1": {
+    "blob": "16aaaa23aedcceaa8f26e8e86610169ec7c875f0",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1_H2_R1_H1_R2": {
+    "blob": "c82dd5359ee2506075409b7edc1846508c631209",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1_H2_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H2.R1.H1.R2.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1_H2_R2": {
+    "blob": "2713a030dbb0b889cc3073a8a48701116b604b4d",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H2.R2.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R2": {
+    "blob": "b9e75c0e0bee5011e81ff3a15156838246603009",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R2_H3_R2": {
+    "blob": "8451624b593a99ea2ae23bfde52f5fccd0d152dd",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2_H2_R2",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R7": {
+    "blob": "aa3263dcda81fe5908d81fddc11d4a5405273f03",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R7.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R7_H3_R1": {
+    "blob": "95654b470cba6961e200f23aa8aac7e01c107951",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R7"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R1.H2.R7.H3.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2": {
+    "blob": "c5f40fc45e3bbb0fe864d5dab587d9088818cec6",
+    "imports": [
+      "FormalConjectures.ErdosProblems.\u00ab1052\u00bb"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1": {
+    "blob": "cca04f5f96b85d84576a88316d7d7cc5a2caeece",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H1.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1": {
+    "blob": "9d59b1f15f398aa945dde0a6339e0b9dd0a6e135",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1_H2_R3": {
+    "blob": "9829d9de294aad8b16dd28ee920c92258ce4473a",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1",
+      "Mathlib.NumberTheory.Padics.PadicVal.Basic"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1_H2_R3_H2_R3": {
+    "blob": "3ae9b571e5f069a654a4d43041ce8024ee4d5f53",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1_H2_R3",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1_H2_R3_H2_R3_H2_R1": {
+    "blob": "e9cd52cd0a366cc5be48aacd9d5c226663cd94e4",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R1_H2_R3_H2_R3",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R6": {
+    "blob": "a3c3c529032ebfd45136fa7f04d96ca566bcb44e",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H2.R6.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R6_H2_R1": {
+    "blob": "a0a818225dd1265e8faa9e627f25def758afad3f",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R6"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H2.R6.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R6_H2_R1_H2_R1": {
+    "blob": "2fc01c71b2ebb24cef23325ad66e3bfde99e4a4a",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R6_H2_R1"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H2.R6.H2.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R6_H2_R1_H2_R1_H1_R1": {
+    "blob": "3d053880c24812923c29baa56f055d5f6902cfc4",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R6_H2_R1_H2_R1",
+      "Mathlib.NumberTheory.LucasLehmer"
+    ],
+    "path": "reductions/Erdos1052.erdos_1052.R2.H2.R6.H2.R1.H2.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1": {
+    "blob": "23dad8a093406e5551c65a39a7117e813dbc5985",
+    "imports": [
+      "FormalConjectures.ErdosProblems.\u00ab1057\u00bb"
+    ],
+    "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.lean"
+  },
+  "OMAReductions.R_Erdos396_erdos_396_R2": {
+    "blob": "ea7d3fd2558cca92a16258c1c8148acfaa1c3e1a",
+    "imports": [
+      "FormalConjectures.ErdosProblems.\u00ab396\u00bb",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos396.erdos_396.R2.lean"
+  },
+  "OMAReductions.R_Erdos396_erdos_396_R2_H2_R2": {
+    "blob": "16009720cfe8e4cc66c9ff98fb002b6a9af58c8a",
+    "imports": [
+      "OMAReductions.R_Erdos396_erdos_396_R2",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos396.erdos_396.R2.H2.R2.lean"
+  },
+  "OMAReductions.R_Erdos396_erdos_396_R2_H2_R2_H2_R1": {
+    "blob": "ac0ff8a9a7ea1a1d52e593fce5c41bc5fc72eb5d",
+    "imports": [
+      "OMAReductions.R_Erdos396_erdos_396_R2_H2_R2",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos396.erdos_396.R2.H2.R2.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos396_erdos_396_R2_H2_R2_H2_R1_H2_R3": {
+    "blob": "67f9e7f105f7eb20645994b62b0c516a2356df91",
+    "imports": [
+      "OMAReductions.R_Erdos396_erdos_396_R2_H2_R2_H2_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R3.lean"
+  },
+  "OMAReductions.R_Erdos396_erdos_396_R2_H2_R2_H2_R1_H2_R3_H2_R1": {
+    "blob": "46d04b46e0654a2e8c08dc0c89230b51462091ea",
+    "imports": [
+      "OMAReductions.R_Erdos396_erdos_396_R2_H2_R2_H2_R1_H2_R3",
+      "Mathlib"
+    ],
+    "path": "reductions/Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R3.H2.R1.lean"
+  },
+  "OMAReductions.R_Erdos59_erdos_59_variants_big_o_R1": {
+    "blob": "309e49820994b3c0774a768296e3e299154c9ae2",
+    "imports": [
+      "FormalConjectures.ErdosProblems.\u00ab59\u00bb"
+    ],
+    "path": "reductions/Erdos59.erdos_59.variants.big_o.R1.lean"
+  },
+  "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2": {
+    "blob": "9bf688fdbeeafec54449b9f6cfac5a7a0dd04a47",
+    "imports": [
+      "FormalConjectures.Millennium.NavierStokes",
+      "Mathlib.Tactic"
+    ],
+    "path": "reductions/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.lean"
+  },
+  "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R1": {
+    "blob": "0ffbb48b15cbc7c24fc596f3c1f88707d9fb261e",
+    "imports": [
+      "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2",
+      "Mathlib.Tactic"
+    ],
+    "path": "reductions/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.lean"
+  },
+  "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R1_H2_R1": {
+    "blob": "34250fb16c2bf551b562e2fb1d961e03319740eb",
+    "imports": [
+      "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R1",
+      "Mathlib.Tactic"
+    ],
+    "path": "reductions/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R1_H2_R1_H2_R1": {
+    "blob": "b66ed9770602c26aa7e5e94727fa313f8805c363",
+    "imports": [
+      "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R1_H2_R1",
+      "Mathlib.Tactic"
+    ],
+    "path": "reductions/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.H2.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_PerfectNumbers_odd_perfect_number_conjecture_R1": {
+    "blob": "6aaf6a599c3d65929430fb8f1d0659eeb9abd085",
+    "imports": [
+      "FormalConjectures.Wikipedia.PerfectNumbers"
+    ],
+    "path": "reductions/PerfectNumbers.odd_perfect_number_conjecture.R1.lean"
+  },
+  "OMAReductions.R_PerfectNumbers_odd_perfect_number_conjecture_R1_H1_R1": {
+    "blob": "f63fbd32f5bbf268e4d0258c0c85bcaa904b22d9",
+    "imports": [
+      "OMAReductions.R_PerfectNumbers_odd_perfect_number_conjecture_R1"
+    ],
+    "path": "reductions/PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_PerfectNumbers_odd_perfect_number_conjecture_R1_H1_R1_H2_R1": {
+    "blob": "634cdfaea447342a58e4bfecb013fc3def99c5c5",
+    "imports": [
+      "OMAReductions.R_PerfectNumbers_odd_perfect_number_conjecture_R1_H1_R1"
+    ],
+    "path": "reductions/PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_PerfectNumbers_odd_perfect_number_conjecture_R1_H1_R1_H2_R1_H2_R1": {
+    "blob": "ee6700823e690fdb33ae58e8120d3afbce5a8d6f",
+    "imports": [
+      "OMAReductions.R_PerfectNumbers_odd_perfect_number_conjecture_R1_H1_R1_H2_R1"
+    ],
+    "path": "reductions/PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.H2.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_arxiv_2206_08606_R1": null,
+  "OMAReductions.R_arxiv_2501_02639_R1": null,
+  "OMAReductions.R_mo_316709_R1": {
+    "blob": "f94baea82b091595ed4113dce0ee8258ea2694d6",
+    "imports": [
+      "OMAStatements.S_mo_316709",
+      "Mathlib"
+    ],
+    "path": "reductions/mo-316709.R1.lean"
+  },
+  "OMAReductions.R_mo_316709_R1_H2_R1": {
+    "blob": "6b69aa91f43b58c30f7c41c2284425b72200c6b0",
+    "imports": [
+      "OMAReductions.R_mo_316709_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/mo-316709.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_mo_446494_R3": {
+    "blob": "762614ab8bb3025e77b90025fbdd9586731f3e8c",
+    "imports": [
+      "OMAStatements.S_mo_446494"
+    ],
+    "path": "reductions/mo-446494.R3.lean"
+  },
+  "OMAReductions.R_mo_44865_R1": {
+    "blob": "fe70bf1360d4f76f5ddd34c222a25c7415daff2a",
+    "imports": [
+      "OMAStatements.S_mo_44865"
+    ],
+    "path": "reductions/mo-44865.R1.lean"
+  },
+  "OMAReductions.R_oeis_a062251_R1": {
+    "blob": "6071321805ad4306c1ef29fd06a6906f4c23ecaa",
+    "imports": [
+      "OMAStatements.S_oeis_a062251"
+    ],
+    "path": "reductions/oeis-a062251.R1.lean"
+  },
+  "OMAReductions.R_oeis_a062251_R1_H2_R1": {
+    "blob": "fb435274b52da2699cdcd148ae59a22506f43d9f",
+    "imports": [
+      "OMAReductions.R_oeis_a062251_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a062251.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a064807_R1": {
+    "blob": "9f926684d7351a13087790f370a7cd41c5f27abc",
+    "imports": [
+      "OMAStatements.S_oeis_a064807",
+      "Mathlib.NumberTheory.ArithmeticFunction.Misc",
+      "Mathlib.NumberTheory.LucasLehmer",
+      "Mathlib.Tactic.IntervalCases",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Tactic.Ring"
+    ],
+    "path": "reductions/oeis-a064807.R1.lean"
+  },
+  "OMAReductions.R_oeis_a064807_R1_H2_R2": {
+    "blob": "f8a0c0bdef68a929593a54dbde07180d6edf9e38",
+    "imports": [
+      "OMAReductions.R_oeis_a064807_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a064807.R1.H2.R2.lean"
+  },
+  "OMAReductions.R_oeis_a064807_R1_H2_R2_H2_R1": {
+    "blob": "a0e530382441f4b16ceebe4aa8d898d54dfdae2e",
+    "imports": [
+      "OMAReductions.R_oeis_a064807_R1_H2_R2",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a064807.R1.H2.R2.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a066888_R1": {
+    "blob": "0b339e68c38afa9b721150304384a669ad998bd1",
+    "imports": [
+      "OMAStatements.S_oeis_a066888"
+    ],
+    "path": "reductions/oeis-a066888.R1.lean"
+  },
+  "OMAReductions.R_oeis_a066888_R1_H2_R1": {
+    "blob": "dca25cecc80df10efbb17b8402a7a1aa244e80bf",
+    "imports": [
+      "OMAReductions.R_oeis_a066888_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a066888.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a069837_R1": {
+    "blob": "0d12198553b7ad52ff12af7e6cb363ca14fae227",
+    "imports": [
+      "OMAStatements.S_oeis_a069837",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a069837.R1.lean"
+  },
+  "OMAReductions.R_oeis_a069837_R1_H2_R1": {
+    "blob": "a08b21963a468d734f4f17cde80df7a5a0685a55",
+    "imports": [
+      "OMAReductions.R_oeis_a069837_R1"
+    ],
+    "path": "reductions/oeis-a069837.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a072341_R1": {
+    "blob": "ee95b837b8d31fbc363606c55f02a65a4f916c79",
+    "imports": [
+      "OMAStatements.S_oeis_a072341"
+    ],
+    "path": "reductions/oeis-a072341.R1.lean"
+  },
+  "OMAReductions.R_oeis_a072341_R1_H2_R1": {
+    "blob": "e1cb1a074499282045fa2553230e7fbc1acc3e30",
+    "imports": [
+      "OMAReductions.R_oeis_a072341_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a072341.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a078611_R1": {
+    "blob": "e531b50307cbc8cd5567f4aa6bc22f4ff64c75ff",
+    "imports": [
+      "OMAStatements.S_oeis_a078611"
+    ],
+    "path": "reductions/oeis-a078611.R1.lean"
+  },
+  "OMAReductions.R_oeis_a087200_R1": {
+    "blob": "12541b665a2c0e0ff15b10e3f0f5f8a3db3658ec",
+    "imports": [
+      "OMAStatements.S_oeis_a087200"
+    ],
+    "path": "reductions/oeis-a087200.R1.lean"
+  },
+  "OMAReductions.R_oeis_a089348_R1": {
+    "blob": "8cf65954e5ffa53a26eed321076263d6bfd57b49",
+    "imports": [
+      "OMAStatements.S_oeis_a089348"
+    ],
+    "path": "reductions/oeis-a089348.R1.lean"
+  },
+  "OMAReductions.R_oeis_a090680_R1": {
+    "blob": "91edafc783a03142a7e06bd98d77993403232256",
+    "imports": [
+      "OMAStatements.S_oeis_a090680",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a090680.R1.lean"
+  },
+  "OMAReductions.R_oeis_a090680_R1_H2_R1": {
+    "blob": "51df493f33a4721f6a56f5c705af499bd2a76c34",
+    "imports": [
+      "OMAReductions.R_oeis_a090680_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a090680.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a101349_R1": {
+    "blob": "3607298f356b963d253e581f876120c14d5d651a",
+    "imports": [
+      "OMAStatements.S_oeis_a101349"
+    ],
+    "path": "reductions/oeis-a101349.R1.lean"
+  },
+  "OMAReductions.R_oeis_a127441_R1": {
+    "blob": "d5fe0a348444d182a75457fb33d2e91ecd644235",
+    "imports": [
+      "OMAStatements.S_oeis_a127441"
+    ],
+    "path": "reductions/oeis-a127441.R1.lean"
+  },
+  "OMAReductions.R_oeis_a127441_R1_H2_R1": {
+    "blob": "7c8cb682698be3d79efc581b4b75dd82e34f6d5d",
+    "imports": [
+      "OMAReductions.R_oeis_a127441_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a127441.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a143224_R1": {
+    "blob": "a1de4aed59e4140774bbf4f658a414105e43bf79",
+    "imports": [
+      "OMAStatements.S_oeis_a143224"
+    ],
+    "path": "reductions/oeis-a143224.R1.lean"
+  },
+  "OMAReductions.R_oeis_a182049_R1": {
+    "blob": "9c0915fa9800adb0268e04ea81d9ab5ca0111065",
+    "imports": [
+      "OMAStatements.S_oeis_a182049"
+    ],
+    "path": "reductions/oeis-a182049.R1.lean"
+  },
+  "OMAReductions.R_oeis_a182049_R1_H2_R1": {
+    "blob": "843544f1ab3954c9b260088d615ced840449f5d6",
+    "imports": [
+      "OMAReductions.R_oeis_a182049_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a182049.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a182617_R1": {
+    "blob": "8597e7a3c89b0a473ec082d52b3b92d64544b6bc",
+    "imports": [
+      "OMAStatements.S_oeis_a182617"
+    ],
+    "path": "reductions/oeis-a182617.R1.lean"
+  },
+  "OMAReductions.R_oeis_a223732_R1": {
+    "blob": "4b9caf0d930b4f8e05cddb1603bd598a1bcfbd18",
+    "imports": [
+      "OMAStatements.S_oeis_a223732"
+    ],
+    "path": "reductions/oeis-a223732.R1.lean"
+  },
+  "OMAReductions.R_oeis_a223732_R1_H2_R1": {
+    "blob": "d4ebfdbd2f6a2e1416b64251f52336362bb44c77",
+    "imports": [
+      "OMAReductions.R_oeis_a223732_R1"
+    ],
+    "path": "reductions/oeis-a223732.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a223732_R1_H2_R1_H1_R1": {
+    "blob": "d7006ade3fed1e377eab43c118a3802a6cd964c4",
+    "imports": [
+      "OMAReductions.R_oeis_a223732_R1_H2_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a223732.R1.H2.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_oeis_a228428_R1": {
+    "blob": "7241b6271c308d29a00b4f38f9ac93e219b3d129",
+    "imports": [
+      "OMAStatements.S_oeis_a228428"
+    ],
+    "path": "reductions/oeis-a228428.R1.lean"
+  },
+  "OMAReductions.R_oeis_a228428_R1_H2_R1": {
+    "blob": "507b6eff32fb45fe8e85824bb46722ef9b6ea381",
+    "imports": [
+      "OMAReductions.R_oeis_a228428_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a228428.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a246782_R1": {
+    "blob": "01bac83ebd6c85773146ef886c8b1839f58834ab",
+    "imports": [
+      "OMAStatements.S_oeis_a246782"
+    ],
+    "path": "reductions/oeis-a246782.R1.lean"
+  },
+  "OMAReductions.R_oeis_a247034_R1": {
+    "blob": "c0f54cc1f98840d945985587d26880317e34789f",
+    "imports": [
+      "OMAStatements.S_oeis_a247034",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a247034.R1.lean"
+  },
+  "OMAReductions.R_oeis_a262311_R1": {
+    "blob": "2b6bddda66cde8287dcb2d6e834d0f7a62fe4132",
+    "imports": [
+      "OMAStatements.S_oeis_a262311"
+    ],
+    "path": "reductions/oeis-a262311.R1.lean"
+  },
+  "OMAReductions.R_oeis_a262526_R1": {
+    "blob": "51de02cb38c241a320ddb5712ba7c641816bfe98",
+    "imports": [
+      "OMAStatements.S_oeis_a262526",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a262526.R1.lean"
+  },
+  "OMAReductions.R_oeis_a300869_R1": {
+    "blob": "6ba605de044a2fabe28ad169556c7da4041cafc5",
+    "imports": [
+      "OMAStatements.S_oeis_a300869"
+    ],
+    "path": "reductions/oeis-a300869.R1.lean"
+  },
+  "OMAReductions.R_oeis_a300869_R1_H1_R1": {
+    "blob": "3db5392f33ec999d791dac8fa962a2a64e03f019",
+    "imports": [
+      "OMAReductions.R_oeis_a300869_R1"
+    ],
+    "path": "reductions/oeis-a300869.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_oeis_a302983_R1": {
+    "blob": "497b6587c8d8c28c2f4eafc42d30798bc635e073",
+    "imports": [
+      "OMAStatements.S_oeis_a302983"
+    ],
+    "path": "reductions/oeis-a302983.R1.lean"
+  },
+  "OMAReductions.R_oeis_a302985_R1": {
+    "blob": "0ecf4985b290fd0cba340da18e18dff25d06f415",
+    "imports": [
+      "OMAStatements.S_oeis_a302985"
+    ],
+    "path": "reductions/oeis-a302985.R1.lean"
+  },
+  "OMAReductions.R_oeis_a303235_R1": {
+    "blob": "1fc95245c337de96d7fdd52af3492b7408ac7257",
+    "imports": [
+      "OMAStatements.S_oeis_a303235"
+    ],
+    "path": "reductions/oeis-a303235.R1.lean"
+  },
+  "OMAReductions.R_oeis_a303401_R1": {
+    "blob": "f7842a945113a90ef3f3fcd4f3f8993819342a88",
+    "imports": [
+      "OMAStatements.S_oeis_a303401"
+    ],
+    "path": "reductions/oeis-a303401.R1.lean"
+  },
+  "OMAReductions.R_oeis_a303934_R1": {
+    "blob": "dee44fef886dc783f8a41c5677ff0c75e633416f",
+    "imports": [
+      "OMAStatements.S_oeis_a303934"
+    ],
+    "path": "reductions/oeis-a303934.R1.lean"
+  },
+  "OMAReductions.R_oeis_a304943_R1": {
+    "blob": "02f490e649789a36543950cede773163df213151",
+    "imports": [
+      "OMAStatements.S_oeis_a304943"
+    ],
+    "path": "reductions/oeis-a304943.R1.lean"
+  },
+  "OMAReductions.R_oeis_a304943_R1_H2_R1": {
+    "blob": "1f9d34f2283219953e91038cb90c458c5dba11fe",
+    "imports": [
+      "OMAReductions.R_oeis_a304943_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a304943.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a306227_R1": {
+    "blob": "296b07eb512e31e7203457e266574f9c2e691746",
+    "imports": [
+      "OMAStatements.S_oeis_a306227"
+    ],
+    "path": "reductions/oeis-a306227.R1.lean"
+  },
+  "OMAReductions.R_oeis_a308566_R1": {
+    "blob": "c391d493d85cc8a7e81539fbec720a2b40d92cb0",
+    "imports": [
+      "OMAStatements.S_oeis_a308566"
+    ],
+    "path": "reductions/oeis-a308566.R1.lean"
+  },
+  "OMAReductions.R_oeis_a319178_R1": {
+    "blob": "eaa5d0fc22969375ee5c40db568126f28c5e00ee",
+    "imports": [
+      "OMAStatements.S_oeis_a319178"
+    ],
+    "path": "reductions/oeis-a319178.R1.lean"
+  },
+  "OMAReductions.R_oeis_a323250_R3": {
+    "blob": "9ffeb9851cfd59c39d60bd401b001b9e28b45a2d",
+    "imports": [
+      "OMAStatements.S_oeis_a323250"
+    ],
+    "path": "reductions/oeis-a323250.R3.lean"
+  },
+  "OMAReductions.R_oeis_a323250_R3_H1_R1": null,
+  "OMAReductions.R_oeis_a338686_R1": {
+    "blob": "54a2796d66575e4f0744bc6e41a3844321eb8850",
+    "imports": [
+      "OMAStatements.S_oeis_a338686"
+    ],
+    "path": "reductions/oeis-a338686.R1.lean"
+  },
+  "OMAReductions.R_oeis_a338686_R1_H2_R1": {
+    "blob": "1d740e80b1831b98013b9bc4364614429c6b9829",
+    "imports": [
+      "OMAReductions.R_oeis_a338686_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a338686.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a343397_R1": {
+    "blob": "d7a0fe7d0bd8c2ea021d643c3766412aa4b51073",
+    "imports": [
+      "OMAStatements.S_oeis_a343397"
+    ],
+    "path": "reductions/oeis-a343397.R1.lean"
+  },
+  "OMAReductions.R_oeis_a343397_R1_H2_R1": {
+    "blob": "037a983bbd9063f8b8b3a2ecc1f98ed8c72aee1f",
+    "imports": [
+      "OMAReductions.R_oeis_a343397_R1",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a343397.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a347228_R1": {
+    "blob": "425772a8d63d269b9d34230f101f1a631b652281",
+    "imports": [
+      "OMAStatements.S_oeis_a347228",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a347228.R1.lean"
+  },
+  "OMAReductions.R_oeis_a347228_R1_H2_R1": {
+    "blob": "0644115abab7a9ddc682f6cbc1d07418c21fc210",
+    "imports": [
+      "OMAReductions.R_oeis_a347228_R1"
+    ],
+    "path": "reductions/oeis-a347228.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a352503_R1": {
+    "blob": "bd2f1d020475d502c51902ff76317cdd86b4b86f",
+    "imports": [
+      "OMAStatements.S_oeis_a352503"
+    ],
+    "path": "reductions/oeis-a352503.R1.lean"
+  },
+  "OMAReductions.R_oeis_a357039_R1": {
+    "blob": "cdd90c5b8471bd11b5027130b35fe72e6e1afdf9",
+    "imports": [
+      "OMAStatements.S_oeis_a357039",
+      "Mathlib"
+    ],
+    "path": "reductions/oeis-a357039.R1.lean"
+  },
+  "OMAReductions.R_oeis_a361826_R1": {
+    "blob": "daacbaed43736be92fcdf76313e03c5335bac23e",
+    "imports": [
+      "OMAStatements.S_oeis_a361826"
+    ],
+    "path": "reductions/oeis-a361826.R1.lean"
+  },
+  "OMAReductions.R_oeis_a375580_R1": {
+    "blob": "0b9ebee61830c0a59061d1feb92e8d4d11699305",
+    "imports": [
+      "OMAStatements.S_oeis_a375580"
+    ],
+    "path": "reductions/oeis-a375580.R1.lean"
+  },
+  "OMAReductions.R_oeis_a375580_R1_H1_R1": {
+    "blob": "43e7ecea7379e86670bae884b99b37ceb4be7ade",
+    "imports": [
+      "OMAReductions.R_oeis_a375580_R1"
+    ],
+    "path": "reductions/oeis-a375580.R1.H1.R1.lean"
+  },
+  "OMAReductions.R_oeis_a375580_R1_H2_R1": {
+    "blob": "7476a27a1fdaf723ef506294eadc57edba8805ee",
+    "imports": [
+      "OMAReductions.R_oeis_a375580_R1"
+    ],
+    "path": "reductions/oeis-a375580.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a389517_R1": {
+    "blob": "217a4a90460b91dee7a902d74c2015ea296bb3b9",
+    "imports": [
+      "OMAStatements.S_oeis_a389517"
+    ],
+    "path": "reductions/oeis-a389517.R1.lean"
+  },
+  "OMAReductions.R_oeis_a397619_R1": {
+    "blob": "4fe766a90303bfe9391d8d4b6d178b62219d9128",
+    "imports": [
+      "OMAStatements.S_oeis_a397619"
+    ],
+    "path": "reductions/oeis-a397619.R1.lean"
+  },
+  "OMAReductions.R_oeis_a397619_R1_H2_R1": {
+    "blob": "a2c5a7e0a75746bb25baa3006f4534f31383fa03",
+    "imports": [
+      "OMAReductions.R_oeis_a397619_R1"
+    ],
+    "path": "reductions/oeis-a397619.R1.H2.R1.lean"
+  },
+  "OMAReductions.R_oeis_a397619_R1_H2_R1_H2_R1": null,
+  "OMAReductions.R_wp_nagata_s_conjecture_on_curves_R1": {
+    "blob": "97fdfe86ce36b174b54925773f5599d45917ec8f",
+    "imports": [
+      "OMAStatements.S_wp_nagata_s_conjecture_on_curves"
+    ],
+    "path": "reductions/wp-nagata-s-conjecture-on-curves.R1.lean"
+  },
+  "OMAStatements.S_arxiv_2002_08737": {
+    "blob": "f079a1d6b50d45f3ebe1c0daf80649f8b344201a",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/arxiv-2002.08737.lean"
+  },
+  "OMAStatements.S_arxiv_2003_13166": {
+    "blob": "7164cfe8776a9a9a94f20383f40443602146a6ed",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/arxiv-2003.13166.lean"
+  },
+  "OMAStatements.S_arxiv_2003_14233": {
+    "blob": "58f98d121e8e831bd854bdb2bfd5f6c11807ebaa",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/arxiv-2003.14233.lean"
+  },
+  "OMAStatements.S_arxiv_2206_08606": {
+    "blob": "57d61e43a1cd872339a04b7aacb0e73ddf13f08b",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/arxiv-2206.08606.lean"
+  },
+  "OMAStatements.S_arxiv_2501_02639": {
+    "blob": "d34ec4532ff521144b355645176f49295231f92b",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/arxiv-2501.02639.lean"
+  },
+  "OMAStatements.S_arxiv_2505_08211": {
+    "blob": "10bdc11aa4d15fa9e3f339000921fcd039bd0826",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/arxiv-2505.08211.lean"
+  },
+  "OMAStatements.S_mo_100026": {
+    "blob": "f96f89fff64601f88dc486ac51f0e16be1b006be",
+    "imports": [
+      "Mathlib.Analysis.Complex.Basic",
+      "Mathlib.Geometry.Manifold.ContMDiff.NormedSpace",
+      "Mathlib.Geometry.Manifold.MFDeriv.Defs",
+      "Mathlib.Topology.Maps.Proper.Basic"
+    ],
+    "path": "statements/mo-100026.lean"
+  },
+  "OMAStatements.S_mo_119611": {
+    "blob": "e79425c328d8073669ec3d77cefaa28142accee4",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-119611.lean"
+  },
+  "OMAStatements.S_mo_160796": {
+    "blob": "d02ea1b4c21d3a724117e437bbf3a6f1f9b94081",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-160796.lean"
+  },
+  "OMAStatements.S_mo_161728": {
+    "blob": "bd1c8183e61613f0d096d0b56873c9ae7908ddcd",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-161728.lean"
+  },
+  "OMAStatements.S_mo_212062": {
+    "blob": "c279f2a96b111c858748b4f390ba3d110c4b6f54",
+    "imports": [
+      "Mathlib.Data.Nat.ModEq",
+      "Mathlib.Data.Nat.Prime.Defs",
+      "Mathlib.Topology.Algebra.Ring.Real"
+    ],
+    "path": "statements/mo-212062.lean"
+  },
+  "OMAStatements.S_mo_238809": {
+    "blob": "4f33d92da827c9a13d07759c87c439e2fa359462",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-238809.lean"
+  },
+  "OMAStatements.S_mo_245556": {
+    "blob": "30bfdf981500f27f9b2bb60c572a6f8909831db8",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-245556.lean"
+  },
+  "OMAStatements.S_mo_251368": {
+    "blob": "d4844f973b384ca806b812fb4ee2b92deb88fa7e",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-251368.lean"
+  },
+  "OMAStatements.S_mo_278600": {
+    "blob": "b812f9d40d78cf72d687152d4430b58528fe4693",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-278600.lean"
+  },
+  "OMAStatements.S_mo_281382": {
+    "blob": "7ae93173fb7d39fc055847b57a1a5609c5bbfd85",
+    "imports": [
+      "Mathlib.Data.Rat.Defs",
+      "Mathlib.Data.Set.Card",
+      "Mathlib.Algebra.Order.Field.Rat"
+    ],
+    "path": "statements/mo-281382.lean"
+  },
+  "OMAStatements.S_mo_295287": {
+    "blob": "469af5c36cf8b96da0b57fd09fc1098157dd19f2",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-295287.lean"
+  },
+  "OMAStatements.S_mo_303716": {
+    "blob": "dc343b05e91906c63c35b40a35f2917ba36f37cf",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-303716.lean"
+  },
+  "OMAStatements.S_mo_316709": {
+    "blob": "4a6d2865c2ee268ddb5f3b4cec9e5d51657174be",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-316709.lean"
+  },
+  "OMAStatements.S_mo_321862": {
+    "blob": "015aa15938932d115dde82dc49437b026b273b8f",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-321862.lean"
+  },
+  "OMAStatements.S_mo_328565": {
+    "blob": "27d032eccb48877a5a8734a817bb07f6bb964661",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-328565.lean"
+  },
+  "OMAStatements.S_mo_375813": {
+    "blob": "02e784d061b196a52feca7b039fe534f454d70ef",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-375813.lean"
+  },
+  "OMAStatements.S_mo_386732": {
+    "blob": "8a047e98f21b5fbb5fee0ef9d3c755eede3fc080",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-386732.lean"
+  },
+  "OMAStatements.S_mo_42806": {
+    "blob": "e832b414bfd0d1c1bd2677a491e4a1de4675496f",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-42806.lean"
+  },
+  "OMAStatements.S_mo_433804": {
+    "blob": "7a851c15a394743fe632b23b3aa8082062421e8c",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-433804.lean"
+  },
+  "OMAStatements.S_mo_438546": {
+    "blob": "69c0d18824ee988d8149863e2b5d7a686f6edeac",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-438546.lean"
+  },
+  "OMAStatements.S_mo_446494": {
+    "blob": "dd146fedfdc49f5187ecfcd38407ea1b97ccc39f",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-446494.lean"
+  },
+  "OMAStatements.S_mo_44865": {
+    "blob": "e3b2410f2c8525fa629df814d20c05cbf43d786e",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-44865.lean"
+  },
+  "OMAStatements.S_mo_452110": {
+    "blob": "f3b3bd89c647b1a8d30cc35ba248e704327f8d44",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-452110.lean"
+  },
+  "OMAStatements.S_mo_453861": {
+    "blob": "53b2afc8a54a76ecc2332e82e580565ca551c110",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-453861.lean"
+  },
+  "OMAStatements.S_mo_478879": {
+    "blob": "38c9ca5db3dde8d17d4271acc5c54f660739f6f0",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-478879.lean"
+  },
+  "OMAStatements.S_mo_480138": {
+    "blob": "a32548da19dfd847e94dc3555fea81c9f0729737",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-480138.lean"
+  },
+  "OMAStatements.S_mo_497373": {
+    "blob": "78b621500f5cb14a41342ac95b3343c8c9b1f47d",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-497373.lean"
+  },
+  "OMAStatements.S_mo_512051": {
+    "blob": "c05fbf15c9511fbffb375862c4e9ebb796de471b",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-512051.lean"
+  },
+  "OMAStatements.S_mo_513908": {
+    "blob": "89dc8a0ce8e50448b47ffcc7f555eb1b25efd3d7",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-513908.lean"
+  },
+  "OMAStatements.S_mo_56913": {
+    "blob": "257440f4a1bf4bc0a0aba97bc1039579dccdb035",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-56913.lean"
+  },
+  "OMAStatements.S_mo_72801": {
+    "blob": "35e2632ac5ae0cb545dddac0965297513b8d6838",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-72801.lean"
+  },
+  "OMAStatements.S_mo_92112": {
+    "blob": "5ab30849c7d2e40ed670c7f5ed49b91914ec9caa",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/mo-92112.lean"
+  },
+  "OMAStatements.S_oeis_a062251": {
+    "blob": "e40afc63969175749099cff27ed4d91e2ef099a1",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a062251.lean"
+  },
+  "OMAStatements.S_oeis_a064807": {
+    "blob": "13fd5ca3a6d2608b243f534c39795ff5cb3b6b88",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a064807.lean"
+  },
+  "OMAStatements.S_oeis_a066888": {
+    "blob": "d943b1315ef5724998edbe20ba0c229ece7af25d",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a066888.lean"
+  },
+  "OMAStatements.S_oeis_a069755": {
+    "blob": "71429a3142354800774e7d5ad0040dafdfd23e73",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a069755.lean"
+  },
+  "OMAStatements.S_oeis_a069837": {
+    "blob": "69ef20bd83095dc1b85e7ed109098369ba0189e3",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a069837.lean"
+  },
+  "OMAStatements.S_oeis_a072341": {
+    "blob": "9e30a788a970309129c4067e5f1bd1f3e4ead592",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a072341.lean"
+  },
+  "OMAStatements.S_oeis_a078611": {
+    "blob": "ea2f68a1db606d3dc6d18709eaee6e85af1d1086",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a078611.lean"
+  },
+  "OMAStatements.S_oeis_a087200": {
+    "blob": "4e79303549d168a0c001796e7e37b2d18d37e4df",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a087200.lean"
+  },
+  "OMAStatements.S_oeis_a089348": {
+    "blob": "b98ffd13db470c69fb6dab7266908335131b209a",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a089348.lean"
+  },
+  "OMAStatements.S_oeis_a090680": {
+    "blob": "204aaa8143f85ec1ea955e960e4cb117db5a08c4",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a090680.lean"
+  },
+  "OMAStatements.S_oeis_a101349": {
+    "blob": "3c85eb5f90918d9c8d7c5acd4f639f879923fe76",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a101349.lean"
+  },
+  "OMAStatements.S_oeis_a127441": {
+    "blob": "147135b933b800f5b6c0957b2f9762340d70cd74",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a127441.lean"
+  },
+  "OMAStatements.S_oeis_a143224": {
+    "blob": "808180aee93510ff6585f5a06b03ef01c7585834",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a143224.lean"
+  },
+  "OMAStatements.S_oeis_a182049": {
+    "blob": "5e1b3e57454daa9caff796ffd2936d5d3ac888da",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a182049.lean"
+  },
+  "OMAStatements.S_oeis_a182617": {
+    "blob": "0f540a5e8089c382f34bff1605c39a87ccf3f570",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a182617.lean"
+  },
+  "OMAStatements.S_oeis_a223732": {
+    "blob": "29fe8c39d0b9ebd30f6abd42f6a3ef0a42f4e0a4",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a223732.lean"
+  },
+  "OMAStatements.S_oeis_a226978": {
+    "blob": "1033b9cc3fbbf6a207119cf001ae1768cc989274",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a226978.lean"
+  },
+  "OMAStatements.S_oeis_a228428": {
+    "blob": "4833f11f13b3ccc415316c761bb8859bbc3667e3",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a228428.lean"
+  },
+  "OMAStatements.S_oeis_a246782": {
+    "blob": "926633731a2cf66a8ba3dc3efa501ddf361f14ea",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a246782.lean"
+  },
+  "OMAStatements.S_oeis_a247034": {
+    "blob": "275f416091c801e8781c4339436be0ac89bf18e9",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a247034.lean"
+  },
+  "OMAStatements.S_oeis_a262311": {
+    "blob": "19b441147a432ff424e58da42a85da4c307ad15d",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a262311.lean"
+  },
+  "OMAStatements.S_oeis_a262526": {
+    "blob": "9e1ffa36f8dd6f2af60c16a15b999475c7b6d4fe",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a262526.lean"
+  },
+  "OMAStatements.S_oeis_a281508": {
+    "blob": "c59cd23ebf064a20364c4f4bcefa9ed020e96664",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a281508.lean"
+  },
+  "OMAStatements.S_oeis_a300869": {
+    "blob": "92894b342592da57821e690045d8e10ee7f21cce",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a300869.lean"
+  },
+  "OMAStatements.S_oeis_a302983": {
+    "blob": "4d11644ae6e67b93fbe7adb19a9d155aa3986389",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a302983.lean"
+  },
+  "OMAStatements.S_oeis_a302985": {
+    "blob": "6329df05eaa87e5df63bd8d077990738560662a9",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a302985.lean"
+  },
+  "OMAStatements.S_oeis_a303235": {
+    "blob": "50daebdd84f0440c634ff3e3b1acd32c1bb65f0a",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a303235.lean"
+  },
+  "OMAStatements.S_oeis_a303401": {
+    "blob": "bf1b458594765d44eb9b424bab9c932e6ad08f41",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a303401.lean"
+  },
+  "OMAStatements.S_oeis_a303934": {
+    "blob": "ee84dc478dae530a0fd699fe13ab9698ff1d4b14",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a303934.lean"
+  },
+  "OMAStatements.S_oeis_a304943": {
+    "blob": "0089af4244ff9eb46aacffbab54a8aa1bbd9e955",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a304943.lean"
+  },
+  "OMAStatements.S_oeis_a306227": {
+    "blob": "fa390f2d7ffc9a85aaa3a45cda24ca82c66fdfdb",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a306227.lean"
+  },
+  "OMAStatements.S_oeis_a308566": {
+    "blob": "87fe94cbeea0ebd68094e009e53a91dc4e306f8e",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a308566.lean"
+  },
+  "OMAStatements.S_oeis_a319178": {
+    "blob": "5d2260b4053aeb72cfa4fa5acff66c165a5e8dcb",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a319178.lean"
+  },
+  "OMAStatements.S_oeis_a323250": {
+    "blob": "f6cb08cea6e6d36208ecf4cc6e96eb895d845d66",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a323250.lean"
+  },
+  "OMAStatements.S_oeis_a336351": {
+    "blob": "2ce72116ddc80a6a71bafa9f00e37a893d9c85cb",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a336351.lean"
+  },
+  "OMAStatements.S_oeis_a338686": {
+    "blob": "218856d4087550b5615b4f3b034e5e771f9966cd",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a338686.lean"
+  },
+  "OMAStatements.S_oeis_a343397": {
+    "blob": "868a6b70bb874d9f8ffffa1a0d1975615ac33226",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a343397.lean"
+  },
+  "OMAStatements.S_oeis_a347228": {
+    "blob": "562692e841a3c6cdd5392a5c2e30949a4687d069",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a347228.lean"
+  },
+  "OMAStatements.S_oeis_a352503": {
+    "blob": "1c560bab06cce1a00197d52ddc295805b4717170",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a352503.lean"
+  },
+  "OMAStatements.S_oeis_a357039": {
+    "blob": "2297cc995b00520ed8fa5c64431312c25ada229a",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a357039.lean"
+  },
+  "OMAStatements.S_oeis_a361826": {
+    "blob": "5eb75ea322a7918de908a275d2c670ecd44d20b0",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a361826.lean"
+  },
+  "OMAStatements.S_oeis_a375580": {
+    "blob": "d5a64f27d53ddaa3e54a7ae40c32dea708efb509",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a375580.lean"
+  },
+  "OMAStatements.S_oeis_a389517": {
+    "blob": "2aeb545c1561ccbac340d19414dff691b40a4188",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a389517.lean"
+  },
+  "OMAStatements.S_oeis_a397619": {
+    "blob": "50c73a577bd3353ae82795db5850c1c3e544513a",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/oeis-a397619.lean"
+  },
+  "OMAStatements.S_wp_nagata_s_conjecture_on_curves": {
+    "blob": "b90660d90c32367df3bef2156350e1cddd5efbb1",
+    "imports": [
+      "Mathlib"
+    ],
+    "path": "statements/wp-nagata-s-conjecture-on-curves.lean"
+  }
+}

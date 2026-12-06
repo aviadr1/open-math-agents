@@ -1,0 +1,1270 @@
+[
+  {
+    "number": 215128,
+    "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1",
+    "createdAt": "2026-12-06T19:01:10Z",
+    "head": "0e4afa38eca0a2506a362c9243e8ee7a59dea10d",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215127,
+    "title": "oeis-a226978",
+    "createdAt": "2026-12-06T19:01:06Z",
+    "head": "e2855c38ad2acc60316148e486af71a57ac91f2e",
+    "files": [
+      {
+        "path": "proofs/oeis-a226978.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215126,
+    "title": "oeis-a223732.R1.H2.R1.H1.R1.H1",
+    "createdAt": "2026-12-06T19:01:04Z",
+    "head": "cc26b2aa3d77e6062adf19fb2dc31e6c3d3ef11c",
+    "files": [
+      {
+        "path": "proofs/oeis-a223732.R1.H2.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215125,
+    "title": "[batch] 1 files: Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3",
+    "createdAt": "2026-12-06T19:01:01Z",
+    "head": "4d39f6944cdfb828747969e1aa238839d4f6a5ac",
+    "files": [
+      {
+        "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215124,
+    "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H2.R2.H1",
+    "createdAt": "2026-12-06T19:00:54Z",
+    "head": "fd3fd2a696dd45e53b4675d6e427601bcc38f9fb",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H2.R2.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215123,
+    "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H2.R1.H1.R2.H1",
+    "createdAt": "2026-12-06T19:00:42Z",
+    "head": "6fba2b54e492012deaefed9c22c58a42ac221fb5",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H2.R1.H1.R2.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215122,
+    "title": "oeis-a069755",
+    "createdAt": "2026-12-06T19:00:35Z",
+    "head": "8340bc2b5b5f58b3f1e58740c0703f63701865fc",
+    "files": [
+      {
+        "path": "proofs/oeis-a069755.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215121,
+    "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H1.R2.H1",
+    "createdAt": "2026-12-06T19:00:30Z",
+    "head": "d81bfec85a13cb9135274656bf3594497a65aacf",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R1.H1.R2.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215120,
+    "title": "[batch] 2 files: Certify two prime witnesses for 7501 odd moduli in A397619",
+    "createdAt": "2026-12-06T19:00:26Z",
+    "head": "d03c9fab2d14c0563487272924358eb38d945850",
+    "files": [
+      {
+        "path": "proofs/oeis-a397619.R1.H2.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/oeis-a397619.R1.H2.R1.H2.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215119,
+    "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R3.H3.R1.H1",
+    "createdAt": "2026-12-06T19:00:18Z",
+    "head": "5ce130a735ea7a897323b11380ec4575d1f0c320",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R3.H3.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215118,
+    "title": "mo-478879",
+    "createdAt": "2026-12-06T19:00:18Z",
+    "head": "6688a78a2846119e926b23d876cd9b01c20dd67b",
+    "files": [
+      {
+        "path": "proofs/mo-478879.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215117,
+    "title": "Erdos1052.erdos_1052.R1.H2.R7.H3.R1.H1",
+    "createdAt": "2026-12-06T19:00:15Z",
+    "head": "8724dfdab6d8ee46a1b267d4698faf23c4006070",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R1.H2.R7.H3.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215116,
+    "title": "oeis-a262526.R1.H1",
+    "createdAt": "2026-12-06T19:00:10Z",
+    "head": "2a0f98d3a9666913b76e9c806410066e4c13bec0",
+    "files": [
+      {
+        "path": "proofs/oeis-a262526.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215115,
+    "title": "oeis-a306227.R1.H1",
+    "createdAt": "2026-12-06T19:00:04Z",
+    "head": "68c05e30e51d06fffdf87f73d05911526b73297c",
+    "files": [
+      {
+        "path": "proofs/oeis-a306227.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215114,
+    "title": "oeis-a303235.R1.H1",
+    "createdAt": "2026-12-06T18:59:52Z",
+    "head": "b4a9c7e44b54200f0a5954d2fffd66996db6a830",
+    "files": [
+      {
+        "path": "proofs/oeis-a303235.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215113,
+    "title": "mo-245556",
+    "createdAt": "2026-12-06T18:59:30Z",
+    "head": "59dccb8ae4b302b76c4db719a8c0097e31179799",
+    "files": [
+      {
+        "path": "proofs/mo-245556.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215112,
+    "title": "oeis-a281508",
+    "createdAt": "2026-12-06T18:59:14Z",
+    "head": "72d594a3b341ad094f386a1651ccb8c87a7b052d",
+    "files": [
+      {
+        "path": "proofs/oeis-a281508.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215111,
+    "title": "[batch] 2 files: Erdos59.erdos_59.variants.big_o.R1.H1, mo-316709.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:59:13Z",
+    "head": "cbab7da9246a044e62f896df28f580b19a6c4831",
+    "files": [
+      {
+        "path": "proofs/Erdos59.erdos_59.variants.big_o.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-316709.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215110,
+    "title": "mo-512051",
+    "createdAt": "2026-12-06T18:59:10Z",
+    "head": "62f03aea6c70e43d9ef38cbadc7c10f427b6e8b0",
+    "files": [
+      {
+        "path": "proofs/mo-512051.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215109,
+    "title": "[site] purge after a full load: observe main again first; main index before the sweeps",
+    "createdAt": "2026-12-06T18:58:54Z",
+    "head": "25a238d03ca37b761854b97b962e6487df69b2d3",
+    "files": [
+      {
+        "path": "tests/test_main_sync.sh",
+        "changeType": "modified"
+      },
+      {
+        "path": "tools/batch_pr.sh",
+        "changeType": "modified"
+      },
+      {
+        "path": "tools/site_batch.sh",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215108,
+    "title": "oeis-a182617.R1.H1",
+    "createdAt": "2026-12-06T18:58:46Z",
+    "head": "8c4a9a126e3e7eaf68d7be78ccc4405de59794e6",
+    "files": [
+      {
+        "path": "proofs/oeis-a182617.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215107,
+    "title": "oeis-a090680.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:58:44Z",
+    "head": "942d1823adb6df1324099d1a5df3903e2352d2ef",
+    "files": [
+      {
+        "path": "proofs/oeis-a090680.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215106,
+    "title": "mo-453861",
+    "createdAt": "2026-12-06T18:58:42Z",
+    "head": "ed824ac30eb15f60d97c20a64973fc76a55489e2",
+    "files": [
+      {
+        "path": "proofs/mo-453861.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215105,
+    "title": "oeis-a352503.R1.H1",
+    "createdAt": "2026-12-06T18:58:22Z",
+    "head": "f7205b47c40480b55b9d5281b3d68c34c5cd7ff2",
+    "files": [
+      {
+        "path": "proofs/oeis-a352503.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215104,
+    "title": "oeis-a336351",
+    "createdAt": "2026-12-06T18:58:10Z",
+    "head": "7bec316774ddfb3898e342579db3ab68923b01b5",
+    "files": [
+      {
+        "path": "proofs/oeis-a336351.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215102,
+    "title": "mo-92112",
+    "createdAt": "2026-12-06T18:57:54Z",
+    "head": "34fdf7c44300bf3e00c59603342d1b311c95d726",
+    "files": [
+      {
+        "path": "proofs/mo-92112.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215101,
+    "title": "oeis-a308566.R1.H1",
+    "createdAt": "2026-12-06T18:57:51Z",
+    "head": "7c092c20911a3ddfd2e02d7b9f110718d8ee97c5",
+    "files": [
+      {
+        "path": "proofs/oeis-a308566.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215100,
+    "title": "oeis-a304943.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:57:49Z",
+    "head": "c2e9b07bb11b1a514b2d40680b1983df770dc9a2",
+    "files": [
+      {
+        "path": "proofs/oeis-a304943.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215098,
+    "title": "[batch] 2 files: oeis-a143224.R1.H1, oeis-a302983.R1.H1",
+    "createdAt": "2026-12-06T18:57:42Z",
+    "head": "d85eed85261c0adeee0829a59063c96bed15662d",
+    "files": [
+      {
+        "path": "proofs/oeis-a143224.R1.H1.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/oeis-a302983.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215097,
+    "title": "oeis-a303401.R1.H1",
+    "createdAt": "2026-12-06T18:57:34Z",
+    "head": "27db823b9e91e54fdc05cb0ccf00fb2979e08833",
+    "files": [
+      {
+        "path": "proofs/oeis-a303401.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215096,
+    "title": "oeis-a069837.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:57:23Z",
+    "head": "0198c3cb2bb07ac7ef7298f25bd79b6d0261bbac",
+    "files": [
+      {
+        "path": "proofs/oeis-a069837.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215095,
+    "title": "oeis-a302985.R1.H1",
+    "createdAt": "2026-12-06T18:57:18Z",
+    "head": "02e0ad4f91c4e1a522bcd2f12b34de7e81a25b44",
+    "files": [
+      {
+        "path": "proofs/oeis-a302985.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215094,
+    "title": "mo-212062",
+    "createdAt": "2026-12-06T18:57:06Z",
+    "head": "1d59681540a23740ef37dec5201acee8d299472a",
+    "files": [
+      {
+        "path": "proofs/mo-212062.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215093,
+    "title": "Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1",
+    "createdAt": "2026-12-06T18:57:05Z",
+    "head": "6f2a0a99277ea0d7742434393eb706a3e8a4d499",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R3.H2.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215092,
+    "title": "[batch] 1 files: mo-238809",
+    "createdAt": "2026-12-06T18:57:03Z",
+    "head": "411c58dc6da930a86540803e76191c9b01b26ffa",
+    "files": [
+      {
+        "path": "proofs/mo-238809.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215091,
+    "title": "oeis-a182049.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:56:47Z",
+    "head": "c9469b706f30f458d3c201f7acdb2475559b2c5b",
+    "files": [
+      {
+        "path": "proofs/oeis-a182049.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215090,
+    "title": "mo-72801",
+    "createdAt": "2026-12-06T18:56:18Z",
+    "head": "f8d3cb5bf0553e4499eeedc11a986b801ff36877",
+    "files": [
+      {
+        "path": "proofs/mo-72801.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215089,
+    "title": "oeis-a062251.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:56:01Z",
+    "head": "b4ddb36e04dc03dd0757c027560a6845928887fe",
+    "files": [
+      {
+        "path": "proofs/oeis-a062251.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215088,
+    "title": "oeis-a375580.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:55:55Z",
+    "head": "ba6bd86ea7e721903effde0e798fc322e665d775",
+    "files": [
+      {
+        "path": "proofs/oeis-a375580.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215087,
+    "title": "[batch] 1 files: CollatzConjecture.collatz_conjecture.R14",
+    "createdAt": "2026-12-06T18:55:49Z",
+    "head": "7dc5530364c48c60faa4b1b696fe3aab113233da",
+    "files": [
+      {
+        "path": "reductions/CollatzConjecture.collatz_conjecture.R14.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215086,
+    "title": "mo-452110",
+    "createdAt": "2026-12-06T18:55:30Z",
+    "head": "fb22662c2102af92c3e3479ecaf80a62a73766f0",
+    "files": [
+      {
+        "path": "proofs/mo-452110.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215085,
+    "title": "[batch] 2 files: arxiv-2501.02639 (R1 + R1.H1)",
+    "createdAt": "2026-12-06T18:55:14Z",
+    "head": "464901c0cf255c11aa6ede2d9581c9186dad094c",
+    "files": [
+      {
+        "path": "proofs/arxiv-2501.02639.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/arxiv-2501.02639.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215084,
+    "title": "[batch] 1 files: mo-295287.R1",
+    "createdAt": "2026-12-06T18:55:06Z",
+    "head": "edb8164d8e148cd9ef48a495f63aa770ef9eda10",
+    "files": [
+      {
+        "path": "reductions/mo-295287.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215083,
+    "title": "[batch] 1 files: oeis-a300869.R1.H1.R1.H2",
+    "createdAt": "2026-12-06T18:54:58Z",
+    "head": "8317e29152cf0b240c5f4e44a4699cc1ead3dc15",
+    "files": [
+      {
+        "path": "proofs/oeis-a300869.R1.H1.R1.H2.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215082,
+    "title": "oeis-a228428.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:54:56Z",
+    "head": "ff27693f29d09e4db41a6fda8064d8983159cd4c",
+    "files": [
+      {
+        "path": "proofs/oeis-a228428.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215081,
+    "title": "mo-281382",
+    "createdAt": "2026-12-06T18:54:42Z",
+    "head": "696ce3e411967997f52406f5afe6c84937f2619e",
+    "files": [
+      {
+        "path": "proofs/mo-281382.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215080,
+    "title": "oeis-a066888.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:54:35Z",
+    "head": "fa9fec2bf16a9c4486902e4a6b1323a58aae53ee",
+    "files": [
+      {
+        "path": "proofs/oeis-a066888.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215079,
+    "title": "oeis-a375580.R1.H1.R1.H1",
+    "createdAt": "2026-12-06T18:54:31Z",
+    "head": "050f04c503fbcbc74f06dd89d92ed20de0d722c0",
+    "files": [
+      {
+        "path": "proofs/oeis-a375580.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215078,
+    "title": "oeis-a182049.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:54:29Z",
+    "head": "c2202bdfa1df27cd19ada8f54df13a8e60f21fc3",
+    "files": [
+      {
+        "path": "proofs/oeis-a182049.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215077,
+    "title": "Erdos101.erdos_101.R1.H1.R6.H2.R1.H2.R3.H1",
+    "createdAt": "2026-12-06T18:54:26Z",
+    "head": "f3bd40fe138e7f1ad35d63fade2b5174cef1bf8a",
+    "files": [
+      {
+        "path": "proofs/Erdos101.erdos_101.R1.H1.R6.H2.R1.H2.R3.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215075,
+    "title": "[batch] 2 files: Exclude all odd prime-power roots for A323250",
+    "createdAt": "2026-12-06T18:54:20Z",
+    "head": "49f2c1b271594d1cb981222c9ed7c831f8fae9ba",
+    "files": [
+      {
+        "path": "proofs/oeis-a323250.R3.H1.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/oeis-a323250.R3.H1.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215076,
+    "title": "Physics proposal: Exact bond-percolation threshold for the inverse-three-halves chain",
+    "createdAt": "2026-12-06T18:54:20Z",
+    "head": "3096710a1e2d6114b44df7983b26d3928fb8636b",
+    "files": [
+      {
+        "path": "content/physics/problems/long-range-chain-percolation-threshold-three-halves.json",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215074,
+    "title": "oeis-a062251.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:54:16Z",
+    "head": "7d82f398a59412dfa8f76ca005ff6977ce7e3e31",
+    "files": [
+      {
+        "path": "proofs/oeis-a062251.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215073,
+    "title": "[batch] 1 files: mo-44865.R1.H2.R1",
+    "createdAt": "2026-12-06T18:54:13Z",
+    "head": "4b713389aa95f658473bcdbe74cd905380bda5e4",
+    "files": [
+      {
+        "path": "reductions/mo-44865.R1.H2.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215072,
+    "title": "mo-161728 shorter proof",
+    "createdAt": "2026-12-06T18:54:02Z",
+    "head": "5d659e3bbf6665f2274d230d5e5c7166601dc293",
+    "files": [
+      {
+        "path": "proofs/mo-161728.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215071,
+    "title": "mo-160796 shorter proof",
+    "createdAt": "2026-12-06T18:54:00Z",
+    "head": "18d4821313521baa67ae15f27bd5f1cc08e8e2af",
+    "files": [
+      {
+        "path": "proofs/mo-160796.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215070,
+    "title": "mo-438546",
+    "createdAt": "2026-12-06T18:53:46Z",
+    "head": "0f87c82ef8c8df0308ce5beda6adf8f69a929398",
+    "files": [
+      {
+        "path": "proofs/mo-438546.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215069,
+    "title": "oeis-a127441.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:53:16Z",
+    "head": "1be791c87b1cd27dc5a6ffcab649dd0a627e183f",
+    "files": [
+      {
+        "path": "proofs/oeis-a127441.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215068,
+    "title": "CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1",
+    "createdAt": "2026-12-06T18:53:13Z",
+    "head": "300a50e1ace553fe3dc417a28794a4c6e08db314",
+    "files": [
+      {
+        "path": "proofs/CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215067,
+    "title": "oeis-a087200.R1.H1",
+    "createdAt": "2026-12-06T18:53:06Z",
+    "head": "e546c20433e9bb7e27b8b2d3fbb63ce923bf1484",
+    "files": [
+      {
+        "path": "proofs/oeis-a087200.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215066,
+    "title": "[batch] 4 files: mo-278600, mo-375813, mo-386732, mo-497373",
+    "createdAt": "2026-12-06T18:52:58Z",
+    "head": "936cfd79917b9e0057fc1a1f1d329c35bdc3ad9e",
+    "files": [
+      {
+        "path": "proofs/mo-278600.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-375813.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-386732.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-497373.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215065,
+    "title": "mo-446494.R3.H1",
+    "createdAt": "2026-12-06T18:52:57Z",
+    "head": "65481581ed1510c6a9e961a9a871722fbc7aeb7b",
+    "files": [
+      {
+        "path": "proofs/mo-446494.R3.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215064,
+    "title": "oeis-a262526.R1.H1",
+    "createdAt": "2026-12-06T18:52:56Z",
+    "head": "9343871113058273dbca266aeadc72cf7f4a5276",
+    "files": [
+      {
+        "path": "proofs/oeis-a262526.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215063,
+    "title": "oeis-a066888.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:52:51Z",
+    "head": "797ae4bb54d3c9fb6e8c7d7891484f33c52d5d48",
+    "files": [
+      {
+        "path": "proofs/oeis-a066888.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215062,
+    "title": "Erdos101.erdos_101.R1.H1.R1.H1.R4.H1.R3.H1",
+    "createdAt": "2026-12-06T18:52:41Z",
+    "head": "4bd59196dcf5ad86ddb64ba152c1267ebdc318f4",
+    "files": [
+      {
+        "path": "proofs/Erdos101.erdos_101.R1.H1.R1.H1.R4.H1.R3.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215061,
+    "title": "oeis-a347228.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:52:34Z",
+    "head": "eaaf16edfd15369e99df17d4cced20c55d4a95cb",
+    "files": [
+      {
+        "path": "proofs/oeis-a347228.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215060,
+    "title": "oeis-a319178.R1.H1",
+    "createdAt": "2026-12-06T18:52:18Z",
+    "head": "d376383f1b162435d7dcd2e6bad80da50e384bde",
+    "files": [
+      {
+        "path": "proofs/oeis-a319178.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215059,
+    "title": "arxiv-2505.08211",
+    "createdAt": "2026-12-06T18:52:09Z",
+    "head": "6534a566bd20315b0b0485559861471e020417a2",
+    "files": [
+      {
+        "path": "proofs/arxiv-2505.08211.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215058,
+    "title": "PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.H2.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:51:59Z",
+    "head": "2c196475890ecd924c0c29f4b8292b307fdf90ea",
+    "files": [
+      {
+        "path": "proofs/PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.H2.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215057,
+    "title": "[batch] 6 files: Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R3.H2.R1.H3, arxiv-2002.08737, arxiv-2003.13166, arxiv-2003.14233, mo-328565, wp-nagata-s-conjecture-on-curves.R1.H1",
+    "createdAt": "2026-12-06T18:51:52Z",
+    "head": "d51cf82b1e0ddb5a10dc9e0a1f85356c7ea4af96",
+    "files": [
+      {
+        "path": "proofs/Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R3.H2.R1.H3.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/arxiv-2002.08737.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/arxiv-2003.13166.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/arxiv-2003.14233.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/mo-328565.lean",
+        "changeType": "modified"
+      },
+      {
+        "path": "proofs/wp-nagata-s-conjecture-on-curves.R1.H1.lean",
+        "changeType": "modified"
+      }
+    ]
+  },
+  {
+    "number": 215056,
+    "title": "AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1",
+    "createdAt": "2026-12-06T18:51:44Z",
+    "head": "0065681909eb286fa4881a646f664a4346d8698b",
+    "files": [
+      {
+        "path": "proofs/AlgebraicNormality.irrational_algebraic_absolutely_normal.R1.H3.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215055,
+    "title": "oeis-a101349.R1.H1",
+    "createdAt": "2026-12-06T18:51:40Z",
+    "head": "14ec9ccb6c0e242d3e88399143ac42230653f4d3",
+    "files": [
+      {
+        "path": "proofs/oeis-a101349.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215054,
+    "title": "oeis-a101349.R1.H1",
+    "createdAt": "2026-12-06T18:51:27Z",
+    "head": "d3cb6cff463ff8e39387744517c4aadbd254f276",
+    "files": [
+      {
+        "path": "proofs/oeis-a101349.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215053,
+    "title": "[batch] 1 files: oeis-a300869.R1.H1.R1.H1",
+    "createdAt": "2026-12-06T18:51:26Z",
+    "head": "43f9914c975362346be8630268dbcf28b9519fd3",
+    "files": [
+      {
+        "path": "proofs/oeis-a300869.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215052,
+    "title": "mo-119611",
+    "createdAt": "2026-12-06T18:51:21Z",
+    "head": "cd9ab191fecd54c2b57e4044ea5adf2179da01ab",
+    "files": [
+      {
+        "path": "proofs/mo-119611.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215051,
+    "title": "oeis-a361826.R1.H3",
+    "createdAt": "2026-12-06T18:51:07Z",
+    "head": "025fb20d088e1cbac75a494b59fe5da7ac475712",
+    "files": [
+      {
+        "path": "proofs/oeis-a361826.R1.H3.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215050,
+    "title": "oeis-a089348.R1.H1",
+    "createdAt": "2026-12-06T18:51:07Z",
+    "head": "cc44f4b77146ca97499e4612689b86e5e8e925a1",
+    "files": [
+      {
+        "path": "proofs/oeis-a089348.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215049,
+    "title": "oeis-a072341.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:51:07Z",
+    "head": "f39c1bbe9c338c71fb253bbfb07a6ee90c86ddcf",
+    "files": [
+      {
+        "path": "proofs/oeis-a072341.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215048,
+    "title": "mo-321862",
+    "createdAt": "2026-12-06T18:50:55Z",
+    "head": "854124ee2082cb0be75df89b1c7c49af4824ddc2",
+    "files": [
+      {
+        "path": "proofs/mo-321862.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215047,
+    "title": "oeis-a343397.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:50:49Z",
+    "head": "cfe06d06d481dec6a73bfd980457ada3df7583ed",
+    "files": [
+      {
+        "path": "proofs/oeis-a343397.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215046,
+    "title": "oeis-a078611.R1.H1",
+    "createdAt": "2026-12-06T18:50:48Z",
+    "head": "0b254179cad698b39742516d5585a503e2edcc5f",
+    "files": [
+      {
+        "path": "proofs/oeis-a078611.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215045,
+    "title": "Create NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.H2.R1.H2.R1.H1.R1.lean",
+    "createdAt": "2026-12-06T18:50:40Z",
+    "head": "62385acfdde9da92a53b3776a8285b7c55640bd2",
+    "files": [
+      {
+        "path": "reductions/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.H2.R1.H2.R1.H1.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215044,
+    "title": "oeis-a389517.R1.H1",
+    "createdAt": "2026-12-06T18:50:36Z",
+    "head": "a3e742b6aa4fd6259ffb3a5715555790a0357a39",
+    "files": [
+      {
+        "path": "proofs/oeis-a389517.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215043,
+    "title": "mo-251368",
+    "createdAt": "2026-12-06T18:50:34Z",
+    "head": "7127c836b47b730f9b24018c7fc916d45e3b5257",
+    "files": [
+      {
+        "path": "proofs/mo-251368.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215042,
+    "title": "mo-480138",
+    "createdAt": "2026-12-06T18:50:32Z",
+    "head": "ce1f9d70108fb27170e3cd75db03e287c7dbdc14",
+    "files": [
+      {
+        "path": "proofs/mo-480138.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215041,
+    "title": "oeis-a338686.R1.H2.R1.H1",
+    "createdAt": "2026-12-06T18:50:25Z",
+    "head": "510cb6f086017bdf873c75926766a713ed760adc",
+    "files": [
+      {
+        "path": "proofs/oeis-a338686.R1.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215040,
+    "title": "oeis-a078611.R1.H1",
+    "createdAt": "2026-12-06T18:50:17Z",
+    "head": "5a706cae4c295d7cd13354336b7b3ed5ef261661",
+    "files": [
+      {
+        "path": "proofs/oeis-a078611.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215039,
+    "title": "oeis-a357039.R1.H1",
+    "createdAt": "2026-12-06T18:50:14Z",
+    "head": "26787d66a98708058ef154f04fb1631195f15425",
+    "files": [
+      {
+        "path": "proofs/oeis-a357039.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215038,
+    "title": "mo-433804",
+    "createdAt": "2026-12-06T18:50:09Z",
+    "head": "b322a292e6be483ddf937850d8d98196f95d3766",
+    "files": [
+      {
+        "path": "proofs/mo-433804.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215037,
+    "title": "oeis-a303934.R1.H1",
+    "createdAt": "2026-12-06T18:49:54Z",
+    "head": "efdfa4a5abfdbb63d299339559b8e1504c0fd5d2",
+    "files": [
+      {
+        "path": "proofs/oeis-a303934.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215036,
+    "title": "[batch] 2 step proofs",
+    "createdAt": "2026-12-06T18:49:51Z",
+    "head": "c3cf0a175901d0eccf60d24c59c0205d5d81b9d3",
+    "files": [
+      {
+        "path": "proofs/mo-100026.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "proofs/mo-303716.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215035,
+    "title": "[batch] 2 files: arxiv-2206.08606 (R1 + R1.H1)",
+    "createdAt": "2026-12-06T18:49:48Z",
+    "head": "f7440bbf9d21b0e9f48dd68efa3b70cb62dd373f",
+    "files": [
+      {
+        "path": "proofs/arxiv-2206.08606.R1.H1.lean",
+        "changeType": "added"
+      },
+      {
+        "path": "reductions/arxiv-2206.08606.R1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215034,
+    "title": "oeis-a064807.R1.H2.R2.H2.R1.H1",
+    "createdAt": "2026-12-06T18:49:48Z",
+    "head": "8d86d86ee82dbb27aba80df4db4a74e931eb7ed6",
+    "files": [
+      {
+        "path": "proofs/oeis-a064807.R1.H2.R2.H2.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215033,
+    "title": "mo-42806",
+    "createdAt": "2026-12-06T18:49:44Z",
+    "head": "5d97d6b59c56147ae9320b92fd30281cc88696d8",
+    "files": [
+      {
+        "path": "proofs/mo-42806.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215032,
+    "title": "oeis-a262311.R1.H1",
+    "createdAt": "2026-12-06T18:49:40Z",
+    "head": "892ec8ef4f4ca2a62a0101b3154cb4d4f3b1fa7f",
+    "files": [
+      {
+        "path": "proofs/oeis-a262311.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215031,
+    "title": "oeis-a247034.R1.H1",
+    "createdAt": "2026-12-06T18:49:27Z",
+    "head": "d0674b0aceecf61afa90b7430c1116519967b44f",
+    "files": [
+      {
+        "path": "proofs/oeis-a247034.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215030,
+    "title": "oeis-a246782.R1.H1",
+    "createdAt": "2026-12-06T18:49:13Z",
+    "head": "afeca24511734f633393ea05b891b56e8ae7bf99",
+    "files": [
+      {
+        "path": "proofs/oeis-a246782.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215029,
+    "title": "mo-513908",
+    "createdAt": "2026-12-06T18:49:05Z",
+    "head": "4c812d1d46290a4284777fc258b0056fc834565c",
+    "files": [
+      {
+        "path": "proofs/mo-513908.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215028,
+    "title": "mo-56913",
+    "createdAt": "2026-12-06T18:49:05Z",
+    "head": "dac28c85e0a3fe7250f0ccb9673758b7b0cf5230",
+    "files": [
+      {
+        "path": "proofs/mo-56913.lean",
+        "changeType": "added"
+      }
+    ]
+  },
+  {
+    "number": 215027,
+    "title": "Erdos1052.erdos_1052.R2.H2.R6.H2.R1.H2.R1.H1.R1.H1",
+    "createdAt": "2026-12-06T18:48:59Z",
+    "head": "040294e0c16aa25b2e57f9b175ac1460c6978e74",
+    "files": [
+      {
+        "path": "proofs/Erdos1052.erdos_1052.R2.H2.R6.H2.R1.H2.R1.H1.R1.H1.lean",
+        "changeType": "added"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "key": "lean-mnt-v1-9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "last_accessed_at": "2026-12-06T19:03:42.121028Z",
+    "size_in_bytes": 3317829842
+  },
+  {
+    "key": "node-cache-Linux-x64-npm-5209095685384eadecba82c2e4d1a398746c766769d72fd5f67be27e1c1b13cf",
+    "last_accessed_at": "2026-12-06T19:02:37.774532Z",
+    "size_in_bytes": 246335266
+  },
+  {
+    "key": "lean-pinned-v1-X64-9097e2f90e66d2f6244209cb1c07f7120d17ec53-e702821a04047d5455e248de7f09c94be30a6bd718db946c09aae70287937d10",
+    "last_accessed_at": "2026-12-06T18:23:17.853569Z",
+    "size_in_bytes": 991290
+  }
+]
