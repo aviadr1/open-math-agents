@@ -1,0 +1,272 @@
+[
+  {
+    "arm": "warm",
+    "pair": "1",
+    "total_s": 30.918,
+    "checkout_s": 0,
+    "seed_s": 13.407,
+    "cases": [
+      {
+        "case": 1,
+        "file": "proofs/mo-306499.R1.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=14.00 cpu=0.00 maxrss_mb=7 lint=0.91 lintread=0.00 prepare=0.41 stage=1.30 build=6.87 lean=5.30 audit=0.08 total=13.97",
+        "elapsed_s": 29.26
+      },
+      {
+        "case": 2,
+        "file": "proofs/mo-306499.R1.H2.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=14.99 cpu=0.00 maxrss_mb=8 lint=0.73 lintread=0.00 prepare=0.37 stage=1.67 build=7.00 lean=5.85 audit=0.07 total=14.97",
+        "elapsed_s": 29.913
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-306499.R1.H3.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=15.81 cpu=0.00 maxrss_mb=7 lint=0.92 lintread=0.00 prepare=0.39 stage=1.83 build=7.54 lean=5.98 audit=0.05 total=15.79",
+        "elapsed_s": 30.918
+      },
+      {
+        "case": 4,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "phases": "wall=7.04 cpu=0.00 maxrss_mb=7 lint=0.73 lintread=0.00 prepare=0.30 stage=0.70 build=2.48 lean=3.51 audit=0.03 total=7.02",
+        "elapsed_s": 39.338
+      }
+    ],
+    "job_id": 146215186783,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47691617241/job/146215186783",
+    "fallbacks": 0,
+    "job_s": 223.0
+  },
+  {
+    "arm": "cold",
+    "pair": "3",
+    "total_s": 29.715,
+    "checkout_s": 0,
+    "seed_s": 0.0,
+    "cases": [
+      {
+        "case": 1,
+        "file": "proofs/mo-306499.R1.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=25.11 cpu=0.00 maxrss_mb=7 lint=0.80 lintread=0.00 prepare=0.68 stage=1.67 build=17.78 lean=4.87 audit=0.07 total=25.08",
+        "elapsed_s": 27.88
+      },
+      {
+        "case": 2,
+        "file": "proofs/mo-306499.R1.H2.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=26.95 cpu=0.00 maxrss_mb=8 lint=0.62 lintread=0.00 prepare=0.72 stage=1.82 build=17.74 lean=6.60 audit=0.05 total=26.93",
+        "elapsed_s": 29.715
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-306499.R1.H3.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=26.84 cpu=0.00 maxrss_mb=7 lint=0.81 lintread=0.00 prepare=0.78 stage=1.07 build=17.15 lean=7.75 audit=0.05 total=26.81",
+        "elapsed_s": 29.34
+      },
+      {
+        "case": 4,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "phases": "wall=9.13 cpu=0.00 maxrss_mb=7 lint=0.64 lintread=0.00 prepare=1.13 stage=0.70 build=2.71 lean=4.54 audit=0.03 total=9.11",
+        "elapsed_s": 40.752
+      }
+    ],
+    "job_id": 146215186960,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47691617241/job/146215186960",
+    "fallbacks": 0,
+    "job_s": 228.0
+  },
+  {
+    "arm": "warm",
+    "pair": "2",
+    "total_s": 42.34,
+    "checkout_s": 0,
+    "seed_s": 17.862,
+    "cases": [
+      {
+        "case": 1,
+        "file": "proofs/mo-306499.R1.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=20.93 cpu=0.00 maxrss_mb=8 lint=0.86 lintread=0.00 prepare=0.59 stage=2.34 build=10.63 lean=7.17 audit=0.17 total=20.90",
+        "elapsed_s": 40.786
+      },
+      {
+        "case": 2,
+        "file": "proofs/mo-306499.R1.H2.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=20.79 cpu=0.00 maxrss_mb=8 lint=1.25 lintread=0.00 prepare=0.48 stage=1.80 build=10.51 lean=7.88 audit=0.08 total=20.76",
+        "elapsed_s": 41.423
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-306499.R1.H3.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=21.65 cpu=0.00 maxrss_mb=7 lint=1.26 lintread=0.00 prepare=0.56 stage=2.32 build=9.69 lean=8.98 audit=0.07 total=21.62",
+        "elapsed_s": 42.34
+      },
+      {
+        "case": 4,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "phases": "wall=9.19 cpu=0.00 maxrss_mb=8 lint=0.89 lintread=0.00 prepare=0.39 stage=0.94 build=3.33 lean=4.45 audit=0.05 total=9.17",
+        "elapsed_s": 53.36
+      }
+    ],
+    "job_id": 146215186970,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47691617241/job/146215186970",
+    "fallbacks": 0,
+    "job_s": 257.0
+  },
+  {
+    "arm": "cold",
+    "pair": "1",
+    "total_s": 39.044,
+    "checkout_s": 0,
+    "seed_s": 0.0,
+    "cases": [
+      {
+        "case": 1,
+        "file": "proofs/mo-306499.R1.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=32.61 cpu=0.00 maxrss_mb=8 lint=1.30 lintread=0.00 prepare=0.66 stage=2.90 build=22.96 lean=5.96 audit=0.09 total=32.57",
+        "elapsed_s": 35.918
+      },
+      {
+        "case": 2,
+        "file": "proofs/mo-306499.R1.H2.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=33.15 cpu=0.00 maxrss_mb=8 lint=1.30 lintread=0.00 prepare=0.63 stage=2.08 build=21.95 lean=8.39 audit=0.07 total=33.12",
+        "elapsed_s": 36.094
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-306499.R1.H3.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=35.58 cpu=0.00 maxrss_mb=8 lint=1.19 lintread=0.00 prepare=0.65 stage=3.00 build=22.79 lean=9.04 audit=0.07 total=35.55",
+        "elapsed_s": 39.044
+      },
+      {
+        "case": 4,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "phases": "wall=10.85 cpu=0.00 maxrss_mb=8 lint=0.90 lintread=0.00 prepare=1.04 stage=1.02 build=3.47 lean=5.23 audit=0.05 total=10.82",
+        "elapsed_s": 52.2
+      }
+    ],
+    "job_id": 146215187005,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47691617241/job/146215187005",
+    "fallbacks": 0,
+    "job_s": 240.0
+  },
+  {
+    "arm": "cold",
+    "pair": "2",
+    "total_s": 41.077,
+    "checkout_s": 0,
+    "seed_s": 0.0,
+    "cases": [
+      {
+        "case": 1,
+        "file": "proofs/mo-306499.R1.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=35.09 cpu=0.00 maxrss_mb=7 lint=1.30 lintread=0.00 prepare=0.72 stage=2.72 build=24.03 lean=7.50 audit=0.10 total=35.06",
+        "elapsed_s": 38.632
+      },
+      {
+        "case": 2,
+        "file": "proofs/mo-306499.R1.H2.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=34.12 cpu=0.00 maxrss_mb=7 lint=1.33 lintread=0.00 prepare=0.73 stage=2.07 build=24.17 lean=7.04 audit=0.07 total=34.09",
+        "elapsed_s": 38.236
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-306499.R1.H3.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=37.91 cpu=0.00 maxrss_mb=7 lint=1.08 lintread=0.00 prepare=0.79 stage=2.52 build=24.99 lean=9.51 audit=0.07 total=37.89",
+        "elapsed_s": 41.077
+      },
+      {
+        "case": 4,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "phases": "wall=11.50 cpu=0.00 maxrss_mb=7 lint=0.94 lintread=0.00 prepare=1.29 stage=1.06 build=3.58 lean=5.49 audit=0.05 total=11.48",
+        "elapsed_s": 54.972
+      }
+    ],
+    "job_id": 146215187008,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47691617241/job/146215187008",
+    "fallbacks": 0,
+    "job_s": 228.0
+  },
+  {
+    "arm": "warm",
+    "pair": "3",
+    "total_s": 45.509,
+    "checkout_s": 0,
+    "seed_s": 17.604,
+    "cases": [
+      {
+        "case": 1,
+        "file": "proofs/mo-306499.R1.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=20.80 cpu=0.00 maxrss_mb=7 lint=1.33 lintread=0.00 prepare=0.64 stage=1.93 build=11.00 lean=7.11 audit=0.07 total=20.76",
+        "elapsed_s": 41.642
+      },
+      {
+        "case": 2,
+        "file": "proofs/mo-306499.R1.H2.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=23.96 cpu=0.00 maxrss_mb=7 lint=0.93 lintread=0.00 prepare=0.72 stage=2.85 build=11.61 lean=8.63 audit=0.11 total=23.92",
+        "elapsed_s": 44.184
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-306499.R1.H3.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "phases": "wall=25.02 cpu=0.00 maxrss_mb=8 lint=1.20 lintread=0.00 prepare=0.61 stage=2.97 build=11.31 lean=10.02 audit=0.07 total=24.99",
+        "elapsed_s": 45.509
+      },
+      {
+        "case": 4,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "phases": "wall=10.93 cpu=0.00 maxrss_mb=8 lint=0.92 lintread=0.00 prepare=0.56 stage=1.04 build=3.76 lean=5.50 audit=0.05 total=10.90",
+        "elapsed_s": 58.804
+      }
+    ],
+    "job_id": 146215187085,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47691617241/job/146215187085",
+    "fallbacks": 0,
+    "job_s": 253.0
+  }
+]

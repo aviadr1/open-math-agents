@@ -1,0 +1,1449 @@
+{
+  "schema_version": "ci-observability/v1",
+  "collection_status": "complete",
+  "collection_errors": [],
+  "provenance": {
+    "repository": "aviadr1/open-math-agents",
+    "workflow_name": "Verified cold source checkout through final Lean verdict",
+    "run_id": 47691909178,
+    "run_attempt": 1,
+    "head_sha": "7f76256d0efe0ec74de692f73d99833c16fc00d1",
+    "pull_request_number": null,
+    "workflow_created_at": "2026-12-06T19:30:55Z",
+    "workflow_run_started_at": "2026-12-06T19:30:55Z",
+    "observed_at": "2026-12-06T19:35:28.434843Z"
+  },
+  "latest_attempt_jobs": [
+    {
+      "job_id": 146216094439,
+      "name": "pair 2 / lazy",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:29Z",
+      "wall_seconds": 211.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 214.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 29.0,
+      "seconds_to_save_minute": 31.0,
+      "seconds_until_next_minute": 29.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017073",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:31:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 54.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:56Z",
+          "completed_at": "2026-12-06T19:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 150.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:26Z",
+          "completed_at": "2026-12-06T19:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:26Z",
+          "completed_at": "2026-12-06T19:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094720,
+      "name": "pair 2 / eager",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:32Z",
+      "wall_seconds": 214.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 217.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 26.0,
+      "seconds_to_save_minute": 34.0,
+      "seconds_until_next_minute": 26.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017076",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:31:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 48.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:50Z",
+          "completed_at": "2026-12-06T19:34:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 159.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:29Z",
+          "completed_at": "2026-12-06T19:34:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:29Z",
+          "completed_at": "2026-12-06T19:34:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094723,
+      "name": "pair 3 / eager",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:15Z",
+      "wall_seconds": 197.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 200.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 43.0,
+      "seconds_to_save_minute": 17.0,
+      "seconds_until_next_minute": 43.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017074",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:31:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 42.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:44Z",
+          "completed_at": "2026-12-06T19:34:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 149.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:13Z",
+          "completed_at": "2026-12-06T19:34:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:13Z",
+          "completed_at": "2026-12-06T19:34:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094788,
+      "name": "pair 1 / eager",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:33:52Z",
+      "wall_seconds": 174.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 177.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 6.0,
+      "seconds_to_save_minute": 54.0,
+      "seconds_until_next_minute": 6.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017075",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:40Z",
+          "completed_at": "2026-12-06T19:33:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 130.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:33:50Z",
+          "completed_at": "2026-12-06T19:33:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:33:50Z",
+          "completed_at": "2026-12-06T19:33:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094798,
+      "name": "pair 3 / lazy",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:48Z",
+      "wall_seconds": 230.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 233.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 10.0,
+      "seconds_to_save_minute": 50.0,
+      "seconds_until_next_minute": 10.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017077",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:32:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 79.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:32:21Z",
+          "completed_at": "2026-12-06T19:34:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 144.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:45Z",
+          "completed_at": "2026-12-06T19:34:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:45Z",
+          "completed_at": "2026-12-06T19:34:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216095289,
+      "name": "pair 1 / lazy",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:56Z",
+      "wall_seconds": 238.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 241.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 2.0,
+      "seconds_to_save_minute": 58.0,
+      "seconds_until_next_minute": 2.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017078",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:32:24Z",
+          "timing_status": "complete",
+          "wall_seconds": 83.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:32:24Z",
+          "completed_at": "2026-12-06T19:34:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 150.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:54Z",
+          "completed_at": "2026-12-06T19:34:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:54Z",
+          "completed_at": "2026-12-06T19:34:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "billing_jobs": [
+    {
+      "job_id": 146216094439,
+      "name": "pair 2 / lazy",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:29Z",
+      "wall_seconds": 211.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 214.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 29.0,
+      "seconds_to_save_minute": 31.0,
+      "seconds_until_next_minute": 29.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017073",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 211.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 844.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:31:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 54.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:56Z",
+          "completed_at": "2026-12-06T19:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 150.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:26Z",
+          "completed_at": "2026-12-06T19:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:26Z",
+          "completed_at": "2026-12-06T19:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094720,
+      "name": "pair 2 / eager",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:32Z",
+      "wall_seconds": 214.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 217.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 26.0,
+      "seconds_to_save_minute": 34.0,
+      "seconds_until_next_minute": 26.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017076",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 214.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 856.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:31:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 48.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:50Z",
+          "completed_at": "2026-12-06T19:34:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 159.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:29Z",
+          "completed_at": "2026-12-06T19:34:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:29Z",
+          "completed_at": "2026-12-06T19:34:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094723,
+      "name": "pair 3 / eager",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:15Z",
+      "wall_seconds": 197.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 200.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 43.0,
+      "seconds_to_save_minute": 17.0,
+      "seconds_until_next_minute": 43.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017074",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 197.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 788.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:31:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 42.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:44Z",
+          "completed_at": "2026-12-06T19:34:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 149.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:13Z",
+          "completed_at": "2026-12-06T19:34:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:13Z",
+          "completed_at": "2026-12-06T19:34:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094788,
+      "name": "pair 1 / eager",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:33:52Z",
+      "wall_seconds": 174.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 177.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 6.0,
+      "seconds_to_save_minute": 54.0,
+      "seconds_until_next_minute": 6.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017075",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 174.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 696.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:40Z",
+          "completed_at": "2026-12-06T19:33:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 130.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:33:50Z",
+          "completed_at": "2026-12-06T19:33:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:33:50Z",
+          "completed_at": "2026-12-06T19:33:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216094798,
+      "name": "pair 3 / lazy",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:48Z",
+      "wall_seconds": 230.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 233.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 10.0,
+      "seconds_to_save_minute": 50.0,
+      "seconds_until_next_minute": 10.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017077",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 230.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 920.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:02Z",
+          "completed_at": "2026-12-06T19:32:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 79.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:32:21Z",
+          "completed_at": "2026-12-06T19:34:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 144.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:45Z",
+          "completed_at": "2026-12-06T19:34:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:45Z",
+          "completed_at": "2026-12-06T19:34:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146216095289,
+      "name": "pair 1 / lazy",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T19:30:58Z",
+      "completed_at": "2026-12-06T19:34:56Z",
+      "wall_seconds": 238.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 241.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 2.0,
+      "seconds_to_save_minute": 58.0,
+      "seconds_until_next_minute": 2.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017078",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 238.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 952.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:58Z",
+          "completed_at": "2026-12-06T19:30:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:30:59Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:31:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:31:01Z",
+          "completed_at": "2026-12-06T19:32:24Z",
+          "timing_status": "complete",
+          "wall_seconds": 83.0
+        },
+        {
+          "number": 5,
+          "name": "Replay batch checks through the last verdict",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:32:24Z",
+          "completed_at": "2026-12-06T19:34:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 150.0
+        },
+        {
+          "number": 10,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:54Z",
+          "completed_at": "2026-12-06T19:34:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T19:34:54Z",
+          "completed_at": "2026-12-06T19:34:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "pair 2 / lazy",
+      "display_name": "pair 2 / lazy",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146216094439,
+      "completed_at": "2026-12-06T19:34:29Z",
+      "elapsed_from_creation_seconds": 214.0,
+      "elapsed_from_run_start_seconds": 214.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 2 / eager",
+      "display_name": "pair 2 / eager",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146216094720,
+      "completed_at": "2026-12-06T19:34:32Z",
+      "elapsed_from_creation_seconds": 217.0,
+      "elapsed_from_run_start_seconds": 217.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 3 / eager",
+      "display_name": "pair 3 / eager",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146216094723,
+      "completed_at": "2026-12-06T19:34:15Z",
+      "elapsed_from_creation_seconds": 200.0,
+      "elapsed_from_run_start_seconds": 200.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / eager",
+      "display_name": "pair 1 / eager",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146216094788,
+      "completed_at": "2026-12-06T19:33:52Z",
+      "elapsed_from_creation_seconds": 177.0,
+      "elapsed_from_run_start_seconds": 177.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 3 / lazy",
+      "display_name": "pair 3 / lazy",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146216094798,
+      "completed_at": "2026-12-06T19:34:48Z",
+      "elapsed_from_creation_seconds": 233.0,
+      "elapsed_from_run_start_seconds": 233.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / lazy",
+      "display_name": "pair 1 / lazy",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146216095289,
+      "completed_at": "2026-12-06T19:34:56Z",
+      "elapsed_from_creation_seconds": 241.0,
+      "elapsed_from_run_start_seconds": 241.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 241.0,
+  "merge_ready_from_run_start_seconds": 241.0,
+  "workflow_initial_queue_seconds": null,
+  "workflow_job_admission_delay_seconds": 3.0,
+  "merge_ready_after_job_admission_seconds": 238.0,
+  "longest_job_queue_seconds": 3.0,
+  "longest_job_queue_name": "pair 3 / lazy",
+  "longest_latest_job_name": "pair 1 / lazy",
+  "longest_latest_job_seconds": 238.0,
+  "runner_cost": {
+    "raw_runner_seconds": 1264.0,
+    "estimated_rounded_runner_minutes": 23,
+    "rounding_waste_seconds": 116.0,
+    "billed_attempts": [
+      1
+    ],
+    "by_sku": [
+      {
+        "sku": "github_public_actions_linux",
+        "runner_label": "ubuntu-latest",
+        "usd_per_minute": "0",
+        "raw_runner_seconds": 1264.0,
+        "estimated_rounded_runner_minutes": 23,
+        "rounding_waste_seconds": 116.0,
+        "estimated_cost_usd": "0"
+      }
+    ],
+    "unpriced_rounded_runner_minutes": 0,
+    "estimated_cost_usd": "0"
+  },
+  "overlapping_prior_runner_cost": {
+    "runs": [],
+    "raw_runner_seconds": 0.0,
+    "estimated_rounded_runner_minutes": 0,
+    "rounding_waste_seconds": 0.0,
+    "estimated_cost_usd": null
+  },
+  "repository_signals": [],
+  "extensions": {},
+  "test_selection": null,
+  "lane_selection": null,
+  "work_selection": null,
+  "measured_impact": [],
+  "measurements": [],
+  "measurement_errors": [],
+  "critical_path": {
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 241.0,
+    "execution_seconds": 238.0,
+    "observed_path": [
+      "pair 1 / lazy"
+    ],
+    "execution_path": [
+      "pair 1 / lazy"
+    ],
+    "nodes": [
+      {
+        "name": "pair 1 / eager",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 174.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 64.0
+      },
+      {
+        "name": "pair 1 / lazy",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 238.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 0.0
+      },
+      {
+        "name": "pair 2 / eager",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 214.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 24.0
+      },
+      {
+        "name": "pair 2 / lazy",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 211.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 27.0
+      },
+      {
+        "name": "pair 3 / eager",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 197.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 41.0
+      },
+      {
+        "name": "pair 3 / lazy",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 230.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 8.0
+      }
+    ]
+  }
+}

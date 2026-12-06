@@ -1,0 +1,3 @@
+arm,pair,checkout_s,total_s,history_s,clone_plus_verdict_s,fetched_main,sentinel_before,sentinel_after,materialized,job_id,url,fallbacks,job_s,first_verdict_s,post_checkout_s
+lazy,1,0.225,88.18,252.285,340.465,b445c9c2fd4ac652577f2b8a750bc9f18efd06e9,True,True,7,146212346227,https://github.com/aviadr1/open-math-agents/actions/runs/47690722515/job/146212346227,1,495.0,11.649,87.955
+eager,1,5.037,168.916,447.124,616.04,8f6b6d66c11fd7cc6ca3084ed885d0a7c6b89ddd,True,True,62904,146212346451,https://github.com/aviadr1/open-math-agents/actions/runs/47690722515/job/146212346451,0,751.0,26.632,163.879

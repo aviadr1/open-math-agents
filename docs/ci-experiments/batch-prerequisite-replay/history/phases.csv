@@ -1,0 +1,9 @@
+pair,arm,case,file,verdict,elapsed_s,sandbox_s,lint_s,dep_build_s,lean_s,outside_s
+1,lazy,0,proofs/mo-100099.lean,accepted,11.424,9.82,0.61,3.46,5.46,0.994
+1,lazy,1,proofs/oeis-a069755.lean,accepted,15.849,14.54,0.22,8.16,5.49,1.089
+1,lazy,2,proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean,accepted,49.957,48.13,0.22,41.81,5.44,1.607
+1,lazy,3,proofs/mo-100099.lean,rejected,10.725,9.16,0.6,3.24,5.05,0.965
+1,eager,0,proofs/mo-100099.lean,accepted,21.595,18.71,1.14,6.58,9.83,1.745
+1,eager,1,proofs/oeis-a069755.lean,accepted,29.403,26.69,0.41,14.94,9.56,2.303
+1,eager,2,proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean,accepted,93.469,90.21,0.41,79.28,8.58,2.849
+1,eager,3,proofs/mo-100099.lean,rejected,19.412,16.05,1.06,5.47,7.94,2.302
