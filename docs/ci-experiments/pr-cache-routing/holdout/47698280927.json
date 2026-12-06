@@ -1,0 +1,92 @@
+[
+  {
+    "pr": "215618",
+    "arm": "cold",
+    "seconds": 47.497,
+    "delivery_s": 0.038,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186265"
+  },
+  {
+    "pr": "215612",
+    "arm": "hit",
+    "seconds": 41.58,
+    "delivery_s": 0.919,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186498"
+  },
+  {
+    "pr": "215613",
+    "arm": "hit",
+    "seconds": 44.623,
+    "delivery_s": 1.509,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186508"
+  },
+  {
+    "pr": "215618",
+    "arm": "hit",
+    "seconds": 23.61,
+    "delivery_s": 0.993,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186531"
+  },
+  {
+    "pr": "215616",
+    "arm": "cold",
+    "seconds": 72.659,
+    "delivery_s": 0.053,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186551"
+  },
+  {
+    "pr": "215612",
+    "arm": "cold",
+    "seconds": 49.555,
+    "delivery_s": 0.043,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186573"
+  },
+  {
+    "pr": "215544",
+    "arm": "hit",
+    "seconds": 24.744,
+    "delivery_s": 0.842,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186595"
+  },
+  {
+    "pr": "215613",
+    "arm": "cold",
+    "seconds": 32.363,
+    "delivery_s": 0.031,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186614"
+  },
+  {
+    "pr": "215616",
+    "arm": "hit",
+    "seconds": 22.14,
+    "delivery_s": 0.399,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236186621"
+  },
+  {
+    "pr": "215544",
+    "arm": "cold",
+    "seconds": 50.47,
+    "delivery_s": 0.032,
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "job": "https://github.com/aviadr1/open-math-agents/actions/runs/47698280927/job/146236187310"
+  }
+]

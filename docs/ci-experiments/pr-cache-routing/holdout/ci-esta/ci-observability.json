@@ -1,0 +1,2961 @@
+{
+  "schema_version": "ci-observability/v1",
+  "collection_status": "complete",
+  "collection_errors": [],
+  "provenance": {
+    "repository": "aviadr1/open-math-agents",
+    "workflow_name": "Partial and disjoint cache matches on original holdout PRs",
+    "run_id": 47698280927,
+    "run_attempt": 1,
+    "head_sha": "6c8849f03fe13e60e811352a421e0b982f643ae4",
+    "pull_request_number": null,
+    "workflow_created_at": "2026-12-06T20:32:36Z",
+    "workflow_run_started_at": "2026-12-06T20:32:36Z",
+    "observed_at": "2026-12-06T20:37:04.189732Z"
+  },
+  "latest_attempt_jobs": [
+    {
+      "job_id": 146236186265,
+      "name": "PR 215618 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:33Z",
+      "wall_seconds": 174.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 177.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 6.0,
+      "seconds_to_save_minute": 54.0,
+      "seconds_until_next_minute": 6.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017183",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:32:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:44Z",
+          "completed_at": "2026-12-06T20:34:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 79.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:03Z",
+          "completed_at": "2026-12-06T20:34:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:42Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 48.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:31Z",
+          "completed_at": "2026-12-06T20:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:31Z",
+          "completed_at": "2026-12-06T20:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186498,
+      "name": "PR 215612 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:32Z",
+      "wall_seconds": 173.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 176.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 7.0,
+      "seconds_to_save_minute": 53.0,
+      "seconds_until_next_minute": 7.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017184",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 85.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:08Z",
+          "completed_at": "2026-12-06T20:34:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:47Z",
+          "completed_at": "2026-12-06T20:34:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:48Z",
+          "completed_at": "2026-12-06T20:34:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:49Z",
+          "completed_at": "2026-12-06T20:35:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 41.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:30Z",
+          "completed_at": "2026-12-06T20:35:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:30Z",
+          "completed_at": "2026-12-06T20:35:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186508,
+      "name": "PR 215613 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:56Z",
+      "wall_seconds": 197.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 200.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 43.0,
+      "seconds_to_save_minute": 17.0,
+      "seconds_until_next_minute": 43.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017182",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 98.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:21Z",
+          "completed_at": "2026-12-06T20:35:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 47.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:08Z",
+          "completed_at": "2026-12-06T20:35:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:08Z",
+          "completed_at": "2026-12-06T20:35:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:10Z",
+          "completed_at": "2026-12-06T20:35:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 43.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:53Z",
+          "completed_at": "2026-12-06T20:35:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:53Z",
+          "completed_at": "2026-12-06T20:35:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186531,
+      "name": "PR 215618 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:11Z",
+      "wall_seconds": 152.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 155.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 28.0,
+      "seconds_to_save_minute": 32.0,
+      "seconds_until_next_minute": 28.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017181",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 80.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:03Z",
+          "completed_at": "2026-12-06T20:34:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 41.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:44Z",
+          "completed_at": "2026-12-06T20:34:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:46Z",
+          "completed_at": "2026-12-06T20:34:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:47Z",
+          "completed_at": "2026-12-06T20:35:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 22.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:09Z",
+          "completed_at": "2026-12-06T20:35:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:09Z",
+          "completed_at": "2026-12-06T20:35:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186551,
+      "name": "PR 215616 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:36Z",
+      "wall_seconds": 177.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 180.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 3.0,
+      "seconds_to_save_minute": 57.0,
+      "seconds_until_next_minute": 3.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017176",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:33:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 47.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:30Z",
+          "completed_at": "2026-12-06T20:34:20Z",
+          "timing_status": "complete",
+          "wall_seconds": 50.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:20Z",
+          "completed_at": "2026-12-06T20:34:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:21Z",
+          "completed_at": "2026-12-06T20:34:21Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:21Z",
+          "completed_at": "2026-12-06T20:35:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 72.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:33Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:34Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186573,
+      "name": "PR 215612 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:04Z",
+      "wall_seconds": 145.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 148.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 35.0,
+      "seconds_to_save_minute": 25.0,
+      "seconds_until_next_minute": 35.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017178",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:33:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:21Z",
+          "completed_at": "2026-12-06T20:34:11Z",
+          "timing_status": "complete",
+          "wall_seconds": 50.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:11Z",
+          "completed_at": "2026-12-06T20:34:12Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:12Z",
+          "completed_at": "2026-12-06T20:34:12Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:12Z",
+          "completed_at": "2026-12-06T20:35:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 50.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:02Z",
+          "completed_at": "2026-12-06T20:35:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:02Z",
+          "completed_at": "2026-12-06T20:35:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186595,
+      "name": "PR 215544 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:07Z",
+      "wall_seconds": 148.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 151.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 32.0,
+      "seconds_to_save_minute": 28.0,
+      "seconds_until_next_minute": 32.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017180",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 81.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:04Z",
+          "completed_at": "2026-12-06T20:34:39Z",
+          "timing_status": "complete",
+          "wall_seconds": 35.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:39Z",
+          "completed_at": "2026-12-06T20:34:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:41Z",
+          "completed_at": "2026-12-06T20:34:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:41Z",
+          "completed_at": "2026-12-06T20:35:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 24.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:05Z",
+          "completed_at": "2026-12-06T20:35:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:06Z",
+          "completed_at": "2026-12-06T20:35:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186614,
+      "name": "PR 215613 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:00Z",
+      "wall_seconds": 141.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 144.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017179",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:33:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 61.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:47Z",
+          "completed_at": "2026-12-06T20:34:25Z",
+          "timing_status": "complete",
+          "wall_seconds": 38.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:25Z",
+          "completed_at": "2026-12-06T20:34:25Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:25Z",
+          "completed_at": "2026-12-06T20:34:25Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:25Z",
+          "completed_at": "2026-12-06T20:34:58Z",
+          "timing_status": "complete",
+          "wall_seconds": 33.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:58Z",
+          "completed_at": "2026-12-06T20:34:58Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:58Z",
+          "completed_at": "2026-12-06T20:34:58Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186621,
+      "name": "PR 215616 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:34:52Z",
+      "wall_seconds": 133.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 136.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 47.0,
+      "seconds_to_save_minute": 13.0,
+      "seconds_until_next_minute": 47.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017177",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:33:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 61.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:47Z",
+          "completed_at": "2026-12-06T20:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:26Z",
+          "completed_at": "2026-12-06T20:34:27Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:27Z",
+          "completed_at": "2026-12-06T20:34:28Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:28Z",
+          "completed_at": "2026-12-06T20:34:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 21.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:49Z",
+          "completed_at": "2026-12-06T20:34:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:50Z",
+          "completed_at": "2026-12-06T20:34:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236187310,
+      "name": "PR 215544 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:37Z",
+      "wall_seconds": 178.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 181.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 2.0,
+      "seconds_to_save_minute": 58.0,
+      "seconds_until_next_minute": 2.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017185",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 82.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:05Z",
+          "completed_at": "2026-12-06T20:34:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 37.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:42Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 51.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:34Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:34Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "billing_jobs": [
+    {
+      "job_id": 146236186265,
+      "name": "PR 215618 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:33Z",
+      "wall_seconds": 174.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 177.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 6.0,
+      "seconds_to_save_minute": 54.0,
+      "seconds_until_next_minute": 6.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017183",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 174.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 696.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:32:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:44Z",
+          "completed_at": "2026-12-06T20:34:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 79.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:03Z",
+          "completed_at": "2026-12-06T20:34:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:42Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 48.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:31Z",
+          "completed_at": "2026-12-06T20:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:31Z",
+          "completed_at": "2026-12-06T20:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186498,
+      "name": "PR 215612 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:32Z",
+      "wall_seconds": 173.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 176.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 7.0,
+      "seconds_to_save_minute": 53.0,
+      "seconds_until_next_minute": 7.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017184",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 173.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 692.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 85.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:08Z",
+          "completed_at": "2026-12-06T20:34:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:47Z",
+          "completed_at": "2026-12-06T20:34:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:48Z",
+          "completed_at": "2026-12-06T20:34:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:49Z",
+          "completed_at": "2026-12-06T20:35:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 41.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:30Z",
+          "completed_at": "2026-12-06T20:35:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:30Z",
+          "completed_at": "2026-12-06T20:35:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186508,
+      "name": "PR 215613 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:56Z",
+      "wall_seconds": 197.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 200.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 43.0,
+      "seconds_to_save_minute": 17.0,
+      "seconds_until_next_minute": 43.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017182",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 197.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 788.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 98.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:21Z",
+          "completed_at": "2026-12-06T20:35:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 47.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:08Z",
+          "completed_at": "2026-12-06T20:35:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:08Z",
+          "completed_at": "2026-12-06T20:35:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:10Z",
+          "completed_at": "2026-12-06T20:35:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 43.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:53Z",
+          "completed_at": "2026-12-06T20:35:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:53Z",
+          "completed_at": "2026-12-06T20:35:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186531,
+      "name": "PR 215618 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:11Z",
+      "wall_seconds": 152.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 155.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 28.0,
+      "seconds_to_save_minute": 32.0,
+      "seconds_until_next_minute": 28.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017181",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 152.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 608.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 80.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:03Z",
+          "completed_at": "2026-12-06T20:34:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 41.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:44Z",
+          "completed_at": "2026-12-06T20:34:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:46Z",
+          "completed_at": "2026-12-06T20:34:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:47Z",
+          "completed_at": "2026-12-06T20:35:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 22.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:09Z",
+          "completed_at": "2026-12-06T20:35:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:09Z",
+          "completed_at": "2026-12-06T20:35:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186551,
+      "name": "PR 215616 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:36Z",
+      "wall_seconds": 177.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 180.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 3.0,
+      "seconds_to_save_minute": 57.0,
+      "seconds_until_next_minute": 3.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017176",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 177.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 708.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:33:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 47.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:30Z",
+          "completed_at": "2026-12-06T20:34:20Z",
+          "timing_status": "complete",
+          "wall_seconds": 50.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:20Z",
+          "completed_at": "2026-12-06T20:34:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:21Z",
+          "completed_at": "2026-12-06T20:34:21Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:21Z",
+          "completed_at": "2026-12-06T20:35:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 72.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:33Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:34Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186573,
+      "name": "PR 215612 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:04Z",
+      "wall_seconds": 145.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 148.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 35.0,
+      "seconds_to_save_minute": 25.0,
+      "seconds_until_next_minute": 35.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017178",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 145.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 580.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:33:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:21Z",
+          "completed_at": "2026-12-06T20:34:11Z",
+          "timing_status": "complete",
+          "wall_seconds": 50.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:11Z",
+          "completed_at": "2026-12-06T20:34:12Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:12Z",
+          "completed_at": "2026-12-06T20:34:12Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:12Z",
+          "completed_at": "2026-12-06T20:35:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 50.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:02Z",
+          "completed_at": "2026-12-06T20:35:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:02Z",
+          "completed_at": "2026-12-06T20:35:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186595,
+      "name": "PR 215544 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:07Z",
+      "wall_seconds": 148.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 151.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 32.0,
+      "seconds_to_save_minute": 28.0,
+      "seconds_until_next_minute": 32.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017180",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 148.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 592.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 81.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:04Z",
+          "completed_at": "2026-12-06T20:34:39Z",
+          "timing_status": "complete",
+          "wall_seconds": 35.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:39Z",
+          "completed_at": "2026-12-06T20:34:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:41Z",
+          "completed_at": "2026-12-06T20:34:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:41Z",
+          "completed_at": "2026-12-06T20:35:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 24.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:05Z",
+          "completed_at": "2026-12-06T20:35:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:06Z",
+          "completed_at": "2026-12-06T20:35:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186614,
+      "name": "PR 215613 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:00Z",
+      "wall_seconds": 141.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 144.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017179",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 141.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 564.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:33:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 61.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:47Z",
+          "completed_at": "2026-12-06T20:34:25Z",
+          "timing_status": "complete",
+          "wall_seconds": 38.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:25Z",
+          "completed_at": "2026-12-06T20:34:25Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:25Z",
+          "completed_at": "2026-12-06T20:34:25Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:25Z",
+          "completed_at": "2026-12-06T20:34:58Z",
+          "timing_status": "complete",
+          "wall_seconds": 33.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:58Z",
+          "completed_at": "2026-12-06T20:34:58Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:58Z",
+          "completed_at": "2026-12-06T20:34:58Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236186621,
+      "name": "PR 215616 / hit",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:34:52Z",
+      "wall_seconds": 133.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 136.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 47.0,
+      "seconds_to_save_minute": 13.0,
+      "seconds_until_next_minute": 47.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017177",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 133.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 532.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:32:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:46Z",
+          "completed_at": "2026-12-06T20:33:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 61.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:33:47Z",
+          "completed_at": "2026-12-06T20:34:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 39.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:26Z",
+          "completed_at": "2026-12-06T20:34:27Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:27Z",
+          "completed_at": "2026-12-06T20:34:28Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:28Z",
+          "completed_at": "2026-12-06T20:34:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 21.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:49Z",
+          "completed_at": "2026-12-06T20:34:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:50Z",
+          "completed_at": "2026-12-06T20:34:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146236187310,
+      "name": "PR 215544 / cold",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T20:32:39Z",
+      "completed_at": "2026-12-06T20:35:37Z",
+      "wall_seconds": 178.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 181.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 2.0,
+      "seconds_to_save_minute": 58.0,
+      "seconds_until_next_minute": 2.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000017185",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 178.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 712.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:40Z",
+          "completed_at": "2026-12-06T20:32:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:41Z",
+          "completed_at": "2026-12-06T20:32:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 3,
+          "name": "Prepare pinned build and isolated checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:42Z",
+          "completed_at": "2026-12-06T20:32:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:32:43Z",
+          "completed_at": "2026-12-06T20:34:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 82.0
+        },
+        {
+          "number": 5,
+          "name": "Prepare trusted baseline at the common parent",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:05Z",
+          "completed_at": "2026-12-06T20:34:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 37.0
+        },
+        {
+          "number": 6,
+          "name": "Fetch the original submitted commit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:42Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Restore the optional compiled prefix",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:34:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 8,
+          "name": "Verify the original submission with the batch checker",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:34:43Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 51.0
+        },
+        {
+          "number": 16,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:34Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 17,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T20:35:34Z",
+          "completed_at": "2026-12-06T20:35:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "PR 215618 / cold",
+      "display_name": "PR 215618 / cold",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186265,
+      "completed_at": "2026-12-06T20:35:33Z",
+      "elapsed_from_creation_seconds": 177.0,
+      "elapsed_from_run_start_seconds": 177.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215612 / hit",
+      "display_name": "PR 215612 / hit",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186498,
+      "completed_at": "2026-12-06T20:35:32Z",
+      "elapsed_from_creation_seconds": 176.0,
+      "elapsed_from_run_start_seconds": 176.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215613 / hit",
+      "display_name": "PR 215613 / hit",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186508,
+      "completed_at": "2026-12-06T20:35:56Z",
+      "elapsed_from_creation_seconds": 200.0,
+      "elapsed_from_run_start_seconds": 200.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215618 / hit",
+      "display_name": "PR 215618 / hit",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186531,
+      "completed_at": "2026-12-06T20:35:11Z",
+      "elapsed_from_creation_seconds": 155.0,
+      "elapsed_from_run_start_seconds": 155.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215616 / cold",
+      "display_name": "PR 215616 / cold",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186551,
+      "completed_at": "2026-12-06T20:35:36Z",
+      "elapsed_from_creation_seconds": 180.0,
+      "elapsed_from_run_start_seconds": 180.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215612 / cold",
+      "display_name": "PR 215612 / cold",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186573,
+      "completed_at": "2026-12-06T20:35:04Z",
+      "elapsed_from_creation_seconds": 148.0,
+      "elapsed_from_run_start_seconds": 148.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215544 / hit",
+      "display_name": "PR 215544 / hit",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186595,
+      "completed_at": "2026-12-06T20:35:07Z",
+      "elapsed_from_creation_seconds": 151.0,
+      "elapsed_from_run_start_seconds": 151.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215613 / cold",
+      "display_name": "PR 215613 / cold",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186614,
+      "completed_at": "2026-12-06T20:35:00Z",
+      "elapsed_from_creation_seconds": 144.0,
+      "elapsed_from_run_start_seconds": 144.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215616 / hit",
+      "display_name": "PR 215616 / hit",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236186621,
+      "completed_at": "2026-12-06T20:34:52Z",
+      "elapsed_from_creation_seconds": 136.0,
+      "elapsed_from_run_start_seconds": 136.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "PR 215544 / cold",
+      "display_name": "PR 215544 / cold",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146236187310,
+      "completed_at": "2026-12-06T20:35:37Z",
+      "elapsed_from_creation_seconds": 181.0,
+      "elapsed_from_run_start_seconds": 181.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 200.0,
+  "merge_ready_from_run_start_seconds": 200.0,
+  "workflow_initial_queue_seconds": null,
+  "workflow_job_admission_delay_seconds": 3.0,
+  "merge_ready_after_job_admission_seconds": 197.0,
+  "longest_job_queue_seconds": 3.0,
+  "longest_job_queue_name": "PR 215618 / hit",
+  "longest_latest_job_name": "PR 215613 / hit",
+  "longest_latest_job_seconds": 197.0,
+  "runner_cost": {
+    "raw_runner_seconds": 1618.0,
+    "estimated_rounded_runner_minutes": 31,
+    "rounding_waste_seconds": 242.0,
+    "billed_attempts": [
+      1
+    ],
+    "by_sku": [
+      {
+        "sku": "github_public_actions_linux",
+        "runner_label": "ubuntu-latest",
+        "usd_per_minute": "0",
+        "raw_runner_seconds": 1618.0,
+        "estimated_rounded_runner_minutes": 31,
+        "rounding_waste_seconds": 242.0,
+        "estimated_cost_usd": "0"
+      }
+    ],
+    "unpriced_rounded_runner_minutes": 0,
+    "estimated_cost_usd": "0"
+  },
+  "overlapping_prior_runner_cost": {
+    "runs": [],
+    "raw_runner_seconds": 0.0,
+    "estimated_rounded_runner_minutes": 0,
+    "rounding_waste_seconds": 0.0,
+    "estimated_cost_usd": null
+  },
+  "repository_signals": [],
+  "extensions": {},
+  "test_selection": null,
+  "lane_selection": null,
+  "work_selection": null,
+  "measured_impact": [],
+  "measurements": [],
+  "measurement_errors": [],
+  "critical_path": {
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 200.0,
+    "execution_seconds": 197.0,
+    "observed_path": [
+      "PR 215613 / hit"
+    ],
+    "execution_path": [
+      "PR 215613 / hit"
+    ],
+    "nodes": [
+      {
+        "name": "PR 215544 / cold",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 178.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 19.0
+      },
+      {
+        "name": "PR 215544 / hit",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 148.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 49.0
+      },
+      {
+        "name": "PR 215612 / cold",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 145.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 52.0
+      },
+      {
+        "name": "PR 215612 / hit",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 173.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 24.0
+      },
+      {
+        "name": "PR 215613 / cold",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 141.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 56.0
+      },
+      {
+        "name": "PR 215613 / hit",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 197.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 0.0
+      },
+      {
+        "name": "PR 215616 / cold",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 177.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 20.0
+      },
+      {
+        "name": "PR 215616 / hit",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 133.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 64.0
+      },
+      {
+        "name": "PR 215618 / cold",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 174.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 23.0
+      },
+      {
+        "name": "PR 215618 / hit",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 152.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 45.0
+      }
+    ]
+  }
+}

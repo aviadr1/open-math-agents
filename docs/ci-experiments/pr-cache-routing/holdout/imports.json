@@ -1,0 +1,869 @@
+[
+  {
+    "head": "0215cc7f11a2502905c01562ac516bda307e3c22",
+    "imports": [
+      "OMAStatements.S_mo_164823",
+      "Mathlib"
+    ],
+    "number": 215627,
+    "path": "proofs/mo-164823.lean"
+  },
+  {
+    "head": "24bd0bd1f6bae0b185f0d6138a2a6a1aba1b4b64",
+    "imports": [
+      "OMAStatements.S_mo_460068"
+    ],
+    "number": 215626,
+    "path": "proofs/mo-460068.lean"
+  },
+  {
+    "head": "f3bf4d728fae301f0512f099b2960e369f9551ff",
+    "imports": [
+      "Mathlib"
+    ],
+    "number": 215625,
+    "path": "statements/oeis-a303255.lean"
+  },
+  {
+    "head": "9ecaf38baf35d46b528f0cd932309c51e0e03a4e",
+    "imports": [
+      "OMAReductions.R_mo_60011_R1_H2_R1"
+    ],
+    "number": 215624,
+    "path": "reductions/mo-60011.R1.H2.R1.H2.R1.lean"
+  },
+  {
+    "head": "6b46e61961c3df500c74bea7207f85dc029909be",
+    "imports": [
+      "OMAStatements.S_mo_203469"
+    ],
+    "number": 215622,
+    "path": "proofs/mo-203469.lean"
+  },
+  {
+    "head": "9ac1ae2c7a2ca478d9a10512a0033ac8add9d267",
+    "imports": [
+      "OMAStatements.S_mo_194034",
+      "Mathlib"
+    ],
+    "number": 215623,
+    "path": "proofs/mo-194034.lean"
+  },
+  {
+    "head": "d0cf0306aac379a8683f2be447de62d25d3cb88e",
+    "imports": [
+      "Mathlib"
+    ],
+    "number": 215621,
+    "path": "statements/oeis-a243050.lean"
+  },
+  {
+    "head": "03b1918c62d14d903b8b83e3222b390bdc97584d",
+    "imports": [
+      "OMAReductions.R_NavierStokes_navier_stokes_existence_and_smoothness_periodic_R2_H2_R1_H2_R1_H2_R2"
+    ],
+    "number": 215620,
+    "path": "proofs/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.H2.R1.H2.R2.H1.lean"
+  },
+  {
+    "head": "1f18685d884058c933f13abba67de3f925644d30",
+    "imports": [
+      "OMAStatements.S_oeis_a398220"
+    ],
+    "number": 215619,
+    "path": "proofs/oeis-a398220.lean"
+  },
+  {
+    "head": "5f41c71c6f2088b5717b0bb5c55f02a16337dd11",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R2_H1_R3_H3_R1",
+      "Mathlib"
+    ],
+    "number": 215618,
+    "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H1.R3.H3.R1.H1.lean"
+  },
+  {
+    "head": "fa5871c18ffbd88f7fb2d15d7e17236cec820c9d",
+    "imports": [
+      "Mathlib"
+    ],
+    "number": 215617,
+    "path": "statements/oeis-a164512.lean"
+  },
+  {
+    "head": "a8fb60bcc7e54eb8dbd374927bd213010a9aa384",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R2_H1_R2_H3_R2",
+      "Mathlib"
+    ],
+    "number": 215616,
+    "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H1.R2.H3.R2.H1.lean"
+  },
+  {
+    "head": "89773ed636c9dc7e080894a52350b0f2d8cf0fc2",
+    "imports": [
+      "OMAStatements.S_mo_101867"
+    ],
+    "number": 215615,
+    "path": "proofs/mo-101867.lean"
+  },
+  {
+    "head": "89c51e3547dc2315cc8e0c60a533573160321081",
+    "imports": [
+      "OMAStatements.S_mo_202399",
+      "Mathlib"
+    ],
+    "number": 215614,
+    "path": "proofs/mo-202399.lean"
+  },
+  {
+    "head": "7a96f0e0985176e3296c41f98232c3a36429d740",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R2_H1_R3_H1_R2_H2_R3"
+    ],
+    "number": 215613,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H2.R3.H1.lean"
+  },
+  {
+    "head": "1331f593e1b4ac9681059fe3c2bded6f5017512d",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R2_H1_R3_H1_R2_H1_R3"
+    ],
+    "number": 215612,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H1.R3.H1.lean"
+  },
+  {
+    "head": "c3556592e9b5b4944494e665cedfdae836d4a209",
+    "imports": [
+      "OMAReductions.R_oeis_a262979_R1",
+      "Mathlib"
+    ],
+    "number": 215611,
+    "path": "proofs/oeis-a262979.R1.H1.lean"
+  },
+  {
+    "head": "63847306b0f4c661a024efda6c9dcbc011862708",
+    "imports": [
+      "OMAStatements.S_mo_463360",
+      "Mathlib"
+    ],
+    "number": 215610,
+    "path": "proofs/mo-463360.lean"
+  },
+  {
+    "head": "6b13871a3cf7f8988ac615c79af3a4c1f9fc3200",
+    "imports": [
+      "OMAStatements.S_mo_483839"
+    ],
+    "number": 215609,
+    "path": "proofs/mo-483839.lean"
+  },
+  {
+    "head": "307a8edfb85db2b1ea9225953cb5aa553422e276",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R2_H1_R2_H1_R3_H2_R1_H2_R3"
+    ],
+    "number": 215608,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R3.H2.R1.H2.R3.H1.lean"
+  },
+  {
+    "head": "954eac14b76d5fdaee169ac4c9c9a40077e368bd",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H3_R3_H2_R3_H2_R3"
+    ],
+    "number": 215607,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R3.H2.R3.H1.lean"
+  },
+  {
+    "head": "104111928244a17b0281f78aa03af767c9e7e5ea",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1_H2_R1"
+    ],
+    "number": 215606,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H4.lean"
+  },
+  {
+    "head": "f71738bea7521d7efedc69f213ffa2d7af426a77",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H3_R3_H2_R2_H2_R3"
+    ],
+    "number": 215605,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H2.R3.H1.lean"
+  },
+  {
+    "head": "cadd89d3756ab9f068ca983ff06afaf7fbda6c48",
+    "imports": [
+      "OMAReductions.R_oeis_a398183_R1",
+      "Mathlib"
+    ],
+    "number": 215604,
+    "path": "proofs/oeis-a398183.R1.H1.lean"
+  },
+  {
+    "head": "b70744e7808b77bc8261fb6ff0ce701029d18cf8",
+    "imports": [
+      "OMAStatements.S_mo_430375"
+    ],
+    "number": 215603,
+    "path": "proofs/mo-430375.lean"
+  },
+  {
+    "head": "0cd29363c5fc0e93d87192097af3f679b97fa98a",
+    "imports": [
+      "OMAReductions.R_oeis_a240545_R1"
+    ],
+    "number": 215602,
+    "path": "proofs/oeis-a240545.R1.H1.lean"
+  },
+  {
+    "head": "785954f652571939927ef5f85a7a05626bfd80e8",
+    "imports": [
+      "OMAStatements.S_mo_351214",
+      "Mathlib"
+    ],
+    "number": 215601,
+    "path": "proofs/mo-351214.lean"
+  },
+  {
+    "head": "785954f652571939927ef5f85a7a05626bfd80e8",
+    "imports": [
+      "Mathlib"
+    ],
+    "number": 215601,
+    "path": "statements/mo-351214.lean"
+  },
+  {
+    "head": "f4c73f8a1cbf0ea2adac809a5d5df4042b5ab204",
+    "imports": [
+      "OMAStatements.S_mo_130638"
+    ],
+    "number": 215600,
+    "path": "proofs/mo-130638.lean"
+  },
+  {
+    "head": "2be4ede404ba934d7f5b0b0fae95416cfb2d3905",
+    "imports": [
+      "OMAStatements.S_mo_425003"
+    ],
+    "number": 215599,
+    "path": "proofs/mo-425003.lean"
+  },
+  {
+    "head": "3152e0a08f0b0e36c65d8cd37ab730cd0f37368e",
+    "imports": [
+      "OMAReductions.R_oeis_a375580_R1_H2_R1",
+      "Mathlib"
+    ],
+    "number": 215598,
+    "path": "proofs/oeis-a375580.R1.H2.R1.H1.lean"
+  },
+  {
+    "head": "fb8edabf00aef934183e60bfcc0315a755206c9f",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1_H2_R1"
+    ],
+    "number": 215597,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H3.lean"
+  },
+  {
+    "head": "444ea7cde1b19382dc602eaf9bd3bcd35721d6ed",
+    "imports": [
+      "OMAReductions.R_oeis_a268597_R1",
+      "Mathlib"
+    ],
+    "number": 215596,
+    "path": "proofs/oeis-a268597.R1.H1.lean"
+  },
+  {
+    "head": "62d378a19b8aa67536096a6e7825fefd4b46fdb9",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H3_R3_H2_R2_H1_R3"
+    ],
+    "number": 215595,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H1.R3.H1.lean"
+  },
+  {
+    "head": "d084543719cc19aa26a4c706917ef672798f9e11",
+    "imports": [
+      "OMAStatements.S_mo_462557"
+    ],
+    "number": 215594,
+    "path": "proofs/mo-462557.lean"
+  },
+  {
+    "head": "68138bab40d6688c7d8d6791b16512453e5f6ee0",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1_H2_R1"
+    ],
+    "number": 215593,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H2.lean"
+  },
+  {
+    "head": "5b42eed36e6e7731dbe57c12139545dd7408d046",
+    "imports": [
+      "OMAStatements.S_mo_431405",
+      "Mathlib"
+    ],
+    "number": 215592,
+    "path": "proofs/mo-431405.lean"
+  },
+  {
+    "head": "72d7006931abff6ba8f9917b53fd659a7539c5a4",
+    "imports": [
+      "OMAStatements.S_mo_414360",
+      "Mathlib"
+    ],
+    "number": 215591,
+    "path": "proofs/mo-414360.lean"
+  },
+  {
+    "head": "5c918730a2a2e170c520de124c11f431926d5357",
+    "imports": [
+      "OMAStatements.S_mo_141322"
+    ],
+    "number": 215590,
+    "path": "proofs/mo-141322.lean"
+  },
+  {
+    "head": "c70d8cea62cb0ac32cdcd53504c065e1604adf85",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1_H2_R1"
+    ],
+    "number": 215589,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H1.lean"
+  },
+  {
+    "head": "47eb55cfffc7e667c2cd5698637858cef3879d45",
+    "imports": [
+      "OMAStatements.S_mo_336103",
+      "Mathlib"
+    ],
+    "number": 215588,
+    "path": "proofs/mo-336103.lean"
+  },
+  {
+    "head": "8c059d07de59fb368bd9e9e1ada4e5e5d9169e69",
+    "imports": [
+      "OMAStatements.S_mo_162476"
+    ],
+    "number": 215587,
+    "path": "proofs/mo-162476.lean"
+  },
+  {
+    "head": "61e3dd1019517d305bc6411ed06f94bc54d278e0",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R1_H3_R3_H1_R3_H3_R3"
+    ],
+    "number": 215586,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H1.R3.H3.R3.H1.lean"
+  },
+  {
+    "head": "7ae64a3f24a6e43d21ae5cdda4f745229d0bad5a",
+    "imports": [
+      "OMAStatements.S_mo_346449"
+    ],
+    "number": 215585,
+    "path": "proofs/mo-346449.lean"
+  },
+  {
+    "head": "47d5f930ca304fbde1c7680d5422e8ce7ccb8cfe",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1_H1_R1"
+    ],
+    "number": 215583,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H1.R1.H3.lean"
+  },
+  {
+    "head": "6132f2d7cc4b8e61e07791b82d9e2489bd16c3db",
+    "imports": [
+      "OMAStatements.S_mo_143522"
+    ],
+    "number": 215584,
+    "path": "proofs/mo-143522.lean"
+  },
+  {
+    "head": "2ae91b297195d0833fde37cdffdd05cda16eaddc",
+    "imports": [
+      "OMAStatements.S_mo_345970"
+    ],
+    "number": 215582,
+    "path": "proofs/mo-345970.lean"
+  },
+  {
+    "head": "b775109352a438233db306bdca78fe6f30b4c40f",
+    "imports": [
+      "OMAReductions.R_oeis_a276717_R1",
+      "Mathlib"
+    ],
+    "number": 215581,
+    "path": "proofs/oeis-a276717.R1.H1.lean"
+  },
+  {
+    "head": "c0c96d2dfc0053414bea45a3df9214961ee7d6db",
+    "imports": [
+      "OMAReductions.R_oeis_a235644_R1",
+      "Mathlib"
+    ],
+    "number": 215580,
+    "path": "proofs/oeis-a235644.R1.H1.lean"
+  },
+  {
+    "head": "f81b61b3a60b816c7ecf6549f01ec15872ca2c06",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H2_R1_H1_R1_H1_R2_H2_R2",
+      "Mathlib"
+    ],
+    "number": 215578,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R1.H1.R2.H2.R2.H1.lean"
+  },
+  {
+    "head": "0f9d1a8e15058a47298808326bd53b4f717eebac",
+    "imports": [
+      "OMAStatements.S_oeis_a060394",
+      "Mathlib.Data.Nat.ChineseRemainder",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.Tactic"
+    ],
+    "number": 215579,
+    "path": "proofs/oeis-a060394.lean"
+  },
+  {
+    "head": "f10cc9e48f0db05cbccfc9a4d8b1dd93fb62fa47",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1_H1_R1"
+    ],
+    "number": 215577,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H1.R1.H2.lean"
+  },
+  {
+    "head": "de1be9ab55faad948d819ec1f4a6dbf75c6a2c38",
+    "imports": [
+      "OMAStatements.S_mo_467955",
+      "Mathlib"
+    ],
+    "number": 215576,
+    "path": "proofs/mo-467955.lean"
+  },
+  {
+    "head": "b0e45424eb136822ea66a05120d8d81b0bcaa53e",
+    "imports": [
+      "OMAStatements.S_mo_254860",
+      "Mathlib"
+    ],
+    "number": 215575,
+    "path": "proofs/mo-254860.lean"
+  },
+  {
+    "head": "f95ff385d661334fd92ca4dc7fc849983bb7485d",
+    "imports": [
+      "OMAStatements.S_mo_135135",
+      "Mathlib"
+    ],
+    "number": 215574,
+    "path": "proofs/mo-135135.lean"
+  },
+  {
+    "head": "3f3f1d12870feab02899763c2525e0665dbafa36",
+    "imports": [
+      "OMAStatements.S_arxiv_2506_20239"
+    ],
+    "number": 215573,
+    "path": "proofs/arxiv-2506.20239.lean"
+  },
+  {
+    "head": "b73ed6237f312f41b983cdf3c7c483c0ee6cd56d",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H2_R1_H1_R1_H1_R2_H1_R1",
+      "Mathlib"
+    ],
+    "number": 215572,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H2.R1.H1.R1.H1.R2.H1.R1.H1.lean"
+  },
+  {
+    "head": "0030f3b68f7584bf9cd328f6d626da71c3ce33f3",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1_H1_R1"
+    ],
+    "number": 215571,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H1.R1.H1.lean"
+  },
+  {
+    "head": "b323f6b83e012238aac4ef2b476da688da1f9b41",
+    "imports": [
+      "OMAStatements.S_mo_396048",
+      "Mathlib"
+    ],
+    "number": 215570,
+    "path": "proofs/mo-396048.lean"
+  },
+  {
+    "head": "8f442dcae313041d29c87dcb60c6e55773ed278b",
+    "imports": [
+      "OMAStatements.S_mo_301691"
+    ],
+    "number": 215569,
+    "path": "proofs/mo-301691.lean"
+  },
+  {
+    "head": "8c9199dc9d723a098c4c2d3c63e18fc52f40ee96",
+    "imports": [
+      "OMAStatements.S_mo_160467"
+    ],
+    "number": 215568,
+    "path": "proofs/mo-160467.lean"
+  },
+  {
+    "head": "85bde2411df8e577bd5cff0b9f15a775deaecebd",
+    "imports": [
+      "OMAReductions.R_oeis_a354532_R1",
+      "Mathlib"
+    ],
+    "number": 215567,
+    "path": "proofs/oeis-a354532.R1.H1.lean"
+  },
+  {
+    "head": "ca9b33c769d3647e661ed7902ed93db92249b204",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1"
+    ],
+    "number": 215566,
+    "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.lean"
+  },
+  {
+    "head": "7850508fd89e8d3655c5028ec61e61bdb7d93b91",
+    "imports": [
+      "OMAStatements.S_mo_66613",
+      "Mathlib"
+    ],
+    "number": 215565,
+    "path": "proofs/mo-66613.lean"
+  },
+  {
+    "head": "65ca0ddd8f33b31c5311e806e54115c059524ca5",
+    "imports": [
+      "OMAReductions.R_oeis_a261303_R1",
+      "Mathlib"
+    ],
+    "number": 215564,
+    "path": "proofs/oeis-a261303.R1.H1.lean"
+  },
+  {
+    "head": "11f611b6f848e00e017a6280df9e21472c7e0ddd",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H1_R1"
+    ],
+    "number": 215563,
+    "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H1.R1.lean"
+  },
+  {
+    "head": "5e21b71194d30585d950e5a9147bc93509b024c5",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R3_H2_R3_H2_R1",
+      "Mathlib"
+    ],
+    "number": 215562,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R3.H2.R1.H1.lean"
+  },
+  {
+    "head": "cde5ca03669ae550ca9b5ffa5dc1ff7978794123",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H2_R1"
+    ],
+    "number": 215561,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H2.R1.H3.lean"
+  },
+  {
+    "head": "5f0e36adcbb402b7497840ed39b5bc4b40c595a9",
+    "imports": [
+      "OMAStatements.S_mo_416894"
+    ],
+    "number": 215560,
+    "path": "proofs/mo-416894.lean"
+  },
+  {
+    "head": "fb2342703a32a691d8c811ab08364933577fc474",
+    "imports": [
+      "OMAStatements.S_mo_499072",
+      "Mathlib"
+    ],
+    "number": 215559,
+    "path": "proofs/mo-499072.lean"
+  },
+  {
+    "head": "a6146faee67f4dbadbe145a26d84d6b78b6e4557",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R3_H2_R3_H1_R1",
+      "Mathlib"
+    ],
+    "number": 215558,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R3.H1.R1.H1.lean"
+  },
+  {
+    "head": "21d91ac817d29d9cbb5dfefa087288980f8d6110",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H2_R1"
+    ],
+    "number": 215557,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H2.R1.H2.lean"
+  },
+  {
+    "head": "fe0aad76a04263ec4b21ef63996e37537f1cbc05",
+    "imports": [
+      "OMAReductions.R_WeierstrassCurve_Affine_Rat_weakBSD_R1_H3_R1_H3_R4_H2_R1_H3_R1_H1_R1"
+    ],
+    "number": 215556,
+    "path": "proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R4.H2.R1.H3.R1.H1.R1.H3.lean"
+  },
+  {
+    "head": "ef603914c94489619f86b60836876ccf4f0268a1",
+    "imports": [
+      "OMAStatements.S_mo_448180"
+    ],
+    "number": 215555,
+    "path": "proofs/mo-448180.lean"
+  },
+  {
+    "head": "16c2529dd1dd054262f86ca2e7d748eeef28eaa5",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R3_H2_R2_H3_R1",
+      "Mathlib"
+    ],
+    "number": 215553,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R2.H3.R1.H1.lean"
+  },
+  {
+    "head": "c492b2836eb467201633341efdb7b5642c189f47",
+    "imports": [
+      "OMAReductions.R_oeis_a263206_R1"
+    ],
+    "number": 215554,
+    "path": "proofs/oeis-a263206.R1.H1.lean"
+  },
+  {
+    "head": "95831b2640671f9c83405b2308f2bfba42a43298",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1_H2_R1"
+    ],
+    "number": 215552,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H2.R1.H1.lean"
+  },
+  {
+    "head": "9e25e8db8f583fb659d613ff3fccbd9d1cb69fab",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R3_H2_R1_H3_R2",
+      "Mathlib"
+    ],
+    "number": 215550,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H2.R1.H3.R2.H1.lean"
+  },
+  {
+    "head": "39c2630ccc359debe83f60854a7a7da9b77ea6ae",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1"
+    ],
+    "number": 215551,
+    "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H2.R1.lean"
+  },
+  {
+    "head": "60ed12545d6b42048e8cd80327962eed6995e0a2",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1"
+    ],
+    "number": 215549,
+    "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.lean"
+  },
+  {
+    "head": "52bf47bf66babf001dffc3ed05774dc469c7b610",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R2_H1_R1_H1_R3_H1_R3_H3_R1",
+      "Mathlib"
+    ],
+    "number": 215548,
+    "path": "proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R3.H1.R3.H3.R1.H1.lean"
+  },
+  {
+    "head": "01df559ea98c6fcb9f4a320f1eaa8de98df4c49b",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1"
+    ],
+    "number": 215547,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H4.lean"
+  },
+  {
+    "head": "d2995011c429e74e485cc4c514e81ee338329887",
+    "imports": [
+      "OMAStatements.S_mo_74069",
+      "Mathlib"
+    ],
+    "number": 215546,
+    "path": "proofs/mo-74069.lean"
+  },
+  {
+    "head": "d2995011c429e74e485cc4c514e81ee338329887",
+    "imports": [
+      "Mathlib"
+    ],
+    "number": 215546,
+    "path": "statements/mo-74069.lean"
+  },
+  {
+    "head": "3e021f17a685320504c4263d4863aab504fe8165",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R2_H1_R1_H3_R2",
+      "Mathlib"
+    ],
+    "number": 215544,
+    "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H1.R1.H3.R2.H1.lean"
+  },
+  {
+    "head": "f583ba67446b5237f36d65fa8c44a3b7a05ed877",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1_H1_R1"
+    ],
+    "number": 215545,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H3.lean"
+  },
+  {
+    "head": "4de9f84af73dd72f80fe3dab01c32647f3946488",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1"
+    ],
+    "number": 215543,
+    "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.lean"
+  },
+  {
+    "head": "376be0f43158d910bc56e5119bcd4a16d296296a",
+    "imports": [
+      "OMAStatements.S_mo_162723"
+    ],
+    "number": 215541,
+    "path": "proofs/mo-162723.lean"
+  },
+  {
+    "head": "b63e57915af4aeace33baeecdcb4eaa41d54effc",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R3_H3_R2",
+      "Mathlib"
+    ],
+    "number": 215542,
+    "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H3.R2.H1.lean"
+  },
+  {
+    "head": "564b58e53d22d2ecb175c6e025fb46b9b4578f92",
+    "imports": [
+      "OMAStatements.S_mo_164575",
+      "Mathlib"
+    ],
+    "number": 215540,
+    "path": "proofs/mo-164575.lean"
+  },
+  {
+    "head": "4b67623e825435ccc375ea4c3920ac6a9c828714",
+    "imports": [
+      "OMAReductions.R_PartitionParity_ahlgren_even_R3"
+    ],
+    "number": 215539,
+    "path": "proofs/PartitionParity.ahlgren.even.R3.H2.lean"
+  },
+  {
+    "head": "310c79ab0daf104e7ada9913201a7d121b48787c",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3_H1_R1"
+    ],
+    "number": 215538,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H2.lean"
+  },
+  {
+    "head": "b3ed6d4324066fb5339e23b44c0aa5bad1b408dc",
+    "imports": [
+      "OMAReductions.R_WeierstrassCurve_Affine_Rat_weakBSD_R1_H3_R1_H3_R3_H3_R4_H2_R1"
+    ],
+    "number": 215537,
+    "path": "proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R1.H3.R3.H3.R4.H2.R1.H2.lean"
+  },
+  {
+    "head": "a009c179f1ffde9d89331880cd89e53a0bfb6a5a",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R3_H2_R2",
+      "Mathlib"
+    ],
+    "number": 215536,
+    "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H2.R2.H1.lean"
+  },
+  {
+    "head": "fd583b15a9d1b256b3ecc2064c85f2f1eec1e7ee",
+    "imports": [
+      "OMAReductions.R_oeis_a261302_R1_H1_R1",
+      "Mathlib"
+    ],
+    "number": 215535,
+    "path": "proofs/oeis-a261302.R1.H1.R1.H2.lean"
+  },
+  {
+    "head": "edce848bdeae532dfd0f731697d452d97068cf87",
+    "imports": [
+      "OMAStatements.S_mo_298243",
+      "Mathlib"
+    ],
+    "number": 215534,
+    "path": "proofs/mo-298243.lean"
+  },
+  {
+    "head": "bf5e2c31c27d91effde64db66fd0d77d84259662",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3"
+    ],
+    "number": 215533,
+    "path": "reductions/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.lean"
+  },
+  {
+    "head": "f316ad74b4a60b659666765df1a6e13c960e9618",
+    "imports": [
+      "OMAStatements.S_mo_414667"
+    ],
+    "number": 215532,
+    "path": "proofs/mo-414667.lean"
+  },
+  {
+    "head": "c20984c1b3760d1b40cc2804f6aea7b84c315661",
+    "imports": [
+      "OMAReductions.R_mo_243771_R1"
+    ],
+    "number": 215531,
+    "path": "reductions/mo-243771.R1.H2.R1.lean"
+  },
+  {
+    "head": "c20984c1b3760d1b40cc2804f6aea7b84c315661",
+    "imports": [
+      "OMAReductions.R_opg_degenerate_colorings_of_planar_graphs_R1"
+    ],
+    "number": 215531,
+    "path": "reductions/opg-degenerate-colorings-of-planar-graphs.R1.H2.R1.lean"
+  },
+  {
+    "head": "8f76a571a5a5a44794b0c25d1127f70376f44524",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R3_H1_R1",
+      "Mathlib"
+    ],
+    "number": 215530,
+    "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H1.R1.H1.lean"
+  },
+  {
+    "head": "c4124a47889ee3350282041a1a13f90be64c3498",
+    "imports": [
+      "OMAReductions.R_Erdos1057_erdos_1057_variants_agp_infinite_R1_H2_R3"
+    ],
+    "number": 215529,
+    "path": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H2.lean"
+  },
+  {
+    "head": "d9ea037cf5897cf34ea66c203c3ba1c1cd682f13",
+    "imports": [
+      "OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H2_R1_H1_R2_H2_R2",
+      "Mathlib"
+    ],
+    "number": 215528,
+    "path": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R2.H2.R2.H1.lean"
+  }
+]
