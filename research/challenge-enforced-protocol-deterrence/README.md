@@ -1,5 +1,7 @@
 # How turn order changes bluffing in a three-card verification game
 
+The [core Lean proof](https://github.com/aviadr1/game-theory-lean/blob/main/Games/Coup/ProtocolReversal.lean) is the maintained entry point for the four-card reversal. The [four-card derivation](four-card/README.md) records the deal-by-deal calculation. The [bounded-rationality program](https://github.com/aviadr1/game-theory-lean/blob/main/docs/research/CommittedCoup/BoundedRationalityProgram.md) takes up the separate question of how observers interpret passes and tells within a deal.
+
 In the three-seat, three-card case of [the protocol-deterrence proposal](https://github.com/lefttosolve2/open-math-agents/pull/194758), the smallest equilibrium bluff probability has a closed form under each protocol. Clockwise verification sustains strictly less bluffing once the bounty exceeds a threshold. In an interior equilibrium, both protocols still catch the same fraction of attempted bluffs.
 
 ## Model and result
