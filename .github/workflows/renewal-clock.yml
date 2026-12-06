@@ -1,0 +1,32 @@
+name: Measure full site batch fixture with a controlled renewal timer
+on:
+  push:
+    branches: [ci-lab/site-renewal-clock-dec6]
+    paths: [.github/workflows/renewal-clock.yml]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {pair: 0, clock: wall}
+          - {pair: 0, clock: controlled}
+          - {pair: 1, clock: controlled}
+          - {pair: 1, clock: wall}
+    name: pair ${{ matrix.pair }} / ${{ matrix.clock }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            tools
+            tests
+      - name: Select original fixture
+        if: matrix.clock == 'wall'
+        run: git show cda26a81d609a8d0554b7dbbb2c33a0fa485557a:tests/test_site_batch.sh > tests/test_site_batch.sh
+      - name: Run every site batch integration check
+        run: bash tests/test_site_batch.sh
