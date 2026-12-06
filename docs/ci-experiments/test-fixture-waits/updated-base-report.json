@@ -1,0 +1,913 @@
+{
+  "schema_version": "ci-observability/v1",
+  "collection_status": "complete",
+  "collection_errors": [],
+  "provenance": {
+    "repository": "aviadr1/open-math-agents",
+    "workflow_name": "Recheck both fixtures on the updated upstream base",
+    "run_id": 47671824469,
+    "run_attempt": 1,
+    "head_sha": "e0242a3054de54dad6653029ce09b4bba069cdf4",
+    "pull_request_number": null,
+    "workflow_created_at": "2026-12-06T16:14:40Z",
+    "workflow_run_started_at": "2026-12-06T16:14:40Z",
+    "observed_at": "2026-12-06T16:19:42.586927Z"
+  },
+  "latest_attempt_jobs": [
+    {
+      "job_id": 146152478690,
+      "name": "site_batch / original",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:43Z",
+      "completed_at": "2026-12-06T16:19:16Z",
+      "wall_seconds": 273.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 276.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 27.0,
+      "seconds_to_save_minute": 33.0,
+      "seconds_until_next_minute": 27.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016992",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:45Z",
+          "completed_at": "2026-12-06T16:14:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:48Z",
+          "completed_at": "2026-12-06T16:14:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:48Z",
+          "completed_at": "2026-12-06T16:19:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 266.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:14Z",
+          "completed_at": "2026-12-06T16:19:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:14Z",
+          "completed_at": "2026-12-06T16:19:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146152478853,
+      "name": "batch_pr / revised",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:43Z",
+      "completed_at": "2026-12-06T16:15:55Z",
+      "wall_seconds": 72.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 75.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 2,
+      "rounding_waste_seconds": 48.0,
+      "seconds_to_save_minute": 12.0,
+      "seconds_until_next_minute": 48.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016993",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:44Z",
+          "completed_at": "2026-12-06T16:14:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:44Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:15:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 66.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:15:53Z",
+          "completed_at": "2026-12-06T16:15:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:15:53Z",
+          "completed_at": "2026-12-06T16:15:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146152478944,
+      "name": "batch_pr / original",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:42Z",
+      "completed_at": "2026-12-06T16:18:08Z",
+      "wall_seconds": 206.0,
+      "start_offset_seconds": 2.0,
+      "end_offset_seconds": 208.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 34.0,
+      "seconds_to_save_minute": 26.0,
+      "seconds_until_next_minute": 34.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016994",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:46Z",
+          "completed_at": "2026-12-06T16:14:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:46Z",
+          "completed_at": "2026-12-06T16:18:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 199.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:18:05Z",
+          "completed_at": "2026-12-06T16:18:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:18:05Z",
+          "completed_at": "2026-12-06T16:18:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        }
+      ]
+    },
+    {
+      "job_id": 146152479004,
+      "name": "site_batch / revised",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:43Z",
+      "completed_at": "2026-12-06T16:19:04Z",
+      "wall_seconds": 261.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 264.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016995",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:44Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:19:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 255.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:02Z",
+          "completed_at": "2026-12-06T16:19:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:03Z",
+          "completed_at": "2026-12-06T16:19:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "billing_jobs": [
+    {
+      "job_id": 146152478690,
+      "name": "site_batch / original",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:43Z",
+      "completed_at": "2026-12-06T16:19:16Z",
+      "wall_seconds": 273.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 276.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 27.0,
+      "seconds_to_save_minute": 33.0,
+      "seconds_until_next_minute": 27.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016992",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 273.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 1092.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:45Z",
+          "completed_at": "2026-12-06T16:14:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:48Z",
+          "completed_at": "2026-12-06T16:14:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:48Z",
+          "completed_at": "2026-12-06T16:19:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 266.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:14Z",
+          "completed_at": "2026-12-06T16:19:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:14Z",
+          "completed_at": "2026-12-06T16:19:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146152478853,
+      "name": "batch_pr / revised",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:43Z",
+      "completed_at": "2026-12-06T16:15:55Z",
+      "wall_seconds": 72.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 75.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 2,
+      "rounding_waste_seconds": 48.0,
+      "seconds_to_save_minute": 12.0,
+      "seconds_until_next_minute": 48.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016993",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 72.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 288.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:44Z",
+          "completed_at": "2026-12-06T16:14:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:44Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:15:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 66.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:15:53Z",
+          "completed_at": "2026-12-06T16:15:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:15:53Z",
+          "completed_at": "2026-12-06T16:15:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146152478944,
+      "name": "batch_pr / original",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:42Z",
+      "completed_at": "2026-12-06T16:18:08Z",
+      "wall_seconds": 206.0,
+      "start_offset_seconds": 2.0,
+      "end_offset_seconds": 208.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 34.0,
+      "seconds_to_save_minute": 26.0,
+      "seconds_until_next_minute": 34.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016994",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 206.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 824.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:46Z",
+          "completed_at": "2026-12-06T16:14:46Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:46Z",
+          "completed_at": "2026-12-06T16:18:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 199.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:18:05Z",
+          "completed_at": "2026-12-06T16:18:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:18:05Z",
+          "completed_at": "2026-12-06T16:18:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        }
+      ]
+    },
+    {
+      "job_id": 146152479004,
+      "name": "site_batch / revised",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T16:14:43Z",
+      "completed_at": "2026-12-06T16:19:04Z",
+      "wall_seconds": 261.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 264.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016995",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 261.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 1044.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:43Z",
+          "completed_at": "2026-12-06T16:14:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:44Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Choose the corresponding upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:14:47Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run the entire upstream fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:14:47Z",
+          "completed_at": "2026-12-06T16:19:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 255.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:02Z",
+          "completed_at": "2026-12-06T16:19:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T16:19:03Z",
+          "completed_at": "2026-12-06T16:19:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "batch_pr / original",
+      "display_name": "batch_pr / original",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146152478944,
+      "completed_at": "2026-12-06T16:18:08Z",
+      "elapsed_from_creation_seconds": 208.0,
+      "elapsed_from_run_start_seconds": 208.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "batch_pr / revised",
+      "display_name": "batch_pr / revised",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146152478853,
+      "completed_at": "2026-12-06T16:15:55Z",
+      "elapsed_from_creation_seconds": 75.0,
+      "elapsed_from_run_start_seconds": 75.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "site_batch / original",
+      "display_name": "site_batch / original",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146152478690,
+      "completed_at": "2026-12-06T16:19:16Z",
+      "elapsed_from_creation_seconds": 276.0,
+      "elapsed_from_run_start_seconds": 276.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "site_batch / revised",
+      "display_name": "site_batch / revised",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146152479004,
+      "completed_at": "2026-12-06T16:19:04Z",
+      "elapsed_from_creation_seconds": 264.0,
+      "elapsed_from_run_start_seconds": 264.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 276.0,
+  "merge_ready_from_run_start_seconds": 276.0,
+  "workflow_initial_queue_seconds": null,
+  "workflow_job_admission_delay_seconds": 2.0,
+  "merge_ready_after_job_admission_seconds": 274.0,
+  "longest_job_queue_seconds": 3.0,
+  "longest_job_queue_name": "site_batch / revised",
+  "longest_latest_job_name": "site_batch / original",
+  "longest_latest_job_seconds": 273.0,
+  "runner_cost": {
+    "raw_runner_seconds": 812.0,
+    "estimated_rounded_runner_minutes": 16,
+    "rounding_waste_seconds": 148.0,
+    "billed_attempts": [
+      1
+    ],
+    "by_sku": [
+      {
+        "sku": "github_public_actions_linux",
+        "runner_label": "ubuntu-latest",
+        "usd_per_minute": "0",
+        "raw_runner_seconds": 812.0,
+        "estimated_rounded_runner_minutes": 16,
+        "rounding_waste_seconds": 148.0,
+        "estimated_cost_usd": "0"
+      }
+    ],
+    "unpriced_rounded_runner_minutes": 0,
+    "estimated_cost_usd": "0"
+  },
+  "overlapping_prior_runner_cost": {
+    "runs": [],
+    "raw_runner_seconds": 0.0,
+    "estimated_rounded_runner_minutes": 0,
+    "rounding_waste_seconds": 0.0,
+    "estimated_cost_usd": null
+  },
+  "repository_signals": [],
+  "extensions": {},
+  "test_selection": null,
+  "lane_selection": null,
+  "work_selection": null,
+  "measured_impact": [],
+  "measurements": [],
+  "measurement_errors": [],
+  "critical_path": {
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 276.0,
+    "execution_seconds": 273.0,
+    "observed_path": [
+      "site_batch / original"
+    ],
+    "execution_path": [
+      "site_batch / original"
+    ],
+    "nodes": [
+      {
+        "name": "batch_pr / original",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 206.0,
+        "delay_seconds": 2.0,
+        "slack_seconds": 67.0
+      },
+      {
+        "name": "batch_pr / revised",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 72.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 201.0
+      },
+      {
+        "name": "site_batch / original",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 273.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 0.0
+      },
+      {
+        "name": "site_batch / revised",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 261.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 12.0
+      }
+    ]
+  }
+}

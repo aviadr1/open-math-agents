@@ -1,0 +1,5 @@
+fixture,version,fixture_seconds,whole_job_seconds,job_id
+site_batch,original,266,273,146152478690
+batch_pr,revised,66,72,146152478853
+batch_pr,original,199,206,146152478944
+site_batch,revised,255,261,146152479004

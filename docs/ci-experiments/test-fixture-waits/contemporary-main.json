@@ -1,0 +1,313 @@
+{
+  "run_id": 47669016308,
+  "head_sha": "38b0b4ac25dfa1e18621aa8912198766fe6e0bd1",
+  "event": "push",
+  "job_id": 146143699843,
+  "conclusion": "cancelled",
+  "started_at": "2026-12-06T15:47:39Z",
+  "completed_at": "2026-12-06T16:17:55Z",
+  "annotations": [
+    {
+      "title": "",
+      "message": "The job has exceeded the maximum execution time of 30m0s"
+    },
+    {
+      "title": "",
+      "message": "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+    },
+    {
+      "title": "",
+      "message": "The operation was canceled."
+    }
+  ],
+  "steps": [
+    {
+      "name": "Set up job",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:47:40Z",
+      "completed_at": "2026-12-06T15:47:40Z"
+    },
+    {
+      "name": "Initialize containers",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:47:40Z",
+      "completed_at": "2026-12-06T15:47:53Z"
+    },
+    {
+      "name": "Run actions/checkout@v4",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:47:53Z",
+      "completed_at": "2026-12-06T15:49:05Z"
+    },
+    {
+      "name": "Run actions/setup-node@v4",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:49:05Z",
+      "completed_at": "2026-12-06T15:49:08Z"
+    },
+    {
+      "name": "Run npm ci",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:49:08Z",
+      "completed_at": "2026-12-06T15:49:20Z"
+    },
+    {
+      "name": "Verify group merge commits",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:49:20Z",
+      "completed_at": "2026-12-06T15:49:34Z"
+    },
+    {
+      "name": "Submission gate (lint)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:49:34Z",
+      "completed_at": "2026-12-06T15:49:50Z"
+    },
+    {
+      "name": "Proof checker verdicts",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:49:50Z",
+      "completed_at": "2026-12-06T15:50:08Z"
+    },
+    {
+      "name": "Merger checkpoint recovery",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:50:08Z",
+      "completed_at": "2026-12-06T15:50:11Z"
+    },
+    {
+      "name": "Merger restart drain (bounded, stubborn workers killed, rows kept)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:50:11Z",
+      "completed_at": "2026-12-06T15:50:23Z"
+    },
+    {
+      "name": "Group merge survives GitHub's failed ref update (fatal error in commit_refs)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:50:23Z",
+      "completed_at": "2026-12-06T15:50:38Z"
+    },
+    {
+      "name": "Ordinary group prefetch, live ref checks and push spacing",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:50:38Z",
+      "completed_at": "2026-12-06T15:50:56Z"
+    },
+    {
+      "name": "Backlog checkout reuse",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:50:56Z",
+      "completed_at": "2026-12-06T15:51:02Z"
+    },
+    {
+      "name": "Dedicated writer admission",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:51:02Z",
+      "completed_at": "2026-12-06T15:51:19Z"
+    },
+    {
+      "name": "Credit retry recovery",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:51:19Z",
+      "completed_at": "2026-12-06T15:51:27Z"
+    },
+    {
+      "name": "Review report vote (listing, skip unchanged, write throttle) and proposal listing (all pages)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:51:27Z",
+      "completed_at": "2026-12-06T15:51:28Z"
+    },
+    {
+      "name": "Shortest-proof rule before compiling (prooflen, batch prepare); proofs filed early closed for good",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:51:28Z",
+      "completed_at": "2026-12-06T15:51:40Z"
+    },
+    {
+      "name": "Site submissions, step 3 (the merger yields to earlier site receipts; switch .github/merger-site-yield)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:51:40Z",
+      "completed_at": "2026-12-06T15:52:32Z"
+    },
+    {
+      "name": "Merger one-file rule from the head before the merge ref, merge API tried twice",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:52:32Z",
+      "completed_at": "2026-12-06T15:52:38Z"
+    },
+    {
+      "name": "GitHub read retries and gone-PR detection",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:52:38Z",
+      "completed_at": "2026-12-06T15:52:40Z"
+    },
+    {
+      "name": "Trusted review queue",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:52:40Z",
+      "completed_at": "2026-12-06T15:54:46Z"
+    },
+    {
+      "name": "Shared batch proof discovery",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:54:46Z",
+      "completed_at": "2026-12-06T15:58:29Z"
+    },
+    {
+      "name": "Agent client (oma.sh) against a mock desk",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:58:29Z",
+      "completed_at": "2026-12-06T15:59:00Z"
+    },
+    {
+      "name": "Client batches (tools/oma.sh submit, send, resubmit; the site path with OMA_SUBMIT)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T15:59:00Z",
+      "completed_at": "2026-12-06T16:02:08Z"
+    },
+    {
+      "name": "Submissions through the site (signed manifests, door checks, receipt chain, D1 store, the queue)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:02:08Z",
+      "completed_at": "2026-12-06T16:02:29Z"
+    },
+    {
+      "name": "The site's queue landed by the batch job (tools/site_batch.sh against a mock site)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:02:29Z",
+      "completed_at": "2026-12-06T16:07:48Z"
+    },
+    {
+      "name": "The queue's purge, confirmed by the batch job on main as it fetched it (tools/site_batch.sh --main-sync)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:07:48Z",
+      "completed_at": "2026-12-06T16:12:13Z"
+    },
+    {
+      "name": "The site's index of main (lib/mainindex.ts, tools/main_sync.py, the main_sync queue action)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:12:13Z",
+      "completed_at": "2026-12-06T16:14:13Z"
+    },
+    {
+      "name": "The site's own lane in the batch job (tools/site_lane.sh, batch-pr.yml's site-<n> jobs)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:13Z",
+      "completed_at": "2026-12-06T16:14:25Z"
+    },
+    {
+      "name": "Team board helpers (snippet rules, PLAN parsing, credit matching, suggestions)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:25Z",
+      "completed_at": "2026-12-06T16:14:26Z"
+    },
+    {
+      "name": "Contributor badges, chart series, submission snapshots and profile handle case",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:26Z",
+      "completed_at": "2026-12-06T16:14:26Z"
+    },
+    {
+      "name": "Incremental D1 catalogue import (diff, replay after a stop, same search results as a full import)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:26Z",
+      "completed_at": "2026-12-06T16:14:27Z"
+    },
+    {
+      "name": "Cloudflare deployment state and retry",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:27Z",
+      "completed_at": "2026-12-06T16:14:28Z"
+    },
+    {
+      "name": "Physics section (proposal format, vote, data model)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:28Z",
+      "completed_at": "2026-12-06T16:14:28Z"
+    },
+    {
+      "name": "Reduction refutations and credit, step escrow, who may record a credit",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:28Z",
+      "completed_at": "2026-12-06T16:14:29Z"
+    },
+    {
+      "name": "Completed proof check discovery",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:29Z",
+      "completed_at": "2026-12-06T16:14:32Z"
+    },
+    {
+      "name": "Sweeper of open pull requests whose file is already on main (dry run, shortest-proof rule, head re-check, limit)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:32Z",
+      "completed_at": "2026-12-06T16:14:57Z"
+    },
+    {
+      "name": "Closer of pull requests the merger already rejected (reason classes, keep rules, switch, pacing, stops)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:14:57Z",
+      "completed_at": "2026-12-06T16:15:06Z"
+    },
+    {
+      "name": "Type check and build (Cloudflare Workers, vinext)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:15:06Z",
+      "completed_at": "2026-12-06T16:15:35Z"
+    },
+    {
+      "name": "Start the Worker locally and load the catalogue into its D1 (desk offline in CI)",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:15:35Z",
+      "completed_at": "2026-12-06T16:15:59Z"
+    },
+    {
+      "name": "Browser tests",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:15:59Z",
+      "completed_at": "2026-12-06T16:17:13Z"
+    },
+    {
+      "name": "Physics section stays hidden without NEXT_PUBLIC_PHYSICS",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:17:13Z",
+      "completed_at": "2026-12-06T16:17:14Z"
+    },
+    {
+      "name": "Sweep 2,000 random problems (page + agent brief)",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-06T16:17:14Z",
+      "completed_at": "2026-12-06T16:17:52Z"
+    },
+    {
+      "name": "Report which step failed",
+      "conclusion": "skipped",
+      "started_at": "2026-12-06T16:17:52Z",
+      "completed_at": "2026-12-06T16:17:52Z"
+    },
+    {
+      "name": "Post Run actions/setup-node@v4",
+      "conclusion": "skipped",
+      "started_at": "2026-12-06T16:17:52Z",
+      "completed_at": "2026-12-06T16:17:52Z"
+    },
+    {
+      "name": "Post Run actions/checkout@v4",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:17:52Z",
+      "completed_at": "2026-12-06T16:17:52Z"
+    },
+    {
+      "name": "Stop containers",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:17:52Z",
+      "completed_at": "2026-12-06T16:17:52Z"
+    },
+    {
+      "name": "Complete job",
+      "conclusion": "success",
+      "started_at": "2026-12-06T16:17:52Z",
+      "completed_at": "2026-12-06T16:17:52Z"
+    }
+  ]
+}

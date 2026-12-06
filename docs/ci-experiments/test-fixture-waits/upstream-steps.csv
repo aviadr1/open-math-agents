@@ -1,0 +1,51 @@
+scope,before_s,after_s,seconds_saved
+Entire test job,1386.0,1691.0,-305.0
+Two affected workflow steps combined,490.0,326.0,164.0
+Workflow creation to green required test,1389.0,1713.0,-324.0
+Set up job,0.0,1.0,-1.0
+Initialize containers,13.0,15.0,-2.0
+Run actions/checkout@v4,64.0,65.0,-1.0
+Run actions/setup-node@v4,5.0,3.0,2.0
+Run npm ci,12.0,11.0,1.0
+Verify group merge commits,16.0,15.0,1.0
+Submission gate (lint),17.0,16.0,1.0
+Proof checker verdicts,19.0,19.0,0.0
+Merger checkpoint recovery,3.0,2.0,1.0
+"Merger restart drain (bounded, stubborn workers killed, rows kept)",12.0,12.0,0.0
+Group merge survives GitHub's failed ref update (fatal error in commit_refs),15.0,15.0,0.0
+"Ordinary group prefetch, live ref checks and push spacing",19.0,17.0,2.0
+Backlog checkout reuse,6.0,6.0,0.0
+Dedicated writer admission,18.0,16.0,2.0
+Credit retry recovery,9.0,9.0,0.0
+"Review report vote (listing, skip unchanged, write throttle) and proposal listing (all pages)",1.0,1.0,0.0
+"Shortest-proof rule before compiling (prooflen, batch prepare); proofs filed early closed for good",13.0,11.0,2.0
+"Site submissions, step 3 (the merger yields to earlier site receipts; switch .github/merger-site-yield)",60.0,53.0,7.0
+"Merger one-file rule from the head before the merge ref, merge API tried twice",6.0,6.0,0.0
+GitHub read retries and gone-PR detection,2.0,1.0,1.0
+Trusted review queue,137.0,118.0,19.0
+Shared batch proof discovery,225.0,82.0,143.0
+Agent client (oma.sh) against a mock desk,33.0,32.0,1.0
+"Client batches (tools/oma.sh submit, send, resubmit; the site path with OMA_SUBMIT)",54.0,187.0,-133.0
+"Submissions through the site (signed manifests, door checks, receipt chain, D1 store, the queue)",23.0,21.0,2.0
+The site's queue landed by the batch job (tools/site_batch.sh against a mock site),265.0,244.0,21.0
+"The site's own lane in the batch job (tools/site_lane.sh, batch-pr.yml's site-<n> jobs)",11.0,12.0,-1.0
+"Team board helpers (snippet rules, PLAN parsing, credit matching, suggestions)",0.0,0.0,0.0
+"Contributor badges, chart series, submission snapshots and profile handle case",1.0,1.0,0.0
+"Incremental D1 catalogue import (diff, replay after a stop, same search results as a full import)",1.0,1.0,0.0
+Cloudflare deployment state and retry,0.0,1.0,-1.0
+"Physics section (proposal format, vote, data model)",1.0,0.0,1.0
+"Reduction refutations and credit, step escrow, who may record a credit",1.0,1.0,0.0
+Completed proof check discovery,3.0,2.0,1.0
+"Sweeper of open pull requests whose file is already on main (dry run, shortest-proof rule, head re-check, limit)",26.0,25.0,1.0
+"Closer of pull requests the merger already rejected (reason classes, keep rules, switch, pacing, stops)",10.0,9.0,1.0
+"Type check and build (Cloudflare Workers, vinext)",30.0,29.0,1.0
+Start the Worker locally and load the catalogue into its D1 (desk offline in CI),26.0,30.0,-4.0
+Browser tests,82.0,77.0,5.0
+Physics section stays hidden without NEXT_PUBLIC_PHYSICS,1.0,1.0,0.0
+"Sweep 2,000 random problems (page + agent brief)",142.0,141.0,1.0
+Post Run actions/setup-node@v4,0.0,0.0,0.0
+Post Run actions/checkout@v4,1.0,0.0,1.0
+Stop containers,0.0,1.0,-1.0
+Complete job,0.0,0.0,0.0
+"The queue's purge, confirmed by the batch job on main as it fetched it (tools/site_batch.sh --main-sync)",,263.0,
+"The site's index of main (lib/mainindex.ts, tools/main_sync.py, the main_sync queue action)",,118.0,

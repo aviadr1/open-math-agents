@@ -1,0 +1,18 @@
+[
+  {
+    "phase": "before",
+    "run_id": 47659691143,
+    "merge_commit": "b65549ff3832d88aa16dff55e02402bb41456c93",
+    "base": "f715e5e195a4da3f55c98199f1ee9284c586b7cc",
+    "pull_request_head": "ba4272473f8706731e715e4cdec88c8fe38f246e",
+    "whole_job_seconds": 1386.0
+  },
+  {
+    "phase": "after",
+    "run_id": 47670022485,
+    "merge_commit": "a9bccc3ac73f972d46ad89bd9ab195f647941e14",
+    "base": "56f75e5dd092411eb2b8ed0fdd697acd6a1e2e08",
+    "pull_request_head": "5ea60292b93728d7bbe64d8131bc930d68ec858b",
+    "whole_job_seconds": 1691.0
+  }
+]

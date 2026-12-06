@@ -1,0 +1,13 @@
+{
+  "files": [
+    ".github/batch-restart"
+  ],
+  "parents": [
+    "aa669f9028eeab72dcd94b0301fc3c71917550c7"
+  ],
+  "sha": "38b0b4ac25dfa1e18621aa8912198766fe6e0bd1",
+  "before": "aa669f9028eeab72dcd94b0301fc3c71917550c7",
+  "after": "38b0b4ac25dfa1e18621aa8912198766fe6e0bd1",
+  "check_suite_id": 128888005659,
+  "run_id": 47669016308
+}
