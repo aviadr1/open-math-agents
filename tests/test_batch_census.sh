@@ -5,7 +5,9 @@
 set -euo pipefail
 repo=$(cd "$(dirname "$0")/.." && pwd)
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
-now=$(date -u +%s); cursor=$(( now - 3600 ))
+# A fixed clock keeps the bootstrap scan from growing four six-hour windows per day.
+# Keep the fixture's rejections after REJ_FROM and include a partial window.
+now=$(date -u -d '2026-11-29T02:17:00Z' +%s); cursor=$(( now - 3600 ))
 iso() { date -u -d "@$1" +%Y-%m-%dT%H:%M:%SZ; }
 H1=$(printf 'a%.0s' {1..40}); H2=$(printf 'b%.0s' {1..40}); H3=$(printf 'c%.0s' {1..40}); H4=$(printf 'd%.0s' {1..40})
 H5=$(printf 'e%.0s' {1..40}); H6=$(printf 'f%.0s' {1..40}); H7=$(printf '7%.0s' {1..40}); H8=$(printf '8%.0s' {1..40})
