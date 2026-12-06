@@ -1,0 +1,47 @@
+# A uniform value from unilaterally recognized private stopping times
+
+Consider the proposal's finite two-player zero-sum game. Normalize rewards to $[-1,1]$. Write $X_t$ for the physical state, including the public state and both private types at the moment of choosing stage-$t$ actions. Fix a reference law $q$ of $X$ (its public component is announced in the reference game), and let $u_H(q)$ be its $H$-stage average value.
+
+**Hypothesis.** For each error $\delta>0$, each player separately has a policy it can restart using fresh private randomness, and a stopping time $\tau$ for its own observations. From every feasible fixed starting physical state, against every opponent, it stops almost surely. It then discards its preparation history and uses its current public state and current private type. Let $W$ contain the stopping time, the opponent's observations and memory *before* the boundary observation, and any preexisting opponent random seed. Require
+$$d_{\rm TV}(\operatorname{Law}(W,X_\tau),\operatorname{Law}(W)\otimes q)\le\delta.$$
+All guarantees are uniform over fixed histories at the start; the opponent may hard-code these histories and the state. At a boundary its new public and private observations are supplied from $X_\tau$ in both experiments. Giving the comparison opponent the time or the fact that preparation has stopped is permissible. For $q$ a point mass at $x_*$ the displayed condition is exactly $\Pr(X_\tau\ne x_*)\le\delta$. No independence conditional on a successful observation word has to be checked in that case.
+
+**Theorem.** There is one uniform value $c$ from every starting state and prior. For each accuracy each player has a finite-memory strategy securing $c$ for all sufficiently long average horizons and sufficiently patient discounts. For the two policies at fixed $\delta$ put
+$$b_T=\max_i\sup\Pr(\tau_i>T),\qquad k_T=\max_i\sup\mathbb E\min(\tau_i,T),$$
+with suprema over starts and opponents. Then for all $H\ge1$ and $T\ge1$,
+$$|u_H(q)-c|\le 2\delta+4b_T+2k_T/H.$$
+For a point reference the coefficient of $b_T$ improves to two. If the two expected waiting times are uniformly bounded by $K$, taking $T\to\infty$ gives $|u_H(q)-c|\le2\delta+2K/H$. Players can use different policies, clocks and private stopping events. The theorem concerns a common reference across public states; a game with separate closed public classes would need separate hypotheses.
+
+**Why almost sure termination suffices.** Fix the preparing policy and one starting state. Against a pure opposing contingent plan, survival through $T$ depends continuously on that plan in the product topology: only finitely many opponent histories enter. This remains true for a privately randomized waiting policy, since the finite prefix still only uses those finitely many opponent choices. The space of pure plans is compact. If the decreasing tail probabilities did not converge uniformly to zero, some fixed positive lower tail bound would define nested nonempty closed sets of plans. Their intersection would contain a plan against which the policy fails to stop with positive probability. Mixtures cannot enlarge the supremum. There are finitely many physical starts, and arbitrary fixed pasts merely parameterize future opponent plans once preparation restarts. Therefore $b_T\to0$. Elapsed times and any previous histories can be hard-coded by the opponent.
+
+**Proof of security.** Stop preparation at $\min(\tau,T)$ and immediately play $H$ stages of a fresh finite-horizon saddle strategy for $q$. Extend it on zero-probability observations by arbitrary legal play. On the event $\tau\le T$ the truncated and original boundary data coincide under a common run. For general $q$ the joint law of the truncated boundary and its product comparison differ by at most $\delta+2b_T$ in total variation, by coupling and the triangle inequality for the memory marginal. For a point the error is at most $\delta+b_T$ by the union bound. Independent fresh strategy coins and the subsequent shared game kernels preserve this bound. In the product experiment the opponent can sample the old memory independently of the physical state and follow its original continuation, an admissible response in the $H$-stage game. These arguments work conditionally on any joint start history; full past coins needed for a pure opponent can be fixed. The opponent need never know the player's stopping rule has fired in actual play. The comparison introduces no private observation on the actual side.
+
+For the maximizing player, the expected excess reward above $u_H(q)$ over one complete epoch is at least $-2H(\delta+2b_T)-2k_T$. The first term compares the $H$ active stages, and the second covers preparation. An epoch lasts between $H$ and $T+H$ stages. Consequently its expected total excess over $c_-=u_H(q)-2(\delta+2b_T)-2k_T/H$ is nonnegative. Repeat epochs. Sum the conditional bound for every epoch starting strictly before horizon $n$; membership in this sum is known at its start and there are at most $1+n/H$ starts. Trimming the last epoch loses at most $2(T+H)$ relative to $c_-$ when $c_-\ge-1$ (otherwise the lower guarantee is automatic). Thus the lower average guarantee is $c_--2(T+H)/n$. The reverse bound holds for the minimizing player with $c_+=u_H(q)+2(\delta+2b_T)+2k_T/H$. A privately randomized truncated policy has a finite mixed contingent-plan implementation on a finite tree, so the repeating strategies have finite memory.
+
+The interval $[c_-,c_+]$ traps all upper and lower average accumulation values at all starts. Choose $\delta$ small, then $T$ to make $b_T$ small, then $H$ large relative to $k_T$. This proves convergence to a common $c$, the finite comparison bound, and horizon-independent security. The same strategies work for discount factor $\gamma$ by expressing normalized discounted reward as a mixture of finite averages with weights $(1-\gamma)^2 n\gamma^{n-1}$. In particular the $2(T+H)/n$ endpoint error contributes at most $2(T+H)(1-\gamma)$. This extends the [deterministic point-preparation comparison](ApproximateSteering.md).
+
+## An exact test using private observation words
+
+For player $i$ suppose a fixed legal waiting action is available. Fix a word $y_1\cdots y_m$ of its next private observations (public observations may be included in the symbols). Each attempted window starts afresh. For a point target and proposed error $\delta$, run two backward recursions on the full physical state $x$ for steps $j=m,\ldots,1$. Use terminal vectors $l_{m+1}(x)=1$ and $h_{m+1}(x)=\mathbf1_{x\ne x_*}-\delta$. At step $j$ apply
+$$l_j(x)=\min_a\sum_{x':\,y_i(x')=y_j}P(x'\mid x,\mathrm{wait}_i,a)l_{j+1}(x'),\qquad
+h_j(x)=\max_a\sum_{x':\,y_i(x')=y_j}P(x'\mid x,\mathrm{wait}_i,a)h_{j+1}(x').$$
+If $p=\min_x l_1(x)>0$ and $\max_x h_1(x)\le0$, a window succeeds with probability at least $p$ and its joint probability of success and a bad endpoint is at most $\delta$ times its success probability. The recursion even allows the opponent to see the physical state. Repeating disjoint windows until the first success gives expected wait at most $m/p$. Summing the conditional bad-success bounds over the first successful window gives error at most $\delta$. A sequence of such certificates with $\delta\downarrow0$ for both players is enough.
+
+## A contracting game whose target cannot be prepared at deterministic times
+
+There is one public state. Each player sees its own bit of a hidden pair and has a waiting action. When either waits, the four rows in state order $00,01,10,11$ are
+$$
+\begin{pmatrix}
+1/2&0&0&1/2\\
+0&1/4&0&3/4\\
+0&0&1/4&3/4\\
+1/4&1/4&1/4&1/4
+\end{pmatrix}.
+$$
+At every ordinary action pair draw a fresh uniform pair with probability one half; otherwise swap the old bits, optionally flipping by a specified public action-dependent mask. Any bounded reward table is allowed. At fixed actions the maximum total variation distance between rows is $1/2$. Each row, waiting or ordinary, gives $11$ probability at least $1/8$. Thus at every prescribed positive time under every policy pair the probability of $00$ is at most $7/8$.
+
+Either player can nevertheless privately detect the target $00$ with arbitrary accuracy. While waiting, test disjoint windows for the word consisting of a one followed by $k\ge1$ zeros of its own bit. For a successful window the initial observed one must have come from $11$: the other state giving a one cannot switch immediately to an own zero. Once that first zero is observed the good path stays at $00$, with continuation probability $1/2$ per step. The only other path stays at the off-diagonal state bearing an own zero, with continuation probability $1/4$ per step. The two paths have equal entry probabilities from $11$. Conditional on success, from any fixed start, the error is exactly
+$$\delta_k=\frac{1}{1+2^{k-1}}.$$
+A good window has conditional probability at least $(1/4)(1/4)(1/2)^{k-1}$. Therefore $K_k\le16(k+1)2^{k-1}$. These bounds remain valid against any opponent because the waiting action fixes the transition. A successful but erroneous word has strictly positive probability at every finite $k$. The theorem gives a uniform value for all bounded rewards and $|u_H(00)-c|=O(\sqrt{\log H/H})$ by taking $2^{k-1}$ of order $\sqrt{H/\log H}$. The comparison concerns this family with its added waiting action. A joint Dobrushin bound alone does not ensure the private word certificates.
+
+[Exact word and minimax recursion checks](check_private_stopping.py)

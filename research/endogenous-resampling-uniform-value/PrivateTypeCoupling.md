@@ -1,0 +1,34 @@
+# Discounted convergence with controlled private transitions and no public redraw
+
+**Theorem.** In the proposal's finite game suppose
+$$K(s,a,\theta)(\theta')=K_1(s,a,\theta_1)(\theta'_1)K_2(s,a,\theta_2)(\theta'_2).$$
+For each $i$, suppose the total variation distance between rows of $K_i$ at fixed $(s,a)$ is at most $\rho<1$. Then the normalized discounted values converge, uniformly over initial joint type priors at each public state. The limit depends only on the initial public state. The values of the expected $n$-stage averages converge to this same limit. Both actions may affect both kernels and the public transition $T$; the public state space may have multiple recurrent classes. A joint Dobrushin bound as in the proposal implies the displayed marginal bounds in the factorized case by projection. Initial types need not be independent.
+
+The proof compares play to an auxiliary game that redraws independent private types at fixed intervals. The error concerns payoffs and holds against full-history deviations. It does not require public posteriors to forget their initial conditions. Gensbittel and Renault study independent *exogenous* chains; here the private kernels may change with the public state and the action pair. [Their model and results](https://arxiv.org/abs/1210.7221) · [Original proposal](https://github.com/lefttosolve2/open-math-agents/pull/194760)
+
+## A block guarantee uniform over private histories
+
+Choose fixed probability laws $q_1,q_2$. In a reference episode of $H$ stages starting at public state $s$, draw the initial types independently from $q_1,q_2$. Stage weights are $w_t\ge0$, $0\le t<H$, and there may be an arbitrary terminal payment $u(s_H)$. Each player can transfer a reference security strategy to an actual episode starting with **any fixed pair of types and any pre-episode private histories** at $s$. The loss in its guarantee is at most
+$$4\sum_{t=0}^{H-1} w_t\rho^t.$$
+
+To see this for player 1, use symbols $X_i$ for the actual types and $Y_i$ for reference types. Initially fix $X_1,X_2$ and draw $Y_i\sim q_i$ independently. In the coupled experiment player 1 acts on $Y_1$ using the reference strategy and player 2 acts on $X_2$ using its arbitrary actual strategy and old memory. Both see the same public history. Draw the next public state once from $T(s,a)$. Independently for each $i$ couple the next $X_i,Y_i$ by a maximal coupling of their respective rows at the common $(s,a)$, using identical outcomes if they already agree. At stage $t$ each coordinate mismatch has probability at most $\rho^t$: conditional on a mismatch the next mismatch probability is at most $\rho$, and a matched pair stays matched. This calculation holds despite endogenous actions because the row bound is uniform.
+
+The two projections give valid strategic comparisons. On the actual side player 1 samples $Y_1$ at the start using private coins; after seeing its own $X'_1$, it samples $Y'_1$ from the coupling conditional on $X'_1$. This requires only its own previous $X_1,Y_1$ and the public state and actions. The actual side uses no simulated information about the opponent. On the reference side player 2 can instead simulate $X_2$ starting from the fixed type and old memory and then use the coupling conditional on its observed $Y'_2$. This gives a permitted reference opponent. Factorization and independence of the coordinate couplings ensure both simulations have the required joint laws with their opponents' observations. Finite-episode strategies with private coins and internal memory have behavioral implementations by perfect recall; one can equivalently condition a mixed contingent plan on the player's own information history. Player 1's actual rule is the same for every fixed initial pair and old history, although the reference opponent used in the comparison may vary with those data.
+
+Terminal public payments agree exactly. Since stage payoffs lie in $[-1,1]$, their expectation differs by at most twice the sum of the two mismatch probabilities at each stage. This proves the claimed bound. Exchanging the players gives its upper counterpart. The guarantee also respects any initial correlation or random old histories, by averaging the conditional inequalities.
+
+## Discounted approximation and the limit
+
+Let $v^H_\gamma(s)$ be the value in the auxiliary game that starts each $H$-stage block from the independent reference prior, preserving the public state. For $0<\gamma<1$ its boundary Bellman equation takes the finite zero-sum matrix value over pure within-block plans of
+$$\mathbb E\left[(1-\gamma)\sum_{t<H}\gamma^t r_t+\gamma^H v^H_\gamma(s_H)\right].$$
+The map is a $\gamma^H$-contraction; optimal mixed plans at its fixed point secure the value by restarting at each boundary. No player needs to observe the other sampled plan. Matrix entries are polynomial in $\gamma$ and affine in the boundary values. The finite saddle inequalities, followed by projection, define a bounded semialgebraic fixed-point graph, so $v^H_\gamma(s)$ has a limit $L_H(s)$ as $\gamma\uparrow1$. [Finite-game asymptotics](https://doi.org/10.1287/moor.1.3.197)
+
+In the actual game restart the transferred strategy at each block. Conditional on the public state and all past private histories it secures the fixed-point inequality up to $4(1-\gamma)\sum_{t<H}(\gamma\rho)^t$. Summing these errors over the blocks with weights $1,\gamma^H,\gamma^{2H},\ldots$ gives, for every initial joint prior $\beta$,
+$$
+|v_\gamma(s,\beta)-v^H_\gamma(s)|\le
+4\frac{1-\gamma}{1-\gamma^H}\frac{1-(\gamma\rho)^H}{1-\gamma\rho}.
+$$
+At fixed $H$ the right side tends to $4(1-\rho^H)/(H(1-\rho))$. Thus the difference of the upper and lower limits, even when taking a supremum and infimum over $\beta$, is at most twice this quantity. Sending $H$ to infinity proves a common limit $L(s)$ and gives the explicit approximation bound
+$$|L(s)-L_H(s)|\le\frac{4(1-\rho^H)}{H(1-\rho)}.$$
+
+For an average over $mH$ stages use the terminal public continuation from the reference game with the remaining known number of blocks. Backward application of the block guarantee costs at most $4(1-\rho^H)/(H(1-\rho))$ over the normalized horizon. The reference $m$-block game has the finite stochastic-game recursion for the mean within-block reward and induced public transition, hence converges to its finite-game limit as $m\to\infty$. That limit is $L_H$: replacing the conditional within-block discount weights $(1-\gamma)\gamma^t/(1-\gamma^H)$ by $1/H$ changes the normalized reward by at most the sum of their absolute differences, which tends to zero at fixed $H$, while the block discount is $\gamma^H$. Bewley–Kohlberg identifies the two finite-game limits. A final incomplete block of fewer than $H$ stages changes normalized values by at most $2H/n$ via bounded payoffs. Letting $H$ grow proves the average-value assertion. This argument uses horizon-dependent strategies for these finite averages.
