@@ -1,0 +1,50 @@
+name: Count mock requests in the complete batch census fixture
+on:
+  push:
+    branches: [ci-lab/census-fixture-clock-dec6]
+    paths: [.github/workflows/census-clock.yml]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        date: [2026-11-29T02:17:00Z, 2026-12-06T02:17:00Z, 2026-12-07T02:17:00Z]
+    name: census at ${{ matrix.date }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            tests
+      - name: Run the entire fixture and count requests to its mock GitHub
+        env:
+          FIXTURE_DATE: ${{ matrix.date }}
+          CENSUS_BENCH_LOG: ${{ runner.temp }}/mock-requests
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          p=Path("tests/test_batch_census.sh")
+          text=p.read_text()
+          for old,new in [
+              ("now=$(date -u +%s);", 'now=$(date -u -d "$FIXTURE_DATE" +%s);'),
+              ('echo "$url" >> "$FAKE/calls"', 'echo "$url" >> "$CENSUS_BENCH_LOG"\necho "$url" >> "$FAKE/calls"'),
+          ]:
+              if text.count(old)!=1:
+                  raise SystemExit("fixture changed: " + old)
+              text=text.replace(old,new,1)
+          p.write_text(text)
+          PY
+          bash tests/test_batch_census.sh
+          python3 - <<'PY'
+          import json,os
+          from pathlib import Path
+          rows=Path(os.environ["CENSUS_BENCH_LOG"]).read_text().splitlines()
+          print(json.dumps({"date":os.environ["FIXTURE_DATE"],"requests":len(rows),
+                            "listing_requests":sum("check-proof.yml/runs?status=" in r for r in rows)}))
+          PY
