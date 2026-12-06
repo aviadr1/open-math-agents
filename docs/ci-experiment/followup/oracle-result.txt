@@ -1,0 +1,3 @@
+perfect_hints_and_no_exclusions 64 capped_eligible 0
+perfect_hints_and_no_exclusions 1 capped_eligible 0
+planted_eligible_route_selected 1
