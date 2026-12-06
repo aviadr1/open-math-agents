@@ -12,4 +12,4 @@ result = json.loads(subprocess.check_output(["bash", env["WS"] + "/tools/batch_c
 elapsed = time.monotonic() - start
 assert result["verdict"] == "accepted", result
 print("ROUTING_RESULT " + json.dumps(dict(pr=env["PR"], arm=env["ARM"], seconds=round(elapsed, 3),
-      delivery_s=round(delivery, 3), verdict=result["verdict"], phases=(work/"times").read_text().strip())))
+      delivery_s=round(delivery, 3), verdict=result["verdict"], reason=result["reason"])))
