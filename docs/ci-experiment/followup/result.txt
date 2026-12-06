@@ -1,0 +1,10 @@
+run 47646982230 seed_run 47641865293 head 87b8f18d648fe576f3f246779f1732bee5b5904a surviving_shard_artifacts 63
+fresh_PR_head_merge_count 54 distinct_PR_and_head 54
+fresh_kinds {('open', 'accepted'): 52, ('known', 'accepted'): 2}
+first_fresh_recorded_after_s 2993.0 first_fresh_artifact_after_s 3002.0 publication_gap_s 9.0
+routing_modulus 64 eligible_frozen_heads_among_eventual_records_limit12 0
+
+routing_modulus 1 eligible_frozen_heads_among_eventual_records_limit12 0
+
+unique_heads_with_prior_hint 19 matching_standalone_catalog 0
+hinted_path_kinds {'proofs': 16, 'reductions': 3}
