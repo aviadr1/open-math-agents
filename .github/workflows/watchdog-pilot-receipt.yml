@@ -1,0 +1,10 @@
+name: Watchdog pilot push receipt
+on:
+  push:
+    branches: [feat/ci-esta-watchdog-probe-dec6]
+permissions: {}
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "GitHub received this push"
