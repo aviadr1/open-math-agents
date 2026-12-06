@@ -1,0 +1,32 @@
+name: Measure isolated batch fixture push timestamps
+on:
+  push:
+    branches: [ci-lab/batch-test-stamp-dec6]
+    paths: [.github/workflows/batch-stamp.yml]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {pair: 0, clock: shared}
+          - {pair: 0, clock: isolated}
+          - {pair: 1, clock: isolated}
+          - {pair: 1, clock: shared}
+    name: pair ${{ matrix.pair }} / ${{ matrix.clock }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          sparse-checkout: |
+            tools
+            tests
+      - name: Select original fixture
+        if: matrix.clock == 'shared'
+        run: git show cda26a81d609a8d0554b7dbbb2c33a0fa485557a:tests/test_batch_pr.sh > tests/test_batch_pr.sh
+      - name: Run every batch PR integration check
+        run: bash tests/test_batch_pr.sh
