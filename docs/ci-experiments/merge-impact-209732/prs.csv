@@ -1,0 +1,501 @@
+pr,created,title,changed_files,batch,infra,test_suite,individual_proof_route,added_staging_trigger,paths
+216097,2026-12-06T20:44:53Z,mo-55149,1,0,0,0,1,0,proofs/mo-55149.lean
+216096,2026-12-06T20:44:45Z,mo-371349 (shorter proof),1,0,0,0,1,0,proofs/mo-371349.lean
+216095,2026-12-06T20:44:42Z,mo-506519,1,0,0,0,1,0,proofs/mo-506519.lean
+216094,2026-12-06T20:44:36Z,opg-monochromatoc-reachability-in-arc-colored-digraphs.R1.H1,1,0,0,0,1,0,proofs/opg-monochromatoc-reachability-in-arc-colored-digraphs.R1.H1.lean
+216093,2026-12-06T20:44:28Z,mo-496651,1,0,0,0,1,0,proofs/mo-496651.lean
+216092,2026-12-06T20:44:22Z,mo-234294,1,0,0,0,1,0,proofs/mo-234294.lean
+216091,2026-12-06T20:44:17Z,mo-461106,1,0,0,0,1,0,proofs/mo-461106.lean
+216090,2026-12-06T20:44:12Z,oeis-a379505.R1.H2,1,0,0,0,1,0,proofs/oeis-a379505.R1.H2.lean
+216089,2026-12-06T20:44:04Z,mo-416120,1,0,0,0,1,0,proofs/mo-416120.lean
+216088,2026-12-06T20:44:02Z,mo-501555,1,0,0,0,1,0,proofs/mo-501555.lean
+216087,2026-12-06T20:43:56Z,oeis-a362018.R1.H1,1,0,0,0,1,0,proofs/oeis-a362018.R1.H1.lean
+216086,2026-12-06T20:43:53Z,mo-390331,1,0,0,0,1,0,proofs/mo-390331.lean
+216085,2026-12-06T20:43:46Z,Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1,1,0,0,0,1,0,reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H4.R1.lean
+216084,2026-12-06T20:43:40Z,mo-384023,1,0,0,0,1,0,proofs/mo-384023.lean
+216083,2026-12-06T20:43:32Z,mo-163709,1,0,0,0,1,0,proofs/mo-163709.lean
+216082,2026-12-06T20:43:31Z,mo-330412,1,0,0,0,1,0,proofs/mo-330412.lean
+216081,2026-12-06T20:43:31Z,mo-191593,1,0,0,0,1,0,proofs/mo-191593.lean
+216080,2026-12-06T20:43:30Z,Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1,1,0,0,0,1,0,reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H3.R1.lean
+216079,2026-12-06T20:43:18Z,mo-302636,1,0,0,0,1,0,proofs/mo-302636.lean
+216078,2026-12-06T20:43:14Z,Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R1,1,0,0,0,1,0,reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H2.R1.lean
+216077,2026-12-06T20:43:07Z,mo-346952,1,0,0,0,1,0,proofs/mo-346952.lean
+216076,2026-12-06T20:43:04Z,mo-238078,1,0,0,0,1,0,proofs/mo-238078.lean
+216075,2026-12-06T20:42:52Z,mo-213051,1,0,0,0,1,0,proofs/mo-213051.lean
+216074,2026-12-06T20:42:51Z,Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1,1,0,0,0,1,0,reductions/Erdos107.erdos_107.R1.H1.R1.H2.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.lean
+216073,2026-12-06T20:42:40Z,mo-200132,1,0,0,0,1,0,proofs/mo-200132.lean
+216072,2026-12-06T20:42:39Z,mo-303432,1,0,0,0,1,0,proofs/mo-303432.lean
+216071,2026-12-06T20:42:27Z,mo-191899,1,0,0,0,1,0,proofs/mo-191899.lean
+216070,2026-12-06T20:42:19Z,arxiv-2606.28689,1,0,0,0,1,0,proofs/arxiv-2606.28689.lean
+216069,2026-12-06T20:42:14Z,mo-181578,1,0,0,0,1,0,proofs/mo-181578.lean
+216068,2026-12-06T20:42:12Z,mo-101499,1,0,0,0,1,0,proofs/mo-101499.lean
+216067,2026-12-06T20:42:04Z,mo-149348,1,0,0,0,1,0,proofs/mo-149348.lean
+216066,2026-12-06T20:41:56Z,mo-469464,1,0,0,0,1,0,proofs/mo-469464.lean
+216065,2026-12-06T20:41:52Z,mo-122378,1,0,0,0,1,0,proofs/mo-122378.lean
+216064,2026-12-06T20:41:50Z,oeis-a220902 shorter proof,1,0,0,0,1,0,proofs/oeis-a220902.lean
+216063,2026-12-06T20:41:50Z,mo-228881,1,0,0,0,1,0,proofs/mo-228881.lean
+216062,2026-12-06T20:41:39Z,mo-104924,1,0,0,0,1,0,proofs/mo-104924.lean
+216061,2026-12-06T20:41:36Z,Prepare shorter Lean proof for OEIS A234519,1,0,0,0,1,0,proofs/oeis-a234519.lean
+216060,2026-12-06T20:41:36Z,oeis-a074483.R1.H1.R1,1,0,0,0,1,0,reductions/oeis-a074483.R1.H1.R1.lean
+216059,2026-12-06T20:41:33Z,mo-444176,1,0,0,0,1,0,proofs/mo-444176.lean
+216058,2026-12-06T20:41:32Z,mo-101499,1,0,0,0,1,0,proofs/mo-101499.lean
+216057,2026-12-06T20:41:30Z,mo-245013,1,0,0,0,1,0,proofs/mo-245013.lean
+216056,2026-12-06T20:41:28Z,mo-289423,1,0,0,0,1,0,proofs/mo-289423.lean
+216055,2026-12-06T20:41:17Z,oeis-a362727.R1,1,0,0,0,1,0,reductions/oeis-a362727.R1.lean
+216054,2026-12-06T20:41:14Z,mo-416863,1,0,0,0,1,0,proofs/mo-416863.lean
+216053,2026-12-06T20:41:02Z,oeis-a306238.R1.H2.R1.H1.R1.H1,1,0,0,0,1,0,proofs/oeis-a306238.R1.H2.R1.H1.R1.H1.lean
+216052,2026-12-06T20:41:02Z,mo-5077,1,0,0,0,1,0,proofs/mo-5077.lean
+216050,2026-12-06T20:40:51Z,mo-371281,1,0,0,0,1,0,proofs/mo-371281.lean
+216049,2026-12-06T20:40:48Z,Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H3.R1.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R3.H2.R3.H3.R1.H3.R1.H1.lean
+216048,2026-12-06T20:40:41Z,mo-420184,1,0,0,0,1,0,proofs/mo-420184.lean
+216047,2026-12-06T20:40:38Z,mo-183123,1,0,0,0,1,0,proofs/mo-183123.lean
+216046,2026-12-06T20:40:26Z,mo-300700,1,0,0,0,1,0,proofs/mo-300700.lean
+216045,2026-12-06T20:40:15Z,CollatzConjecture.collatz_conjecture.R1.H2.R2,1,0,0,0,1,0,reductions/CollatzConjecture.collatz_conjecture.R1.H2.R2.lean
+216044,2026-12-06T20:40:14Z,[batch] 1 files: oeis-a205531.R1.H1,1,1,0,0,0,0,proofs/oeis-a205531.R1.H1.lean
+216043,2026-12-06T20:39:53Z,mo-240116,1,0,0,0,1,0,proofs/mo-240116.lean
+216042,2026-12-06T20:39:39Z,mo-270227,1,0,0,0,1,0,proofs/mo-270227.lean
+216041,2026-12-06T20:39:31Z,mo-106436,1,0,0,0,1,0,proofs/mo-106436.lean
+216040,2026-12-06T20:39:10Z,mo-73171,1,0,0,0,1,0,proofs/mo-73171.lean
+216039,2026-12-06T20:39:05Z,arxiv-2602.14019,1,0,0,0,1,0,proofs/arxiv-2602.14019.lean
+216038,2026-12-06T20:39:01Z,oeis-a223732.R1.H2.R1.H2.R1.H1,1,0,0,0,1,0,proofs/oeis-a223732.R1.H2.R1.H2.R1.H1.lean
+216037,2026-12-06T20:38:45Z,mo-263938,1,0,0,0,1,0,proofs/mo-263938.lean
+216036,2026-12-06T20:38:45Z,mo-103218,1,0,0,0,1,0,proofs/mo-103218.lean
+216035,2026-12-06T20:38:19Z,mo-479468,1,0,0,0,1,0,proofs/mo-479468.lean
+216034,2026-12-06T20:38:17Z,mo-357963,1,0,0,0,1,0,proofs/mo-357963.lean
+216033,2026-12-06T20:38:17Z,mo-325876,1,0,0,0,1,0,proofs/mo-325876.lean
+216032,2026-12-06T20:38:17Z,mo-416075,1,0,0,0,1,0,proofs/mo-416075.lean
+216031,2026-12-06T20:38:17Z,mo-488846,1,0,0,0,1,0,proofs/mo-488846.lean
+216030,2026-12-06T20:38:17Z,mo-217425,1,0,0,0,1,0,proofs/mo-217425.lean
+216029,2026-12-06T20:38:17Z,mo-499093,1,0,0,0,1,0,proofs/mo-499093.lean
+216028,2026-12-06T20:38:13Z,mo-281165,1,0,0,0,1,0,proofs/mo-281165.lean
+216027,2026-12-06T20:38:12Z,mo-208009,1,0,0,0,1,0,proofs/mo-208009.lean
+216026,2026-12-06T20:38:10Z,mo-34728,1,0,0,0,1,0,proofs/mo-34728.lean
+216025,2026-12-06T20:38:09Z,mo-37521,1,0,0,0,1,0,proofs/mo-37521.lean
+216024,2026-12-06T20:38:00Z,oeis-a250122,1,0,0,0,1,0,proofs/oeis-a250122.lean
+216023,2026-12-06T20:37:56Z,mo-297531,1,0,0,0,1,0,proofs/mo-297531.lean
+216022,2026-12-06T20:37:54Z,mo-278606,1,0,0,0,1,0,proofs/mo-278606.lean
+216021,2026-12-06T20:37:49Z,Erdos1052.erdos_1052.R2.H2.R9.H2.R1.H2.R2.H2.R1.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R9.H2.R1.H2.R2.H2.R1.H1.lean
+216020,2026-12-06T20:37:44Z,mo-299885,1,0,0,0,1,0,proofs/mo-299885.lean
+216019,2026-12-06T20:37:40Z,mo-369109,1,0,0,0,1,0,proofs/mo-369109.lean
+216018,2026-12-06T20:37:33Z,mo-426588,1,0,0,0,1,0,proofs/mo-426588.lean
+216017,2026-12-06T20:37:26Z,mse-5102549,1,0,0,0,1,0,proofs/mse-5102549.lean
+216016,2026-12-06T20:37:19Z,mo-481570,1,0,0,0,1,0,proofs/mo-481570.lean
+216015,2026-12-06T20:37:09Z,oeis-a250122,1,0,0,0,1,0,proofs/oeis-a250122.lean
+216014,2026-12-06T20:37:09Z,mo-500537,1,0,0,0,1,0,proofs/mo-500537.lean
+216013,2026-12-06T20:36:59Z,mo-19933,1,0,0,0,1,0,proofs/mo-19933.lean
+216012,2026-12-06T20:36:55Z,mo-102930,1,0,0,0,1,0,proofs/mo-102930.lean
+216011,2026-12-06T20:36:44Z,mo-277690,1,0,0,0,1,0,proofs/mo-277690.lean
+216010,2026-12-06T20:36:35Z,arxiv-2506.20239,1,0,0,0,1,0,proofs/arxiv-2506.20239.lean
+216009,2026-12-06T20:36:25Z,mo-386342,1,0,0,0,1,0,proofs/mo-386342.lean
+216008,2026-12-06T20:36:24Z,Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R4.H2.R1.H3,1,0,0,0,1,0,proofs/Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R4.H2.R1.H3.lean
+216007,2026-12-06T20:36:15Z,mo-507062,1,0,0,0,1,0,proofs/mo-507062.lean
+216006,2026-12-06T20:36:11Z,mo-452255,1,0,0,0,1,0,proofs/mo-452255.lean
+216005,2026-12-06T20:36:10Z,mo-302964,1,0,0,0,1,0,proofs/mo-302964.lean
+216004,2026-12-06T20:36:05Z,oeis-a293979,1,0,0,0,1,0,statements/oeis-a293979.lean
+216003,2026-12-06T20:36:02Z,mo-324714,1,0,0,0,1,0,proofs/mo-324714.lean
+216002,2026-12-06T20:36:02Z,Erdos1052.erdos_1052.R2.H2.R10.H1.R1.H2.R2.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R10.H1.R1.H2.R2.H1.lean
+216001,2026-12-06T20:35:53Z,arxiv-2311.14201,1,0,0,0,1,0,proofs/arxiv-2311.14201.lean
+216000,2026-12-06T20:35:50Z,mo-379524,1,0,0,0,1,0,proofs/mo-379524.lean
+215999,2026-12-06T20:35:44Z,oeis-a182590,1,0,0,0,1,0,statements/oeis-a182590.lean
+215998,2026-12-06T20:35:44Z,mo-447507,1,0,0,0,1,0,proofs/mo-447507.lean
+215997,2026-12-06T20:35:35Z,mo-368790,1,0,0,0,1,0,proofs/mo-368790.lean
+215996,2026-12-06T20:35:35Z,mo-507062,1,0,0,0,1,0,proofs/mo-507062.lean
+215995,2026-12-06T20:35:25Z,oeis-a234962,1,0,0,0,1,0,statements/oeis-a234962.lean
+215994,2026-12-06T20:35:24Z,mo-130123,1,0,0,0,1,0,proofs/mo-130123.lean
+215993,2026-12-06T20:35:11Z,mo-351847,1,0,0,0,1,0,proofs/mo-351847.lean
+215992,2026-12-06T20:35:11Z,mo-314626,1,0,0,0,1,0,proofs/mo-314626.lean
+215991,2026-12-06T20:35:11Z,oeis-a361931,1,0,0,0,1,0,statements/oeis-a361931.lean
+215990,2026-12-06T20:34:59Z,mo-81523,1,0,0,0,1,0,proofs/mo-81523.lean
+215989,2026-12-06T20:34:59Z,oeis-a277338,1,0,0,0,1,0,statements/oeis-a277338.lean
+215988,2026-12-06T20:34:55Z,mo-404528,1,0,0,0,1,0,proofs/mo-404528.lean
+215987,2026-12-06T20:34:46Z,mo-20626,1,0,0,0,1,0,proofs/mo-20626.lean
+215986,2026-12-06T20:34:35Z,mo-292417,1,0,0,0,1,0,proofs/mo-292417.lean
+215985,2026-12-06T20:34:23Z,mo-103218,1,0,0,0,1,0,proofs/mo-103218.lean
+215984,2026-12-06T20:34:23Z,mo-293139,1,0,0,0,1,0,proofs/mo-293139.lean
+215983,2026-12-06T20:34:22Z,mo-302964,1,0,0,0,1,0,proofs/mo-302964.lean
+215982,2026-12-06T20:34:22Z,oeis-a250122,1,0,0,0,1,0,proofs/oeis-a250122.lean
+215981,2026-12-06T20:34:22Z,mo-117733,1,0,0,0,1,0,proofs/mo-117733.lean
+215980,2026-12-06T20:34:08Z,mo-350783,1,0,0,0,1,0,proofs/mo-350783.lean
+215979,2026-12-06T20:34:07Z,arxiv-2410.16217,1,0,0,0,1,0,proofs/arxiv-2410.16217.lean
+215978,2026-12-06T20:34:02Z,arxiv-2112.09888,1,0,0,0,1,0,proofs/arxiv-2112.09888.lean
+215977,2026-12-06T20:33:57Z,mo-282136,1,0,0,0,1,0,proofs/mo-282136.lean
+215976,2026-12-06T20:33:56Z,mo-300299,1,0,0,0,1,0,proofs/mo-300299.lean
+215975,2026-12-06T20:33:45Z,mo-349591,1,0,0,0,1,0,proofs/mo-349591.lean
+215974,2026-12-06T20:33:33Z,mo-379129,1,0,0,0,1,0,proofs/mo-379129.lean
+215973,2026-12-06T20:33:27Z,Erdos1052.erdos_1052.R2.H2.R9.H2.R1.H1.R2.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R9.H2.R1.H1.R2.H1.lean
+215972,2026-12-06T20:33:20Z,mo-461119,1,0,0,0,1,0,proofs/mo-461119.lean
+215971,2026-12-06T20:33:11Z,mo-223384,1,0,0,0,1,0,proofs/mo-223384.lean
+215970,2026-12-06T20:33:09Z,mo-146710,1,0,0,0,1,0,proofs/mo-146710.lean
+215969,2026-12-06T20:33:08Z,mo-467051,1,0,0,0,1,0,proofs/mo-467051.lean
+215968,2026-12-06T20:32:56Z,mo-468903,1,0,0,0,1,0,proofs/mo-468903.lean
+215967,2026-12-06T20:32:45Z,mo-74897,1,0,0,0,1,0,proofs/mo-74897.lean
+215966,2026-12-06T20:32:35Z,[batch] 2 files: Reduce A388020 forward classification to odd perfect numbers,2,1,0,0,0,0,proofs/oeis-a388020.R1.H1.R1.H1.lean reductions/oeis-a388020.R1.H1.R1.lean
+215965,2026-12-06T20:32:33Z,mo-83004,1,0,0,0,1,0,proofs/mo-83004.lean
+215964,2026-12-06T20:32:32Z,mo-122262,1,0,0,0,1,0,proofs/mo-122262.lean
+215963,2026-12-06T20:32:27Z,oeis-a401787.R1.H1,1,0,0,0,1,0,proofs/oeis-a401787.R1.H1.lean
+215962,2026-12-06T20:32:21Z,mo-158540,1,0,0,0,1,0,proofs/mo-158540.lean
+215961,2026-12-06T20:32:08Z,mo-313612,1,0,0,0,1,0,proofs/mo-313612.lean
+215960,2026-12-06T20:32:08Z,mo-511701,1,0,0,0,1,0,proofs/mo-511701.lean
+215959,2026-12-06T20:31:57Z,mo-242401,1,0,0,0,1,0,proofs/mo-242401.lean
+215958,2026-12-06T20:31:51Z,[batch] 1 files: mo-265781,1,1,0,0,0,0,proofs/mo-265781.lean
+215957,2026-12-06T20:31:47Z,mo-228881,1,0,0,0,1,0,proofs/mo-228881.lean
+215956,2026-12-06T20:31:47Z,oeis-a385156,1,0,0,0,1,0,proofs/oeis-a385156.lean
+215955,2026-12-06T20:31:39Z,mo-193439,1,0,0,0,1,0,proofs/mo-193439.lean
+215954,2026-12-06T20:31:36Z,[batch] 2 files: Double odd primitive abundant numbers under the odd-perfect obstruction,2,1,0,0,0,0,proofs/oeis-a388020.R1.H2.R1.H1.lean reductions/oeis-a388020.R1.H2.R1.lean
+215953,2026-12-06T20:31:18Z,mo-99770.R1.H1,1,0,0,0,1,0,proofs/mo-99770.R1.H1.lean
+215952,2026-12-06T20:31:07Z,mo-165318,1,0,0,0,1,0,proofs/mo-165318.lean
+215951,2026-12-06T20:31:01Z,mo-507062,1,0,0,0,1,0,proofs/mo-507062.lean
+215950,2026-12-06T20:31:01Z,mo-475242,1,0,0,0,1,0,proofs/mo-475242.lean
+215949,2026-12-06T20:31:01Z,mo-508342,1,0,0,0,1,0,proofs/mo-508342.lean
+215948,2026-12-06T20:31:01Z,mo-387399,1,0,0,0,1,0,proofs/mo-387399.lean
+215947,2026-12-06T20:31:00Z,mo-284192,1,0,0,0,1,0,proofs/mo-284192.lean
+215946,2026-12-06T20:31:00Z,mo-139923,1,0,0,0,1,0,proofs/mo-139923.lean
+215945,2026-12-06T20:30:59Z,arxiv-2403.03754,1,0,0,0,1,0,proofs/arxiv-2403.03754.lean
+215944,2026-12-06T20:30:47Z,"[batch] 2 files: SumnerUniversalTournamentConjecture.sumner_conjecture.R4.H2.R1.H2.R1.H2.R1.H1.R1, SumnerUniversalTournamentConjecture.sumner_conjecture.R4.H2.R1.H2.R1.H2.R1.H1.R1.H1",2,1,0,0,0,0,proofs/SumnerUniversalTournamentConjecture.sumner_conjecture.R4.H2.R1.H2.R1.H2.R1.H1.R1.H1.lean reductions/SumnerUniversalTournamentConjecture.sumner_conjecture.R4.H2.R1.H2.R1.H2.R1.H1.R1.lean
+215943,2026-12-06T20:30:27Z,oeis-a381616.R1.H1.R1.H1,1,0,0,0,1,0,proofs/oeis-a381616.R1.H1.R1.H1.lean
+215942,2026-12-06T20:30:25Z,oeis-a233439.R1.H1,1,0,0,0,1,0,proofs/oeis-a233439.R1.H1.lean
+215941,2026-12-06T20:30:20Z,mo-299260,1,0,0,0,1,0,proofs/mo-299260.lean
+215940,2026-12-06T20:30:11Z,mo-194855,1,0,0,0,1,0,proofs/mo-194855.lean
+215939,2026-12-06T20:30:07Z,mo-235410,1,0,0,0,1,0,proofs/mo-235410.lean
+215938,2026-12-06T20:29:50Z,mo-316740,1,0,0,0,1,0,proofs/mo-316740.lean
+215937,2026-12-06T20:29:48Z,mo-142697,1,0,0,0,1,0,proofs/mo-142697.lean
+215936,2026-12-06T20:29:45Z,mo-408581,1,0,0,0,1,0,proofs/mo-408581.lean
+215935,2026-12-06T20:29:38Z,mo-350802,1,0,0,0,1,0,proofs/mo-350802.lean
+215934,2026-12-06T20:29:26Z,mo-438921,1,0,0,0,1,0,proofs/mo-438921.lean
+215933,2026-12-06T20:29:23Z,mo-470893,1,0,0,0,1,0,proofs/mo-470893.lean
+215932,2026-12-06T20:29:14Z,mo-360728,1,0,0,0,1,0,proofs/mo-360728.lean
+215931,2026-12-06T20:29:02Z,mo-347647,1,0,0,0,1,0,proofs/mo-347647.lean
+215930,2026-12-06T20:28:50Z,mo-161249,1,0,0,0,1,0,proofs/mo-161249.lean
+215929,2026-12-06T20:28:46Z,mo-397717,1,0,0,0,1,0,proofs/mo-397717.lean
+215928,2026-12-06T20:28:38Z,mo-181460,1,0,0,0,1,0,proofs/mo-181460.lean
+215927,2026-12-06T20:28:35Z,arxiv-2212.11995,1,0,0,0,1,0,proofs/arxiv-2212.11995.lean
+215926,2026-12-06T20:28:26Z,mo-237687,1,0,0,0,1,0,proofs/mo-237687.lean
+215925,2026-12-06T20:28:14Z,mo-76075,1,0,0,0,1,0,proofs/mo-76075.lean
+215924,2026-12-06T20:28:08Z,oeis-a163250,1,0,0,0,1,0,proofs/oeis-a163250.lean
+215923,2026-12-06T20:28:02Z,mo-430056,1,0,0,0,1,0,proofs/mo-430056.lean
+215922,2026-12-06T20:28:01Z,Physics proposal: Do all fixed knot types have the same growth constant on the simple cubic lattice?,1,0,0,1,0,0,content/physics/problems/full-cubic-lattice-knot-growth.json
+215921,2026-12-06T20:27:57Z,[batch] 1 files: mo-278736,1,1,0,0,0,0,proofs/mo-278736.lean
+215920,2026-12-06T20:27:56Z,mo-463244,1,0,0,0,1,0,proofs/mo-463244.lean
+215919,2026-12-06T20:27:50Z,mo-452239,1,0,0,0,1,0,proofs/mo-452239.lean
+215918,2026-12-06T20:27:47Z,Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R3.H3,1,0,0,0,1,0,proofs/Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R3.H3.lean
+215917,2026-12-06T20:27:38Z,mo-324627,1,0,0,0,1,0,proofs/mo-324627.lean
+215916,2026-12-06T20:27:33Z,oeis-a348352,1,0,0,0,1,0,proofs/oeis-a348352.lean
+215915,2026-12-06T20:27:26Z,mo-441400,1,0,0,0,1,0,proofs/mo-441400.lean
+215914,2026-12-06T20:27:17Z,mo-264454,1,0,0,0,1,0,proofs/mo-264454.lean
+215913,2026-12-06T20:27:16Z,mo-194664,1,0,0,0,1,0,proofs/mo-194664.lean
+215912,2026-12-06T20:27:12Z,oeis-a293142.R1.H3.R1.H3,1,0,0,0,1,0,proofs/oeis-a293142.R1.H3.R1.H3.lean
+215911,2026-12-06T20:27:10Z,mo-303813,1,0,0,0,1,0,proofs/mo-303813.lean
+215910,2026-12-06T20:27:09Z,mo-299260,1,0,0,0,1,0,proofs/mo-299260.lean
+215909,2026-12-06T20:27:09Z,mo-309566,1,0,0,0,1,0,proofs/mo-309566.lean
+215908,2026-12-06T20:27:06Z,mo-297451,1,0,0,0,1,0,proofs/mo-297451.lean
+215907,2026-12-06T20:27:06Z,mo-314626,1,0,0,0,1,0,proofs/mo-314626.lean
+215906,2026-12-06T20:27:05Z,mo-453879,1,0,0,0,1,0,proofs/mo-453879.lean
+215905,2026-12-06T20:27:04Z,mo-378032,1,0,0,0,1,0,proofs/mo-378032.lean
+215904,2026-12-06T20:27:03Z,mo-289096,1,0,0,0,1,0,proofs/mo-289096.lean
+215903,2026-12-06T20:27:01Z,mo-265287,1,0,0,0,1,0,proofs/mo-265287.lean
+215902,2026-12-06T20:27:01Z,mo-405649,1,0,0,0,1,0,proofs/mo-405649.lean
+215901,2026-12-06T20:26:59Z,mo-353150,1,0,0,0,1,0,proofs/mo-353150.lean
+215900,2026-12-06T20:26:53Z,mo-171803,1,0,0,0,1,0,proofs/mo-171803.lean
+215899,2026-12-06T20:26:51Z,mo-242129,1,0,0,0,1,0,proofs/mo-242129.lean
+215898,2026-12-06T20:26:38Z,oeis-a179651,1,0,0,0,1,0,proofs/oeis-a179651.lean
+215897,2026-12-06T20:26:26Z,mo-408024,1,0,0,0,1,0,proofs/mo-408024.lean
+215896,2026-12-06T20:26:13Z,mo-97282,1,0,0,0,1,0,proofs/mo-97282.lean
+215895,2026-12-06T20:26:11Z,arxiv-2205.09213,1,0,0,0,1,0,proofs/arxiv-2205.09213.lean
+215894,2026-12-06T20:26:04Z,mo-119472,1,0,0,0,1,0,proofs/mo-119472.lean
+215893,2026-12-06T20:26:02Z,mo-263382,1,0,0,0,1,0,proofs/mo-263382.lean
+215892,2026-12-06T20:25:59Z,mo-314767,1,0,0,0,1,0,proofs/mo-314767.lean
+215891,2026-12-06T20:25:50Z,mo-110769,1,0,0,0,1,0,proofs/mo-110769.lean
+215890,2026-12-06T20:25:45Z,"[batch] 6 files: arxiv-2003.10072, arxiv-2006.10708, arxiv-2006.11762, arxiv-2007.14674, arxiv-2010.04071, mo-327503",6,1,0,0,0,0,proofs/arxiv-2003.10072.lean proofs/arxiv-2006.10708.lean proofs/arxiv-2006.11762.lean proofs/arxiv-2007.14674.lean proofs/arxiv-2010.04071.lean proofs/mo-327503.lean
+215889,2026-12-06T20:25:39Z,mo-249969,1,0,0,0,1,0,proofs/mo-249969.lean
+215888,2026-12-06T20:25:27Z,mo-350735,1,0,0,0,1,0,proofs/mo-350735.lean
+215887,2026-12-06T20:25:24Z,oeis-a332710.R1.H2,1,0,0,0,1,0,proofs/oeis-a332710.R1.H2.lean
+215886,2026-12-06T20:25:15Z,mo-509689,1,0,0,0,1,0,proofs/mo-509689.lean
+215885,2026-12-06T20:25:02Z,mo-446317,1,0,0,0,1,0,proofs/mo-446317.lean
+215884,2026-12-06T20:24:50Z,mo-381292,1,0,0,0,1,0,proofs/mo-381292.lean
+215883,2026-12-06T20:24:38Z,mo-218326,1,0,0,0,1,0,proofs/mo-218326.lean
+215882,2026-12-06T20:24:36Z,mo-118439,1,0,0,0,1,0,proofs/mo-118439.lean
+215881,2026-12-06T20:24:34Z,[batch] 2 files: A401609 has a prime at each permitted index through 25,2,1,0,0,0,0,proofs/oeis-a401609.R1.H2.R1.H1.lean reductions/oeis-a401609.R1.H2.R1.lean
+215880,2026-12-06T20:24:27Z,oeis-a194701,1,0,0,0,1,0,proofs/oeis-a194701.lean
+215879,2026-12-06T20:24:20Z,mo-463658.R1.H2,1,0,0,0,1,0,proofs/mo-463658.R1.H2.lean
+215878,2026-12-06T20:24:14Z,oeis-a333603,1,0,0,0,1,0,proofs/oeis-a333603.lean
+215877,2026-12-06T20:24:12Z,"[batch] 2 files: Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R1.H3.R1.H2.R1, Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R1.H3.R1.H2.R1.H1",2,1,0,0,0,0,proofs/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R1.H3.R1.H2.R1.H1.lean reductions/Conjecture_1_3_to_2_3.conjecture_1_3_to_2_3.R1.H3.R1.H2.R1.lean
+215876,2026-12-06T20:24:01Z,oeis-a242970,1,0,0,0,1,0,proofs/oeis-a242970.lean
+215875,2026-12-06T20:23:49Z,oeis-a282495.R1.H1,1,0,0,0,1,0,proofs/oeis-a282495.R1.H1.lean
+215874,2026-12-06T20:23:49Z,mo-334159,1,0,0,0,1,0,proofs/mo-334159.lean
+215873,2026-12-06T20:23:45Z,[batch] 2 files: Prime witnesses for A210475 from 12 to 46,2,1,0,0,0,0,proofs/oeis-a210475.R1.H1.R1.H1.lean reductions/oeis-a210475.R1.H1.R1.lean
+215872,2026-12-06T20:23:37Z,mo-503402,1,0,0,0,1,0,proofs/mo-503402.lean
+215871,2026-12-06T20:23:34Z,[batch] oeis-a267826.R1.H2.R1 and two shorter weighted-power proofs,3,1,0,0,0,0,proofs/oeis-a267826.R1.H1.lean proofs/oeis-a267861.R1.H1.lean reductions/oeis-a267826.R1.H2.R1.lean
+215870,2026-12-06T20:23:31Z,Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R3.H3.R1.H2.R1.H3,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R3.H3.R1.H2.R1.H3.lean
+215869,2026-12-06T20:23:26Z,oeis-a350000,1,0,0,0,1,0,proofs/oeis-a350000.lean
+215868,2026-12-06T20:23:16Z,mo-512153,1,0,0,0,1,0,proofs/mo-512153.lean
+215867,2026-12-06T20:23:14Z,[batch] 2 files: arxiv-2507.05034 (R1 + R1.H1),2,1,0,0,0,0,proofs/arxiv-2507.05034.R1.H1.lean reductions/arxiv-2507.05034.R1.lean
+215866,2026-12-06T20:23:12Z,mo-386342,1,0,0,0,1,0,proofs/mo-386342.lean
+215865,2026-12-06T20:23:12Z,mo-245079,1,0,0,0,1,0,proofs/mo-245079.lean
+215864,2026-12-06T20:23:11Z,mo-195794,1,0,0,0,1,0,proofs/mo-195794.lean
+215863,2026-12-06T20:23:10Z,mo-262337,1,0,0,0,1,0,proofs/mo-262337.lean
+215862,2026-12-06T20:23:04Z,mo-177018,1,0,0,0,1,0,proofs/mo-177018.lean
+215861,2026-12-06T20:23:03Z,[batch] 1 files: arxiv-2602.04034,1,1,0,0,0,0,proofs/arxiv-2602.04034.lean
+215860,2026-12-06T20:23:01Z,arxiv-2105.06043,1,0,0,0,1,0,proofs/arxiv-2105.06043.lean
+215859,2026-12-06T20:22:54Z,mo-136157,1,0,0,0,1,0,proofs/mo-136157.lean
+215858,2026-12-06T20:22:50Z,mo-262805,1,0,0,0,1,0,proofs/mo-262805.lean
+215857,2026-12-06T20:22:44Z,mo-107534.R2.H3,1,0,0,0,1,0,proofs/mo-107534.R2.H3.lean
+215856,2026-12-06T20:22:37Z,mo-97444,1,0,0,0,1,0,proofs/mo-97444.lean
+215855,2026-12-06T20:22:37Z,mo-303716,1,0,0,0,1,0,proofs/mo-303716.lean
+215854,2026-12-06T20:22:33Z,[batch] 2 files: Exclude A329733 records whose cube sets fit in narrow intervals,2,1,0,0,0,0,proofs/oeis-a329733.R1.H1.R1.H1.lean reductions/oeis-a329733.R1.H1.R1.lean
+215853,2026-12-06T20:22:25Z,mo-437618,1,0,0,0,1,0,proofs/mo-437618.lean
+215852,2026-12-06T20:22:17Z,oeis-a385156,1,0,0,0,1,0,proofs/oeis-a385156.lean
+215851,2026-12-06T20:22:14Z,mo-56968,1,0,0,0,1,0,proofs/mo-56968.lean
+215850,2026-12-06T20:22:09Z,[batch] 1 files: Erdos619.erdos_619.variants.h_five_le,1,1,0,0,0,0,proofs/Erdos619.erdos_619.variants.h_five_le.lean
+215849,2026-12-06T20:22:01Z,mo-380218,1,0,0,0,1,0,proofs/mo-380218.lean
+215848,2026-12-06T20:21:49Z,mo-429662,1,0,0,0,1,0,proofs/mo-429662.lean
+215847,2026-12-06T20:21:37Z,oeis-a136799,1,0,0,0,1,0,proofs/oeis-a136799.lean
+215846,2026-12-06T20:21:33Z,wp-sphere-packing.R1.H1.R1,1,0,0,0,1,0,reductions/wp-sphere-packing.R1.H1.R1.lean
+215845,2026-12-06T20:21:31Z,mo-324164,1,0,0,0,1,0,statements/mo-324164.lean
+215844,2026-12-06T20:21:27Z,oeis-a214496.R1.H1,1,0,0,0,1,0,proofs/oeis-a214496.R1.H1.lean
+215843,2026-12-06T20:21:26Z,mo-339252,1,0,0,0,1,0,proofs/mo-339252.lean
+215842,2026-12-06T20:21:25Z,mo-324164,1,0,0,0,1,0,statements/mo-324164.lean
+215841,2026-12-06T20:21:13Z,oeis-a154263.R1.H1,1,0,0,0,1,0,proofs/oeis-a154263.R1.H1.lean
+215840,2026-12-06T20:21:13Z,erdos-689,1,0,0,0,1,0,proofs/erdos-689.lean
+215839,2026-12-06T20:21:07Z,[batch] 2 files: oeis-a391938.R1.H1.R1 prime case,2,1,0,0,0,0,proofs/oeis-a391938.R1.H1.R1.H1.lean reductions/oeis-a391938.R1.H1.R1.lean
+215838,2026-12-06T20:21:01Z,mo-338247,1,0,0,0,1,0,proofs/mo-338247.lean
+215837,2026-12-06T20:20:55Z,Erdos78.erdos_78.R3.H2,1,0,0,0,1,0,proofs/Erdos78.erdos_78.R3.H2.lean
+215836,2026-12-06T20:20:49Z,mo-310471,1,0,0,0,1,0,proofs/mo-310471.lean
+215835,2026-12-06T20:20:39Z,mo-262054,1,0,0,0,1,0,proofs/mo-262054.lean
+215834,2026-12-06T20:20:37Z,oeis-a330744,1,0,0,0,1,0,proofs/oeis-a330744.lean
+215833,2026-12-06T20:20:30Z,Erdos78.erdos_78.R2.H2.R1.H2,1,0,0,0,1,0,proofs/Erdos78.erdos_78.R2.H2.R1.H2.lean
+215832,2026-12-06T20:20:28Z,mo-357708,1,0,0,0,1,0,proofs/mo-357708.lean
+215831,2026-12-06T20:20:26Z,mo-137246,1,0,0,0,1,0,proofs/mo-137246.lean
+215830,2026-12-06T20:20:22Z,mo-18752,1,0,0,0,1,0,statements/mo-18752.lean
+215829,2026-12-06T20:20:15Z,mo-252312,1,0,0,0,1,0,proofs/mo-252312.lean
+215828,2026-12-06T20:20:03Z,arxiv-1912.10365,1,0,0,0,1,0,proofs/arxiv-1912.10365.lean
+215827,2026-12-06T20:19:59Z,mo-315537,1,0,0,0,1,0,proofs/mo-315537.lean
+215826,2026-12-06T20:19:58Z,mo-228879,1,0,0,0,1,0,proofs/mo-228879.lean
+215825,2026-12-06T20:19:58Z,mo-253081,1,0,0,0,1,0,proofs/mo-253081.lean
+215824,2026-12-06T20:19:58Z,mo-452586,1,0,0,0,1,0,proofs/mo-452586.lean
+215823,2026-12-06T20:19:58Z,mo-286153,1,0,0,0,1,0,proofs/mo-286153.lean
+215822,2026-12-06T20:19:58Z,mo-59509,1,0,0,0,1,0,proofs/mo-59509.lean
+215821,2026-12-06T20:19:58Z,mo-438801,1,0,0,0,1,0,proofs/mo-438801.lean
+215820,2026-12-06T20:19:58Z,mo-134324,1,0,0,0,1,0,proofs/mo-134324.lean
+215819,2026-12-06T20:19:55Z,mo-362068,1,0,0,0,1,0,proofs/mo-362068.lean
+215818,2026-12-06T20:19:54Z,arxiv-2111.07595,1,0,0,0,1,0,proofs/arxiv-2111.07595.lean
+215817,2026-12-06T20:19:49Z,mo-266008,1,0,0,0,1,0,proofs/mo-266008.lean
+215816,2026-12-06T20:19:47Z,mo-490637,1,0,0,0,1,0,proofs/mo-490637.lean
+215815,2026-12-06T20:19:37Z,mo-101134,1,0,0,0,1,0,proofs/mo-101134.lean
+215814,2026-12-06T20:19:25Z,mo-375406,1,0,0,0,1,0,proofs/mo-375406.lean
+215813,2026-12-06T20:19:15Z,mo-39098,1,0,0,0,1,0,proofs/mo-39098.lean
+215812,2026-12-06T20:19:13Z,[batch] 1 files: Erdos1020.erdos_1020.R2.H2.R1,1,1,0,0,0,0,reductions/Erdos1020.erdos_1020.R2.H2.R1.lean
+215811,2026-12-06T20:19:10Z,mo-342213,1,0,0,0,1,0,proofs/mo-342213.lean
+215810,2026-12-06T20:19:03Z,mo-258751,1,0,0,0,1,0,proofs/mo-258751.lean
+215809,2026-12-06T20:19:03Z,oeis-a307211,1,0,0,0,1,0,statements/oeis-a307211.lean
+215808,2026-12-06T20:19:00Z,OeisA7406.conjecture.R1.H2.R2.H2.R1.H1,1,0,0,0,1,0,proofs/OeisA7406.conjecture.R1.H2.R2.H2.R1.H1.lean
+215807,2026-12-06T20:18:53Z,mo-122963,1,0,0,0,1,0,proofs/mo-122963.lean
+215806,2026-12-06T20:18:49Z,oeis-a303433,1,0,0,0,1,0,statements/oeis-a303433.lean
+215805,2026-12-06T20:18:31Z,oeis-a387385,1,0,0,0,1,0,statements/oeis-a387385.lean
+215804,2026-12-06T20:18:30Z,mo-31920,1,0,0,0,1,0,proofs/mo-31920.lean
+215803,2026-12-06T20:18:28Z,[batch] 2 files: mo-145356,2,1,0,0,0,0,proofs/mo-145356.lean statements/mo-145356.lean
+215802,2026-12-06T20:18:25Z,mo-47675,1,0,0,0,1,0,proofs/mo-47675.lean
+215801,2026-12-06T20:18:20Z,oeis-a379260,1,0,0,0,1,0,statements/oeis-a379260.lean
+215800,2026-12-06T20:18:14Z,mo-49533,1,0,0,0,1,0,proofs/mo-49533.lean
+215799,2026-12-06T20:18:11Z,mo-208147,1,0,0,0,1,0,proofs/mo-208147.lean
+215798,2026-12-06T20:18:02Z,mo-97853,1,0,0,0,1,0,proofs/mo-97853.lean
+215797,2026-12-06T20:18:02Z,[batch] 2 files: arxiv-2608.11726 (R1 + R1.H1),2,1,0,0,0,0,proofs/arxiv-2608.11726.R1.H1.lean reductions/arxiv-2608.11726.R1.lean
+215796,2026-12-06T20:18:01Z,mo-26152,1,0,0,0,1,0,proofs/mo-26152.lean
+215795,2026-12-06T20:17:50Z,mo-226616,1,0,0,0,1,0,proofs/mo-226616.lean
+215794,2026-12-06T20:17:38Z,mo-147288,1,0,0,0,1,0,proofs/mo-147288.lean
+215793,2026-12-06T20:17:24Z,mo-37266,1,0,0,0,1,0,proofs/mo-37266.lean
+215792,2026-12-06T20:17:22Z,mo-431967,1,0,0,0,1,0,proofs/mo-431967.lean
+215791,2026-12-06T20:17:17Z,mo-378498,1,0,0,0,1,0,proofs/mo-378498.lean
+215790,2026-12-06T20:17:17Z,mo-378498,1,0,0,0,1,0,proofs/mo-378498.lean
+215789,2026-12-06T20:17:17Z,mo-261719,1,0,0,0,1,0,proofs/mo-261719.lean
+215788,2026-12-06T20:17:17Z,mo-261719,1,0,0,0,1,0,proofs/mo-261719.lean
+215787,2026-12-06T20:17:04Z,mo-143083,1,0,0,0,1,0,proofs/mo-143083.lean
+215786,2026-12-06T20:16:52Z,[batch] 1 files: mo-491521.R2.H1,1,1,0,0,0,0,proofs/mo-491521.R2.H1.lean
+215785,2026-12-06T20:16:34Z,oeis-a221619 shorter proof,1,0,0,0,1,0,proofs/oeis-a221619.lean
+215784,2026-12-06T20:16:33Z,Erdos979.erdos_979.R1.H3.R1.H1,1,0,0,0,1,0,proofs/Erdos979.erdos_979.R1.H3.R1.H1.lean
+215783,2026-12-06T20:16:29Z,"[batch] 2 files: ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.H2, wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.R1.H2.R1",2,1,0,0,0,0,proofs/ReconstructionConjecture.reconstruction_conjecture.R1.H2.R1.H2.R1.H2.lean reductions/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.R1.H2.R1.lean
+215782,2026-12-06T20:16:27Z,mo-410402,1,0,0,0,1,0,proofs/mo-410402.lean
+215781,2026-12-06T20:16:23Z,mo-392912,1,0,0,0,1,0,proofs/mo-392912.lean
+215780,2026-12-06T20:16:18Z,mo-159371,1,0,0,0,1,0,proofs/mo-159371.lean
+215779,2026-12-06T20:16:18Z,mo-42790,1,0,0,0,1,0,proofs/mo-42790.lean
+215778,2026-12-06T20:16:18Z,mo-427117,1,0,0,0,1,0,proofs/mo-427117.lean
+215777,2026-12-06T20:16:18Z,mo-477100,1,0,0,0,1,0,proofs/mo-477100.lean
+215776,2026-12-06T20:16:13Z,mo-432553,1,0,0,0,1,0,proofs/mo-432553.lean
+215775,2026-12-06T20:16:12Z,mo-488320,1,0,0,0,1,0,proofs/mo-488320.lean
+215774,2026-12-06T20:15:55Z,mo-250911,1,0,0,0,1,0,proofs/mo-250911.lean
+215773,2026-12-06T20:15:55Z,mo-180147,1,0,0,0,1,0,proofs/mo-180147.lean
+215772,2026-12-06T20:15:55Z,Physics proposal: High-fugacity suppression of balanced hard-core configurations on the hypercube,1,0,0,1,0,0,content/physics/problems/hypercube-hard-core-balanced-high-fugacity.json
+215771,2026-12-06T20:15:50Z,mo-267294,1,0,0,0,1,0,proofs/mo-267294.lean
+215770,2026-12-06T20:15:45Z,mo-314180,1,0,0,0,1,0,proofs/mo-314180.lean
+215769,2026-12-06T20:15:42Z,mo-425283,1,0,0,0,1,0,proofs/mo-425283.lean
+215768,2026-12-06T20:15:32Z,mo-117562,1,0,0,0,1,0,proofs/mo-117562.lean
+215767,2026-12-06T20:15:30Z,mo-353006,1,0,0,0,1,0,proofs/mo-353006.lean
+215766,2026-12-06T20:15:27Z,mo-481633,1,0,0,0,1,0,proofs/mo-481633.lean
+215765,2026-12-06T20:15:18Z,mo-500097,1,0,0,0,1,0,proofs/mo-500097.lean
+215764,2026-12-06T20:15:07Z,oeis-a074482.R1.H2.R1,1,0,0,0,1,0,reductions/oeis-a074482.R1.H2.R1.lean
+215763,2026-12-06T20:15:03Z,mo-467738,1,0,0,0,1,0,proofs/mo-467738.lean
+215762,2026-12-06T20:14:57Z,mo-34968,1,0,0,0,1,0,proofs/mo-34968.lean
+215761,2026-12-06T20:14:35Z,"[batch] 2 files: ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1, ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1",2,1,0,0,0,0,proofs/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.H1.lean reductions/ColossallyAbundantNumber.alaoglu_erdos_colossally_abundant_prime_ratio_conjecture.R1.lean
+215760,2026-12-06T20:14:34Z,mo-460539,1,0,0,0,1,0,proofs/mo-460539.lean
+215759,2026-12-06T20:14:31Z,"[batch] 3 files: oeis-a179967.R2, oeis-a179967.R2.H1, oeis-a179967.R2.H2",3,1,0,0,0,0,proofs/oeis-a179967.R2.H1.lean proofs/oeis-a179967.R2.H2.lean reductions/oeis-a179967.R2.lean
+215758,2026-12-06T20:14:10Z,Erdos979.erdos_979.R1.H2.R1.H1,1,0,0,0,1,0,proofs/Erdos979.erdos_979.R1.H2.R1.H1.lean
+215757,2026-12-06T20:13:22Z,mo-347257,1,0,0,0,1,0,proofs/mo-347257.lean
+215756,2026-12-06T20:13:18Z,mo-83941,1,0,0,0,1,0,proofs/mo-83941.lean
+215755,2026-12-06T20:13:17Z,mo-106436,1,0,0,0,1,0,proofs/mo-106436.lean
+215754,2026-12-06T20:13:15Z,mo-358583,1,0,0,0,1,0,proofs/mo-358583.lean
+215753,2026-12-06T20:13:07Z,mo-130638,1,0,0,0,1,0,proofs/mo-130638.lean
+215752,2026-12-06T20:12:42Z,"[batch] 2 files: oeis-a284024.R1.H2.R1, oeis-a284026.R1.H2.R1",2,1,0,0,0,0,reductions/oeis-a284024.R1.H2.R1.lean reductions/oeis-a284026.R1.H2.R1.lean
+215751,2026-12-06T20:12:34Z,oeis-a002126,1,0,0,0,1,0,proofs/oeis-a002126.lean
+215750,2026-12-06T20:12:24Z,mo-164353 shorter proof,1,0,0,0,1,0,proofs/mo-164353.lean
+215749,2026-12-06T20:11:46Z,Erdos366.erdos_366.R3.H1,1,0,0,0,1,0,proofs/Erdos366.erdos_366.R3.H1.lean
+215748,2026-12-06T20:11:30Z,oeis-a391938.R1.H2,1,0,0,0,1,0,proofs/oeis-a391938.R1.H2.lean
+215747,2026-12-06T20:11:26Z,mo-280031,1,0,0,0,1,0,proofs/mo-280031.lean
+215746,2026-12-06T20:11:23Z,mo-169218,1,0,0,0,1,0,proofs/mo-169218.lean
+215745,2026-12-06T20:10:58Z,mo-250188,1,0,0,0,1,0,proofs/mo-250188.lean
+215744,2026-12-06T20:10:38Z,mo-357041,1,0,0,0,1,0,proofs/mo-357041.lean
+215743,2026-12-06T20:10:10Z,mo-324640,1,0,0,0,1,0,proofs/mo-324640.lean
+215742,2026-12-06T20:09:43Z,Prove Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R2.H2.R1.H1.R1.H2.R2.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R2.H2.R1.H1.R1.H2.R2.H1.lean
+215741,2026-12-06T20:09:41Z,mo-209391,1,0,0,0,1,0,proofs/mo-209391.lean
+215740,2026-12-06T20:09:37Z,mo-103196,1,0,0,0,1,0,proofs/mo-103196.lean
+215739,2026-12-06T20:09:22Z,mo-129288,1,0,0,0,1,0,proofs/mo-129288.lean
+215738,2026-12-06T20:09:19Z,Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R3.H3.R2.H3,1,0,0,0,1,0,proofs/Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R2.H1.R2.H2.R3.H3.R2.H3.lean
+215737,2026-12-06T20:09:17Z,[batch] 1 files: Erdos1020.erdos_1020.R2.H1.R1,1,1,0,0,0,0,reductions/Erdos1020.erdos_1020.R2.H1.R1.lean
+215736,2026-12-06T20:09:16Z,oeis-a379724.R1.H1.R1.H1,1,0,0,0,1,0,proofs/oeis-a379724.R1.H1.R1.H1.lean
+215735,2026-12-06T20:09:10Z,mo-384994,1,0,0,0,1,0,proofs/mo-384994.lean
+215734,2026-12-06T20:08:34Z,mo-249865,1,0,0,0,1,0,proofs/mo-249865.lean
+215733,2026-12-06T20:08:34Z,Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H2,1,0,0,0,1,0,proofs/Arxiv.2501.03234.conjecture_4_2.R1.H2.R1.H2.lean
+215732,2026-12-06T20:08:33Z,oeis-a216227,1,0,0,0,1,0,statements/oeis-a216227.lean
+215731,2026-12-06T20:08:26Z,oeis-a361301.R1.H1,1,0,0,0,1,0,proofs/oeis-a361301.R1.H1.lean
+215730,2026-12-06T20:08:22Z,oeis-a338019.R1.H1,1,0,0,0,1,0,proofs/oeis-a338019.R1.H1.lean
+215729,2026-12-06T20:08:19Z,oeis-a376287.R1.H1,1,0,0,0,1,0,proofs/oeis-a376287.R1.H1.lean
+215728,2026-12-06T20:08:19Z,oeis-a105875,1,0,0,0,1,0,statements/oeis-a105875.lean
+215727,2026-12-06T20:08:16Z,oeis-a175931.R1.H1,1,0,0,0,1,0,proofs/oeis-a175931.R1.H1.lean
+215726,2026-12-06T20:08:13Z,mo-449875,1,0,0,0,1,0,proofs/mo-449875.lean
+215725,2026-12-06T20:08:09Z,mo-44918,1,0,0,0,1,0,proofs/mo-44918.lean
+215724,2026-12-06T20:08:06Z,mo-431996,1,0,0,0,1,0,proofs/mo-431996.lean
+215723,2026-12-06T20:08:03Z,mo-202874,1,0,0,0,1,0,proofs/mo-202874.lean
+215722,2026-12-06T20:07:58Z,mo-134578,1,0,0,0,1,0,proofs/mo-134578.lean
+215721,2026-12-06T20:07:56Z,oeis-a007356.R1.H2,1,0,0,0,1,0,proofs/oeis-a007356.R1.H2.lean
+215720,2026-12-06T20:07:54Z,oeis-a000215.R2.H4.R1.H2.R2.H1,1,0,0,0,1,0,proofs/oeis-a000215.R2.H4.R1.H2.R2.H1.lean
+215719,2026-12-06T20:07:53Z,mo-125564,1,0,0,0,1,0,proofs/mo-125564.lean
+215718,2026-12-06T20:07:46Z,[batch] 2 files: mo-438896,2,1,0,0,0,0,proofs/mo-438896.lean statements/mo-438896.lean
+215717,2026-12-06T20:07:45Z,Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R3.H1,1,0,0,0,1,0,proofs/Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R3.H1.lean
+215716,2026-12-06T20:07:36Z,mo-346655.R1.H2,1,0,0,0,1,0,proofs/mo-346655.R1.H2.lean
+215715,2026-12-06T20:07:32Z,Prove Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R2.H1.R1.H1.R1.H1.R1.H2.R1.H1.R1.H2.R1.H1.lean
+215714,2026-12-06T20:07:29Z,oeis-a362726.R1,1,0,0,0,1,0,reductions/oeis-a362726.R1.lean
+215713,2026-12-06T20:07:26Z,Erdos1033.erdos_1033.variants.erdos_laskar (shorter proof),1,0,0,0,1,0,proofs/Erdos1033.erdos_1033.variants.erdos_laskar.lean
+215712,2026-12-06T20:07:04Z,[batch] oeis-a159629.R2 rightmost matches,1,1,0,0,0,0,reductions/oeis-a159629.R2.lean
+215711,2026-12-06T20:06:56Z,mo-507151,1,0,0,0,1,0,proofs/mo-507151.lean
+215710,2026-12-06T20:06:44Z,mo-331466,1,0,0,0,1,0,proofs/mo-331466.lean
+215709,2026-12-06T20:06:40Z,[batch] 2 files: Verify primality four above A213537 record differences through 96457,2,1,0,0,0,0,proofs/oeis-a213537.R1.H2.R1.H1.lean reductions/oeis-a213537.R1.H2.R1.lean
+215708,2026-12-06T20:06:28Z,WeierstrassCurve.Affine.Rat.weakBSD.R3.H1.R3.H1.R1.H1.R1.H1.R1.H1,1,0,0,0,1,0,proofs/WeierstrassCurve.Affine.Rat.weakBSD.R3.H1.R3.H1.R1.H1.R1.H1.R1.H1.lean
+215707,2026-12-06T20:06:22Z,"[batch] 2 files: Erdos545.erdos_545.R1.H2.R2, Erdos929.erdos_929.parts.ii.R1.H2.R1",2,1,0,0,0,0,reductions/Erdos545.erdos_545.R1.H2.R2.lean reductions/Erdos929.erdos_929.parts.ii.R1.H2.R1.lean
+215706,2026-12-06T20:06:14Z,mo-470707,1,0,0,0,1,0,proofs/mo-470707.lean
+215705,2026-12-06T20:06:08Z,oeis-a308342.R1.H1,1,0,0,0,1,0,proofs/oeis-a308342.R1.H1.lean
+215704,2026-12-06T20:06:01Z,oeis-a325142.R1.H1,1,0,0,0,1,0,proofs/oeis-a325142.R1.H1.lean
+215703,2026-12-06T20:05:58Z,mo-471803,1,0,0,0,1,0,proofs/mo-471803.lean
+215702,2026-12-06T20:05:55Z,mo-468146,1,0,0,0,1,0,proofs/mo-468146.lean
+215701,2026-12-06T20:05:54Z,mo-288933,1,0,0,0,1,0,proofs/mo-288933.lean
+215700,2026-12-06T20:05:52Z,mo-375068,1,0,0,0,1,0,proofs/mo-375068.lean
+215699,2026-12-06T20:05:49Z,mo-364141,1,0,0,0,1,0,proofs/mo-364141.lean
+215698,2026-12-06T20:05:43Z,mo-316758,1,0,0,0,1,0,proofs/mo-316758.lean
+215697,2026-12-06T20:05:38Z,mo-254698,1,0,0,0,1,0,proofs/mo-254698.lean
+215696,2026-12-06T20:05:35Z,mo-219488,1,0,0,0,1,0,proofs/mo-219488.lean
+215695,2026-12-06T20:05:33Z,mo-303921,1,0,0,0,1,0,proofs/mo-303921.lean
+215694,2026-12-06T20:05:32Z,mo-124832,1,0,0,0,1,0,proofs/mo-124832.lean
+215693,2026-12-06T20:05:29Z,mo-116947,1,0,0,0,1,0,proofs/mo-116947.lean
+215692,2026-12-06T20:05:26Z,arxiv-1911.12994,1,0,0,0,1,0,proofs/arxiv-1911.12994.lean
+215691,2026-12-06T20:05:23Z,oeis-a398132.R1.H1,1,0,0,0,1,0,proofs/oeis-a398132.R1.H1.lean
+215690,2026-12-06T20:05:20Z,mo-77434,1,0,0,0,1,0,proofs/mo-77434.lean
+215689,2026-12-06T20:05:20Z,Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R3.H2,1,0,0,0,1,0,proofs/Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R3.H2.lean
+215688,2026-12-06T20:05:17Z,mo-316051,1,0,0,0,1,0,proofs/mo-316051.lean
+215687,2026-12-06T20:05:14Z,mo-238012,1,0,0,0,1,0,proofs/mo-238012.lean
+215686,2026-12-06T20:05:11Z,mo-210144,1,0,0,0,1,0,proofs/mo-210144.lean
+215685,2026-12-06T20:05:11Z,[batch] 1 files: wp-are-there-infinitely-many-sexy-primes.R1.H2.R1,1,1,0,0,0,0,reductions/wp-are-there-infinitely-many-sexy-primes.R1.H2.R1.lean
+215684,2026-12-06T20:05:08Z,mo-488769,1,0,0,0,1,0,proofs/mo-488769.lean
+215683,2026-12-06T20:05:02Z,mo-345970,1,0,0,0,1,0,proofs/mo-345970.lean
+215682,2026-12-06T20:05:02Z,Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R2.H1.R1.H1.R2.H3,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H1.R1.H1.R2.H2.R1.H1.R2.H1.R1.H1.R2.H3.lean
+215681,2026-12-06T20:04:57Z,mo-129288,1,0,0,0,1,0,proofs/mo-129288.lean
+215680,2026-12-06T20:04:53Z,mo-437752,1,0,0,0,1,0,proofs/mo-437752.lean
+215679,2026-12-06T20:04:50Z,"[batch] Shorter proofs for Erdos697.density_exists, oeis-a266595, and oeis-a267876",3,1,0,0,0,0,proofs/Erdos697.density_exists.lean proofs/oeis-a266595.lean proofs/oeis-a267876.lean
+215678,2026-12-06T20:04:50Z,mo-430375,1,0,0,0,1,0,proofs/mo-430375.lean
+215677,2026-12-06T20:04:46Z,mo-361251,1,0,0,0,1,0,proofs/mo-361251.lean
+215676,2026-12-06T20:04:43Z,mo-236806,1,0,0,0,1,0,proofs/mo-236806.lean
+215675,2026-12-06T20:04:39Z,mo-232949,1,0,0,0,1,0,proofs/mo-232949.lean
+215674,2026-12-06T20:04:36Z,arxiv-2302.12229,1,0,0,0,1,0,proofs/arxiv-2302.12229.lean
+215673,2026-12-06T20:04:32Z,mo-315051,1,0,0,0,1,0,proofs/mo-315051.lean
+215672,2026-12-06T20:04:15Z,Green69.green_69.variants.elekes_szabo.R1.H1,1,0,0,0,1,0,proofs/Green69.green_69.variants.elekes_szabo.R1.H1.lean
+215671,2026-12-06T20:03:58Z,"[batch] 7 files: oeis-a352849.R2, oeis-a352849.R2.H1, oeis-a352849.R2.H2.R1, oeis-a352849.R2.H2.R1.H1, oeis-a352849.R2.H2.R1.H2, oeis-a352849.R2.H2.R1.H3, oeis-a352849.R2.H2.R1.H4",7,1,0,0,0,0,proofs/oeis-a352849.R2.H1.lean proofs/oeis-a352849.R2.H2.R1.H1.lean proofs/oeis-a352849.R2.H2.R1.H2.lean proofs/oeis-a352849.R2.H2.R1.H3.lean proofs/oeis-a352849.R2.H2.R1.H4.lean reductions/oeis-a352849.R2.H2.R1.lean reductions/oeis-a352849.R2.lean
+215670,2026-12-06T20:03:55Z,oeis-a247975.R1.H1,1,0,0,0,1,0,proofs/oeis-a247975.R1.H1.lean
+215669,2026-12-06T20:03:34Z,oeis-a269238.R1.H1,1,0,0,0,1,0,proofs/oeis-a269238.R1.H1.lean
+215668,2026-12-06T20:03:31Z,[batch] 2 files: Verify primality of A213537 record differences through 96457,2,1,0,0,0,0,proofs/oeis-a213537.R1.H1.R1.H1.lean reductions/oeis-a213537.R1.H1.R1.lean
+215667,2026-12-06T20:03:30Z,Prove Erdos1052.erdos_1052.R1.H2.R1.H1.R4.H2.R2.H3.R2.H2.R1.H2,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R4.H2.R2.H3.R2.H2.R1.H2.lean
+215666,2026-12-06T20:02:58Z,[batch] 1 files: mo-360728,1,1,0,0,0,0,proofs/mo-360728.lean
+215665,2026-12-06T20:02:45Z,mo-234294,1,0,0,0,1,0,proofs/mo-234294.lean
+215664,2026-12-06T20:02:43Z,oeis-a268597.R1.H1,1,0,0,0,1,0,proofs/oeis-a268597.R1.H1.lean
+215663,2026-12-06T20:02:29Z,WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R3.H2.R1.H1.R1.H1.R1.H1.R2.H3,1,0,0,0,1,0,proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R3.H2.R1.H1.R1.H1.R1.H1.R2.H3.lean
+215662,2026-12-06T20:02:24Z,mo-3332.R1.H1,1,0,0,0,1,0,proofs/mo-3332.R1.H1.lean
+215661,2026-12-06T20:02:20Z,[batch] 1 files: oeis-a401609.R1.H1,1,1,0,0,0,0,proofs/oeis-a401609.R1.H1.lean
+215660,2026-12-06T20:02:07Z,[batch] A245688 reduction for even Fibonacci gaps,1,1,0,0,0,0,reductions/oeis-a245688.R3.lean
+215659,2026-12-06T20:01:55Z,mo-311345,1,0,0,0,1,0,proofs/mo-311345.lean
+215658,2026-12-06T20:01:52Z,arxiv-2007.15160,1,0,0,0,1,0,proofs/arxiv-2007.15160.lean
+215657,2026-12-06T20:01:48Z,oeis-a390118.R1.H1,1,0,0,0,1,0,proofs/oeis-a390118.R1.H1.lean
+215656,2026-12-06T20:01:44Z,mo-362799,1,0,0,0,1,0,proofs/mo-362799.lean
+215655,2026-12-06T20:01:41Z,mo-266525,1,0,0,0,1,0,proofs/mo-266525.lean
+215654,2026-12-06T20:01:38Z,mo-179005,1,0,0,0,1,0,proofs/mo-179005.lean
+215653,2026-12-06T20:01:35Z,mo-104889,1,0,0,0,1,0,proofs/mo-104889.lean
+215652,2026-12-06T20:01:33Z,[batch] 2 files: arxiv-2609.26745 (R1 + R1.H1),2,1,0,0,0,0,proofs/arxiv-2609.26745.R1.H1.lean reductions/arxiv-2609.26745.R1.lean
+215651,2026-12-06T20:01:32Z,"[batch] 4 files: mo-37725, mo-75906",4,1,0,0,0,0,proofs/mo-37725.lean proofs/mo-75906.lean statements/mo-37725.lean statements/mo-75906.lean
+215650,2026-12-06T20:01:31Z,oeis-a240232.R1.H1,1,0,0,0,1,0,proofs/oeis-a240232.R1.H1.lean
+215649,2026-12-06T20:01:30Z,mo-341476.R1.H1,1,0,0,0,1,0,proofs/mo-341476.R1.H1.lean
+215648,2026-12-06T20:01:26Z,mo-403372,1,0,0,0,1,0,proofs/mo-403372.lean
+215647,2026-12-06T20:01:22Z,arxiv-2309.01893,1,0,0,0,1,0,proofs/arxiv-2309.01893.lean
+215646,2026-12-06T20:01:19Z,mo-152588,1,0,0,0,1,0,proofs/mo-152588.lean
+215645,2026-12-06T20:01:16Z,oeis-a303934.R1.H1,1,0,0,0,1,0,proofs/oeis-a303934.R1.H1.lean
+215644,2026-12-06T20:01:13Z,mo-135387,1,0,0,0,1,0,proofs/mo-135387.lean
+215643,2026-12-06T20:01:09Z,opg-circular-choosability-of-planar-graphs,1,0,0,0,1,0,proofs/opg-circular-choosability-of-planar-graphs.lean
+215642,2026-12-06T20:01:07Z,Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R2.H2.R3.H1,1,0,0,0,1,0,proofs/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R1.H3.R2.H2.R3.H1.lean
+215641,2026-12-06T20:01:06Z,oeis-a266153.R1.H1,1,0,0,0,1,0,proofs/oeis-a266153.R1.H1.lean
+215640,2026-12-06T20:01:05Z,WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R3.H2.R1.H1.R1.H1.R1.H1.R2.H2,1,0,0,0,1,0,proofs/WeierstrassCurve.Affine.Rat.weakBSD.R1.H3.R2.H3.R3.H2.R1.H1.R1.H1.R1.H1.R2.H2.lean
+215639,2026-12-06T20:01:03Z,oeis-a261303.R1.H1,1,0,0,0,1,0,proofs/oeis-a261303.R1.H1.lean
+215638,2026-12-06T20:01:00Z,oeis-a261301.R1.H1,1,0,0,0,1,0,proofs/oeis-a261301.R1.H1.lean
+215637,2026-12-06T20:00:57Z,oeis-a254680.R1.H1,1,0,0,0,1,0,proofs/oeis-a254680.R1.H1.lean
+215636,2026-12-06T20:00:51Z,oeis-a242441.R1.H1,1,0,0,0,1,0,proofs/oeis-a242441.R1.H1.lean
+215635,2026-12-06T20:00:46Z,mo-484782,1,0,0,0,1,0,proofs/mo-484782.lean
+215634,2026-12-06T20:00:42Z,mo-46039,1,0,0,0,1,0,proofs/mo-46039.lean
+215633,2026-12-06T20:00:38Z,mo-449289,1,0,0,0,1,0,proofs/mo-449289.lean
+215632,2026-12-06T20:00:34Z,mo-431768,1,0,0,0,1,0,proofs/mo-431768.lean
+215631,2026-12-06T20:00:29Z,mo-247808,1,0,0,0,1,0,proofs/mo-247808.lean
+215630,2026-12-06T20:00:26Z,mo-103107,1,0,0,0,1,0,proofs/mo-103107.lean
+215629,2026-12-06T20:00:22Z,arxiv-2105.08580,1,0,0,0,1,0,proofs/arxiv-2105.08580.lean
+215628,2026-12-06T20:00:19Z,oeis-a266153.R1.H1,1,0,0,0,1,0,proofs/oeis-a266153.R1.H1.lean
+215627,2026-12-06T19:59:33Z,mo-164823 shorter proof,1,0,0,0,1,0,proofs/mo-164823.lean
+215626,2026-12-06T19:59:31Z,mo-460068,1,0,0,0,1,0,proofs/mo-460068.lean
+215625,2026-12-06T19:59:14Z,oeis-a303255,1,0,0,0,1,0,statements/oeis-a303255.lean
+215624,2026-12-06T19:59:05Z,[batch] 1 files: mo-60011.R1.H2.R1.H2.R1,1,1,0,0,0,0,reductions/mo-60011.R1.H2.R1.H2.R1.lean
+215623,2026-12-06T19:59:02Z,mo-194034,1,0,0,0,1,0,proofs/mo-194034.lean
+215622,2026-12-06T19:59:02Z,mo-203469,1,0,0,0,1,0,proofs/mo-203469.lean
+215621,2026-12-06T19:58:54Z,oeis-a243050,1,0,0,0,1,0,statements/oeis-a243050.lean
+215620,2026-12-06T19:58:51Z,[batch] 1 files: NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.H2.R1.H2.R2.H1,1,1,0,0,0,0,proofs/NavierStokes.navier_stokes_existence_and_smoothness_periodic.R2.H2.R1.H2.R1.H2.R2.H1.lean
+215619,2026-12-06T19:58:43Z,oeis-a398220,1,0,0,0,1,0,proofs/oeis-a398220.lean
+215618,2026-12-06T19:58:42Z,Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H1.R3.H3.R1.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H1.R3.H3.R1.H1.lean
+215617,2026-12-06T19:58:41Z,oeis-a164512,1,0,0,0,1,0,statements/oeis-a164512.lean
+215616,2026-12-06T19:58:25Z,Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H1.R2.H3.R2.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R1.H2.R1.H2.R2.H1.R2.H3.R2.H1.lean
+215615,2026-12-06T19:58:21Z,mo-101867,1,0,0,0,1,0,proofs/mo-101867.lean
+215614,2026-12-06T19:58:15Z,mo-202399,1,0,0,0,1,0,proofs/mo-202399.lean
+215613,2026-12-06T19:58:10Z,Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H2.R3.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H2.R3.H1.lean
+215612,2026-12-06T19:57:56Z,Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H1.R3.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R3.H1.R2.H1.R3.H1.lean
+215611,2026-12-06T19:57:55Z,oeis-a262979.R1.H1,1,0,0,0,1,0,proofs/oeis-a262979.R1.H1.lean
+215610,2026-12-06T19:57:51Z,mo-463360,1,0,0,0,1,0,proofs/mo-463360.lean
+215609,2026-12-06T19:57:50Z,mo-483839,1,0,0,0,1,0,proofs/mo-483839.lean
+215608,2026-12-06T19:57:42Z,Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R3.H2.R1.H2.R3.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R3.H2.R1.H2.R3.H1.lean
+215607,2026-12-06T19:57:25Z,Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R3.H2.R3.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R3.H2.R3.H1.lean
+215606,2026-12-06T19:57:11Z,Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H4,1,0,0,0,1,0,proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H4.lean
+215605,2026-12-06T19:57:10Z,Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H2.R3.H1,1,0,0,0,1,0,proofs/Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R2.H2.R3.H1.lean
+215604,2026-12-06T19:57:10Z,oeis-a398183.R1.H1,1,0,0,0,1,0,proofs/oeis-a398183.R1.H1.lean
+215603,2026-12-06T19:57:07Z,mo-430375,1,0,0,0,1,0,proofs/mo-430375.lean
+215602,2026-12-06T19:57:07Z,oeis-a240545.R1.H1,1,0,0,0,1,0,proofs/oeis-a240545.R1.H1.lean
+215601,2026-12-06T19:57:05Z,[batch] mo-351214,2,1,0,0,0,0,proofs/mo-351214.lean statements/mo-351214.lean
+215600,2026-12-06T19:57:03Z,mo-130638,1,0,0,0,1,0,proofs/mo-130638.lean
+215599,2026-12-06T19:57:02Z,mo-425003,1,0,0,0,1,0,proofs/mo-425003.lean
+215598,2026-12-06T19:57:00Z,oeis-a375580.R1.H2.R1.H1,1,0,0,0,1,0,proofs/oeis-a375580.R1.H2.R1.H1.lean
+215597,2026-12-06T19:56:58Z,Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H3,1,0,0,0,1,0,proofs/Erdos1057.erdos_1057.variants.agp_infinite.R1.H2.R3.H1.R1.H1.R1.H1.R1.H2.R1.H3.lean

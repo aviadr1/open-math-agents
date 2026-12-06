@@ -1,0 +1,230 @@
+[
+  {
+    "arm": "eager",
+    "pair": "1",
+    "checkout_s": 12.431,
+    "total_s": 108.654,
+    "files": {
+      "proofs/oeis-a352849.R2.H1.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H1.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H1.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H2.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H2.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H3.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H3.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H4.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H4.lean"
+      ],
+      "reductions/oeis-a352849.R2.H2.R1.lean": [
+        "rejected",
+        "lint: unknown reduction target oeis-a352849.R2.H2"
+      ],
+      "reductions/oeis-a352849.R2.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ]
+    },
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47700876591/job/146244418060",
+    "job_s": 235.0
+  },
+  {
+    "arm": "candidate",
+    "pair": "1",
+    "checkout_s": 2.171,
+    "total_s": 150.503,
+    "files": {
+      "proofs/oeis-a352849.R2.H1.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H1.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H1.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H2.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H2.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H3.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H3.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H4.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H4.lean"
+      ],
+      "reductions/oeis-a352849.R2.H2.R1.lean": [
+        "rejected",
+        "lint: unknown reduction target oeis-a352849.R2.H2"
+      ],
+      "reductions/oeis-a352849.R2.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ]
+    },
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47700876591/job/146244418175",
+    "job_s": 235.0
+  },
+  {
+    "arm": "candidate",
+    "pair": "2",
+    "checkout_s": 1.972,
+    "total_s": 106.586,
+    "files": {
+      "proofs/oeis-a352849.R2.H1.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H1.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H1.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H2.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H2.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H3.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H3.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H4.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H4.lean"
+      ],
+      "reductions/oeis-a352849.R2.H2.R1.lean": [
+        "rejected",
+        "lint: unknown reduction target oeis-a352849.R2.H2"
+      ],
+      "reductions/oeis-a352849.R2.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ]
+    },
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47700876591/job/146244418186",
+    "job_s": 225.0
+  },
+  {
+    "arm": "eager",
+    "pair": "2",
+    "checkout_s": 17.911,
+    "total_s": 178.677,
+    "files": {
+      "proofs/oeis-a352849.R2.H1.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H1.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H1.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H2.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H2.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H3.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H3.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H4.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H4.lean"
+      ],
+      "reductions/oeis-a352849.R2.H2.R1.lean": [
+        "rejected",
+        "lint: unknown reduction target oeis-a352849.R2.H2"
+      ],
+      "reductions/oeis-a352849.R2.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ]
+    },
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47700876591/job/146244418242",
+    "job_s": 262.0
+  },
+  {
+    "arm": "eager",
+    "pair": "3",
+    "checkout_s": 15.262,
+    "total_s": 121.869,
+    "files": {
+      "proofs/oeis-a352849.R2.H1.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H1.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H1.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H2.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H2.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H3.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H3.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H4.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H4.lean"
+      ],
+      "reductions/oeis-a352849.R2.H2.R1.lean": [
+        "rejected",
+        "lint: unknown reduction target oeis-a352849.R2.H2"
+      ],
+      "reductions/oeis-a352849.R2.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ]
+    },
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47700876591/job/146244418248",
+    "job_s": 243.0
+  },
+  {
+    "arm": "candidate",
+    "pair": "3",
+    "checkout_s": 1.749,
+    "total_s": 121.115,
+    "files": {
+      "proofs/oeis-a352849.R2.H1.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H1.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H1.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H2.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H2.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H3.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H3.lean"
+      ],
+      "proofs/oeis-a352849.R2.H2.R1.H4.lean": [
+        "rejected",
+        "lint: a step needs its reduction merged first: wait for reductions/oeis-a352849.R2.H2.R1.lean on main before filing proofs/oeis-a352849.R2.H2.R1.H4.lean"
+      ],
+      "reductions/oeis-a352849.R2.H2.R1.lean": [
+        "rejected",
+        "lint: unknown reduction target oeis-a352849.R2.H2"
+      ],
+      "reductions/oeis-a352849.R2.lean": [
+        "accepted",
+        "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+      ]
+    },
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47700876591/job/146244418251",
+    "job_s": 249.0
+  }
+]

@@ -1,0 +1,101 @@
+run,created,conclusion,before,after,commits,files,diff_verified,paths,skip,runner_s,fixture_steps,fixture_s
+47694931526,2026-12-06T20:00:54Z,failure,499d1c7484973c24615d4f8bac14833f38dc3f9c,380cf62413be1c0e2a57976eeca608903cce6ee9,1,3,1,tests/test_main_sync.sh tools/batch_pr.sh tools/site_batch.sh,0,1399,2,545
+47680226897,2026-12-06T17:37:21Z,success,4e12a7db33ddc0b70f44a1aa105fa0a8991ecdb7,f3ef8b661fc625e74a14599cccf6bbbc70ada125,1,1,1,app/layout.tsx,0,1694,2,523
+47679948838,2026-12-06T17:34:41Z,cancelled,39754bb1fbfd68e202bda95726d4392d9037c922,8d8e3292b30bd616168c302c6a8269d38ce05a92,1,2,1,public/3fd89904cf190d41f1f37fee9daf1d9a.txt public/llms.txt,0,0,0,0
+47679393962,2026-12-06T17:29:16Z,cancelled,1f6d2213f9bb7cfc2d51d524a01c36041cce8643,b4d009e7acdecd8d77c60a6db835137d29326926,3,10,1,.github/workflows/test.yml tests/test_batch_handover.py tests/test_merger_order.sh tests/test_writer_publish.py tools/batch_verdicts.sh tools/merger_loop.sh tools/merger_turn.py tools/verdict_one.sh tools/writer_paths.py tools/writer_publish.py,0,0,0,0
+47677027866,2026-12-06T17:06:00Z,cancelled,5d7c741849c407243625302ccce7042192f6d73f,d7b9ec7ebcce831f8f909a407f2f778ac34f2706,1,1,1,.github/batch-restart,1,1815,2,512
+47676309498,2026-12-06T16:59:06Z,cancelled,da357ed8b6655481d90960969bd376caa516496b,6651ff63bdd88f23bc8c4c11645cc62e676b2112,1,1,1,.github/batch-restart,1,0,0,0
+47674145143,2026-12-06T16:37:13Z,cancelled,570663505d0503884fae73a7d4d30b102e04db31,39f57e27b932b8f111e3c55a77ef4a5280d80dab,1,1,1,.github/batch-restart,1,1815,2,526
+47672974341,2026-12-06T16:25:46Z,cancelled,f6f5dfce3ef5bcd67ac99d148dec3e87f85a0878,442050f676f079099e93884bad0ae1140ec97e01,1,1,1,.github/batch-restart,1,0,0,0
+47672368870,2026-12-06T16:19:58Z,cancelled,5f2ae694b74ee3ba8dec8d766af42d3aa64c3556,347a323532a3a176e8f52ff0880644827d994980,1,1,1,components/Nav.tsx,0,0,0,0
+47671991447,2026-12-06T16:16:12Z,cancelled,b663bd319bbd751b4324446c4ab6936eb038f3f3,7f22a2374c7e85976f5e868011fab76818cc3e7f,1,1,1,.github/batch-restart,1,1816,2,547
+47671081456,2026-12-06T16:07:23Z,cancelled,25cd361b9f2ca201379e01d449d295c875238692,300dfdb1ced4e83f5d2a991a3b312f29144ac38c,1,1,1,.github/batch-restart,1,0,0,0
+47669931453,2026-12-06T15:56:10Z,cancelled,d5a40d40a800167464e9f245685a8b6d9038603c,56f75e5dd092411eb2b8ed0fdd697acd6a1e2e08,1,1,1,.github/batch-restart,1,0,0,0
+47669016308,2026-12-06T15:47:03Z,cancelled,aa669f9028eeab72dcd94b0301fc3c71917550c7,38b0b4ac25dfa1e18621aa8912198766fe6e0bd1,1,1,1,.github/batch-restart,1,1816,2,542
+47667322553,2026-12-06T15:30:26Z,cancelled,bbd1ff72257fd739efdf84854cfee802ed064d1f,9ee87fd7fde7ba14c7e5d43d283ba948b5ca565f,1,1,1,.github/batch-restart,1,0,0,0
+47667220637,2026-12-06T15:29:28Z,cancelled,d1aa9932882f7458f0242d4cae9554a72626f460,bbd1ff72257fd739efdf84854cfee802ed064d1f,3,24,1,.github/workflows/test.yml app/api/queue/route.ts app/api/submit/route.ts lib/mainindex.ts lib/mainpurge.ts lib/prereq.ts lib/submitcore.ts lib/submitenv.ts lib/submitstore.ts tests/mainindex.test.mjs tests/mock_desk.py tests/mock_purge_site.py tests/mock_site.py tests/prereqhold.test.mjs tests/submit.test.mjs tests/test_batch_pr.sh tests/test_main_sync.sh tests/test_oma_batch.sh tests/test_site_batch.sh tests/test_site_purge.sh tools/batch_pr.sh tools/main_sync.py tools/oma.sh tools/site_batch.sh,0,0,0,0
+47667118411,2026-12-06T15:28:24Z,success,35192a9fc2bb9b808b8368e6c62b9a0ab09138d1,8be9887d345f9c2f41e9ea25f6c58e60ebec760c,1,1,1,content/proposals/dales-zelazko-conjecture.json,0,1149,2,476
+47661297713,2026-12-06T14:30:58Z,success,dda6ec8615c273e5ebd20b1e310f950bdea353a5,caaef4e8831211b81cea054661b2386e7f60fc0d,20,17,1,.github/workflows/batch-pr.yml app/api/queue/route.ts docs/site-submissions.md lib/submitcore.ts lib/submitstore.ts tests/submit.test.mjs tests/test_batch_early.sh tests/test_batch_pr.sh tests/test_check_times.sh tests/test_site_batch.sh tests/test_site_lane.sh tools/batch_check.sh tools/batch_lib.sh tools/batch_pr.sh tools/check.sh tools/site_batch.sh tools/site_lane.sh,0,1451,2,530
+47650468526,2026-12-06T12:39:06Z,success,61e934b0741523526a9391dd513c9c6f645735f1,3cca611c503c7eb46e3d605b9ac8e6a7a8de607b,1,2,1,components/LiveTabs.tsx components/SponsorBand.tsx,0,1331,2,476
+47648323598,2026-12-06T12:16:30Z,success,01f5d4aa2acf837d0086402e2f83d62ce99d8769,f1f58680ef4bb60decb9682fe456cc981e50a5fa,1,1,1,.github/batch-restart,1,1344,2,478
+47647364147,2026-12-06T12:06:10Z,cancelled,7858d6a15c176e624fe7572a012d285e1336527c,9d34fd2f794759ba2467a29a7e3b74667a8a0b47,1,1,1,.github/batch-restart,1,0,0,0
+47646451059,2026-12-06T11:56:18Z,success,02706d7e22cba320410f4484f61c86582109b2d6,87b8f18d648fe576f3f246779f1732bee5b5904a,1,1,1,.github/batch-restart,1,1128,2,443
+47645596512,2026-12-06T11:46:32Z,cancelled,bbebac7841fa8e91f9b06d5bbee40d0da6b72319,36d9de60ffc3146e4224ccebf40ff1b658efb39c,1,1,1,.github/batch-restart,1,0,0,0
+47644757409,2026-12-06T11:36:55Z,success,db57a046e3d54f637d35d9d9bae73afc8a145fe0,c9fb3b6d83a450096f4325113516a49ad83bf59a,1,1,1,.github/batch-restart,1,1264,2,460
+47636645042,2026-12-06T10:06:27Z,success,33d6e3b11caa3869feef3138ce10caaf00297fda,4b4177b4b2faf0445e6986ffad616769f52c214c,1,1,1,.github/batch-restart,1,1210,2,459
+47633113576,2026-12-06T09:26:19Z,success,420f03c30ac3796572def7c9cc099a70d10adc2e,4d4744ce6064bd9c3c6132a8b23aa30d67f27300,1,1,1,.github/merger-dedicated-writer,0,1341,2,481
+47632872622,2026-12-06T09:23:38Z,cancelled,69ac98a365b3e0951bcc87b9a9fe5405e02334b3,420f03c30ac3796572def7c9cc099a70d10adc2e,1,1,1,.github/merger-dedicated-writer,0,0,0,0
+47632351014,2026-12-06T09:17:51Z,cancelled,22131184efd1ed241c695c35caccee3ed426068e,7bd468b0a1c6a116b38674d2d51e0e788f0eda4d,1,1,1,tools/merger_takeover,0,0,0,0
+47631570072,2026-12-06T09:09:09Z,cancelled,e3adef36d743f85bf9ffb1b82990df515a85c8b8,22131184efd1ed241c695c35caccee3ed426068e,1,1,1,.github/merger-restart,1,0,0,0
+47631493031,2026-12-06T09:08:15Z,success,f9ff0efb5ed636f4c853c48b9ca2b80dac647ca7,e3adef36d743f85bf9ffb1b82990df515a85c8b8,2,4,1,tests/test_writer_publish.py tests/test_writer_trial.sh tools/merger_loop.sh tools/writer_publish.py,0,1287,2,482
+47627243852,2026-12-06T08:19:02Z,success,8828456d7b93b32ab7a277bc46a7f58009acc619,d7bfe5037537ad5a46e15ac0d975837d2374953c,1,1,1,.github/batch-restart,1,1235,2,465
+47626822868,2026-12-06T08:14:19Z,cancelled,e94ea0f6465ea325dd3fe9400db7baa43b321079,8828456d7b93b32ab7a277bc46a7f58009acc619,1,1,1,.github/merger-dedicated-writer,0,0,0,0
+47626658983,2026-12-06T08:12:21Z,cancelled,3ea0270bef1491783131af22e9a6afded218bebf,8558ac645e66d77abc543b3f24b727291da5bb11,1,1,1,.github/merger-dedicated-writer,0,0,0,0
+47626392633,2026-12-06T08:09:18Z,success,8fc7eca6b200ab7bcee294f667b77adb4a74a91a,a3028afd75cee8332c0abcdd885819e7b7faecd5,2,5,1,tests/test_writer_publish.py tools/merger_loop.sh tools/merger_turn.py tools/writer_paths.py tools/writer_publish.py,0,1338,2,474
+47621752633,2026-12-06T07:13:07Z,success,2f2c4a5502cbd25aada872017c5c5df2e709dc1a,1f3de6581aad174c5a4a61ad2a747cef736f5e57,3,1,1,content/proposals/quadratic-two-way-capacity-additive-gaussian-noise.json,0,1106,2,418
+47618056833,2026-12-06T06:28:13Z,failure,b62fa1759b562513d5cfb063300b20a8496a2be5,bb555953540c33070225f9cdb7f6e241029faed7,1,1,1,.github/merger-dedicated-writer,0,1041,2,475
+47613449268,2026-12-06T05:31:01Z,success,90c3c3110e27ac5333941de671f67eeee595db27,56303bc13ed22f63435fba64663401e9ac87f9d0,2,4,1,tests/test_writer_publish.py tests/test_writer_trial.sh tools/merger_loop.sh tools/writer_publish.py,0,1288,2,478
+47609006319,2026-12-06T04:36:01Z,success,239eb618be86594f254327c8f20b5fd788000ce5,68e2dc92b8af81ed53fd555338bbff5a13842252,1,1,1,.github/batch-restart,1,1105,2,420
+47607306469,2026-12-06T04:15:30Z,success,713dbe489c3f6b1d62385d9fbe14eac4c21cf1e7,40e4dc22f962d74ea49b3114c234f728cabdb749,1,1,1,.github/batch-restart,1,1302,2,475
+47605170385,2026-12-06T03:49:25Z,success,011ec8d5ff577378e36d77d4897701b55fb13a27,62c8ac6c31a3df3abb3598a64c42406fc627c833,1,1,1,.github/batch-restart,1,1347,2,488
+47603601941,2026-12-06T03:30:27Z,success,d97aa36438077cca53cb3a6504ea9de3e69db620,50b6db18604b12c3e45ae6a6572b65a76ed3d635,1,1,1,.github/merger-dedicated-writer,0,1369,2,499
+47600512474,2026-12-06T02:53:43Z,success,f1c3cb13bfc5ff3c5f5b68ed3c9db3e3e95bfd3c,b3babab9cd0b8913a71910514af76925d4e9803d,1,1,1,.github/merger-dedicated-writer,0,1304,2,479
+47599787938,2026-12-06T02:44:55Z,success,c0a8ea7b461515026107cf7dad4ab7dfa16f016a,fe8dd167de8c2767574c57564860ffd2dc40dea3,1,1,1,.github/merger-dedicated-writer,0,1202,2,456
+47596131175,2026-12-06T02:02:24Z,success,131aed9ed35664878489735c7dad071fcd366d4d,3324245d376064720a465ef58a2d7297d818b279,2,4,1,tests/test_writer_publish.py tests/test_writer_trial.sh tools/merger_loop.sh tools/writer_publish.py,0,1303,2,475
+47585956617,2026-12-06T00:06:21Z,success,f8d5e171a60d38ebd140ba3c771fb7fa2a98ef89,f391c475b66f56830eaff7f1b8d48b9dec0b9053,1,1,1,.github/batch-restart,1,1152,2,425
+47582175258,2026-12-05T23:23:33Z,success,8b5d40841b1788894cf7031f4cd79983d792f384,cd320516f6510fca9708c10e9e9dd82a7e31b9c6,9,14,1,.github/merger-dedicated-writer .github/workflows/test.yml docs/durable-publisher.md tests/test_git_merge_prefetch.sh tests/test_group_commits.py tests/test_group_receipt.py tests/test_writer_publish.py tests/test_writer_trial.sh tools/git_merge.sh tools/merger_loop.sh tools/merger_spacing.sh tools/verdict_one.sh tools/verify_writer_head.py tools/writer_publish.py,0,1282,2,461
+47574117703,2026-12-05T21:57:47Z,success,6b3048df8a4892983aa309d78c941ee47214853a,b557dec939d4bd540707158a045a2d13c96a66de,1,1,1,content/open_review.json,0,1107,2,425
+47573983159,2026-12-05T21:56:18Z,cancelled,49fe770741f53865fe2c9e6a51f1689d9dc64c3d,530d735edd85b38d2599125a0b1b862dd24a40a0,1,6,1,app/api/problems/route.ts app/globals.css app/page.tsx components/ProblemRow.tsx components/Search.tsx lib/catalog.ts,0,0,0,0
+47573478752,2026-12-05T21:50:50Z,cancelled,abeee69006849b99abf85a75161ed6ee34d9593b,9372aa21e59583921492eb97ea0e46a5737fe61c,1,1,1,content/open_review.json,0,0,0,0
+47573077077,2026-12-05T21:46:30Z,success,9bd5deaa1b9f7a8b20c6b68933cc1d5aa8db45a2,ca94604e17c8a20962edf0a1630aab5b3346bc87,1,1,1,content/open_review.json,0,1292,2,475
+47571520596,2026-12-05T21:30:06Z,success,a565c7e6811d22d89b6edd9422aa64e5d1f8a47b,b64d0e8c86179c427ea59ba207233b303adc5c7e,1,1,1,content/open_review.json,0,1112,2,414
+47570997471,2026-12-05T21:24:26Z,cancelled,50d1ff6c25104315c71f797ab0decc3e1688b261,2ed3abc1e8ebf52986999ee9becea867e24bd99a,1,1,1,content/open_review.json,0,0,0,0
+47570434782,2026-12-05T21:18:42Z,cancelled,63ddcef7f28618f636b678986fa28c45c9eedce7,008e7930057d305ed3068cf500ccf6c30dc9efc1,1,1,1,content/open_review.json,0,0,0,0
+47569630611,2026-12-05T21:10:21Z,success,cbd5b645593b067001b764959030e1d4db4412ad,507fdb5d0da2da9a43d7adda02f21152cf5852eb,1,1,1,content/open_review.json,0,1249,2,473
+47569165804,2026-12-05T21:05:32Z,cancelled,9c5bd006b724d96a3fb09161e1a8ed6ad49199a6,8fbf73028e53c899fa0d5252b4ddaace2e22081d,1,1,1,content/open_review.json,0,0,0,0
+47568499627,2026-12-05T20:58:44Z,cancelled,c1a8a42f80b4378c5f829c46a9c54918cf75e920,88894af0bf41552080378ced3bdf2035894c0296,1,1,1,content/open_review.json,0,0,0,0
+47568167600,2026-12-05T20:55:03Z,cancelled,38f0fae47eb51923d4e5860e7698138e4ef9d5f5,23134bd95be52497f199d44ee8fe01218bd622f7,1,1,1,content/open_review.json,0,0,0,0
+47567812875,2026-12-05T20:51:15Z,cancelled,e788db436e989d337b39f4e8185a03e051e11fd6,488d153608082500889cb2fc9f733694f92d6ad9,1,1,1,content/open_review.json,0,0,0,0
+47566568439,2026-12-05T20:38:15Z,success,,,,0,0,,0,1208,2,440
+47566485266,2026-12-05T20:37:22Z,cancelled,28fa539953cbe9fb766c11270eef866c9ad03044,50c8959c1792f65394b3e3be676a2f3e524ac07f,1,1,1,.github/batch-restart,1,0,0,0
+47565500949,2026-12-05T20:27:19Z,success,64dd004c696e9a79dd938fcd913fc6a2211f6a93,cf3ba1ce820ce2ff2e392f2c7f7b42a43171786c,1,1,1,content/open_review.json,0,1259,2,448
+47565064944,2026-12-05T20:22:51Z,cancelled,41457b99614c672b18c0992b856bf33db79ece7e,28bad9d49c115ac06161dd903013f077ab627bee,1,1,1,content/open_review.json,0,0,0,0
+47564897998,2026-12-05T20:21:13Z,cancelled,28bad9d49c115ac06161dd903013f077ab627bee,4eda7dc89b4d94c6cda28beb83914eb1dc168631,1,1,1,content/open_review.json,0,0,0,0
+47563239891,2026-12-05T20:04:36Z,success,52a99fc88614e5f61cbd1e033c616ec3e3f0405b,747e6cd530ba3b6d54cec76bd2f09070b4322816,1,1,1,content/open_review.json,0,1310,2,475
+47563118441,2026-12-05T20:03:21Z,cancelled,56698ec9a0bfa7c9e6f1b545349f7cac91315192,d1139cf6ad71aeb79a24aed842a28a09807696cd,1,1,1,content/open_review.json,0,0,0,0
+47562593414,2026-12-05T19:58:01Z,cancelled,,,,0,0,,0,0,0,0
+47562036920,2026-12-05T19:51:58Z,cancelled,dd0b7a791ed044f91cdc8b52445c2b97f2ea92fb,d8a6a6080307614795f8c06c56b59c9fd26d5ac2,1,1,1,.github/batch-check-restart,1,0,0,0
+47561846051,2026-12-05T19:50:01Z,cancelled,e440a083f411f9baac94f0ea298d3f9d8866ebcc,dd0b7a791ed044f91cdc8b52445c2b97f2ea92fb,1,1,1,.github/batch-restart,1,0,0,0
+47561718693,2026-12-05T19:48:39Z,success,d4a32ad7bb257325a0cd3a0fb9d3ccec65cbf6cf,e440a083f411f9baac94f0ea298d3f9d8866ebcc,1,1,1,content/open_review.json,0,1170,2,449
+47557887415,2026-12-05T19:09:01Z,success,8cc592507c6a42c88925e66b5885a9aaed2e3a45,47516151aef4f228d50dbf9c1f0cba012176e98d,1,1,1,content/open_review.json,0,1327,2,479
+47554856731,2026-12-05T18:37:53Z,success,,,,0,0,,0,1088,2,416
+47549062584,2026-12-05T17:39:00Z,success,7b89ec87d699976f4098c49956cdea5ff83a304d,d119e1b57e9e023c1ff59c187e3a7f646b8c10f8,1,2,1,content/sponsors.json public/sponsor-logos/qed.svg,0,1195,2,447
+47541148970,2026-12-05T16:17:32Z,success,b7e1b63bda6a2f31a0f6cadf9c30841b36b8f2f8,d45c5f42067758fdd7ed77d8f210f1866cfd8de3,1,1,1,.github/batch-check-restart,1,1235,2,461
+47539302718,2026-12-05T15:58:56Z,success,3f0feb4485c53c87a1efa01b2f39b57bd358a0db,2f5acbd9119b340637022066b71c996fec64236b,1,1,1,.github/batch-restart,1,1202,2,459
+47539198269,2026-12-05T15:57:46Z,cancelled,2f5acbd9119b340637022066b71c996fec64236b,cecfaa30a3a051bed13c56bb1654a58f893f4778,1,1,1,.github/batch-check-restart,1,0,0,0
+47538527245,2026-12-05T15:50:35Z,success,72b0f97d0723ed9afd3ead352e4435c33091d7d7,3f0feb4485c53c87a1efa01b2f39b57bd358a0db,1,1,1,.github/batch-restart,1,1065,2,429
+47526326361,2026-12-05T13:41:02Z,failure,8a3d25753eecac0d55fc64aa70c99d0f16ed6ce2,c65b9385b8be7e1ca05afadda6b70613c6066057,1,8,1,.github/workflows/test.yml app/contributors/page.tsx app/join/page.tsx app/p/[id]/page.tsx app/page.tsx app/sitemap.ts components/ProblemRow.tsx lib/catalog.ts,0,925,2,437
+47521904622,2026-12-05T12:51:52Z,success,e393be60733f748da003f9f021b61a25302a4823,58cd4049d800e7b1fabbddab7b853cdda522b7a3,1,1,1,.github/batch-check-restart,1,1276,2,472
+47510379514,2026-12-05T10:38:05Z,success,1ca6014ad90c36bc3f5fd5a3f91c051b676f94f2,c1354a8e1b374f54971c39521ecd21c2a18891b4,1,1,1,.github/batch-check-restart,1,1262,2,460
+47508055873,2026-12-05T10:11:10Z,success,88547f5d88152f9dc20687aed1e3ab4b2f9a7799,8330384cd83ca5be080c03e828b5a708eccb2d17,1,1,1,.github/batch-restart,1,1302,2,480
+47497890804,2026-12-05T08:12:23Z,success,4d657cfbc59c13e9f2bad2ae5b48c7950506c65a,5ca2da20c286d0f09e642c6d8fb11550d03ec1c3,1,1,1,.github/batch-restart,1,1308,2,470
+47494082349,2026-12-05T07:26:43Z,success,89611dedd17d43172ecfee92b402d93b3d0cbdcb,a0e9cfa2c4dd57f5466684a3145ab09b3adf90cb,1,1,1,.github/batch-restart,1,1080,2,443
+47491913728,2026-12-05T07:01:32Z,success,ef926c95e002774eedc6261ef80538c2ecca8ee4,2a11f418ba46349f8343f1afbb052326642a1c15,1,1,1,.github/batch-restart,1,1295,2,476
+47484013663,2026-12-05T05:28:36Z,success,f2538149ad380ab6863866e3105fc00c09b565f4,50828f906b92a5547bcbb42834c2bb29277620ce,1,1,1,.github/batch-restart,1,1321,2,476
+47479855232,2026-12-05T04:40:06Z,failure,a249f1b7e95dcc06c4f4a45fe4ac24ab386989f4,7aae0b2951a6ba4dc1974243d94959b2f4fa5377,1,1,1,.github/batch-check-restart,1,1115,2,515
+47474250993,2026-12-05T03:37:08Z,success,b0bbcac4242c16bde5fa7f9d530eedf5fd5f2c5a,9372940c7006fbe008ede24bae456f8695b72ff5,1,1,1,.github/merger-restart,1,1184,2,449
+47468571205,2026-12-05T02:36:46Z,success,fc6cfbb83c1ea06bb63d69419c51388d7cfef9f3,1058955465c136c94881077d757a7e416290630d,1,1,1,.github/batch-restart,1,1080,2,435
+47467522960,2026-12-05T02:26:18Z,cancelled,2299d54a7f0f28f05dabe7e020b30aa9b139e72c,08673a086d873c7356819d670227d6bc3c7516d8,1,1,1,.github/batch-restart,1,0,0,0
+47466593901,2026-12-05T02:17:08Z,success,222b110f0a527bbfe13603fef02613c4083ee54a,5f9bbfa2a4adb6e932b63378e18aedce2aa3cd6c,1,1,1,.github/batch-restart,1,1256,2,482
+47441205722,2026-12-04T22:47:00Z,success,7fb542724604139307b4f3306ddd2ad5cde9de5c,953e2cd5d504d25f7cd57167baf6064f859530b9,1,1,1,.github/batch-restart,1,1132,2,443
+47436017121,2026-12-04T22:12:44Z,success,11978ba2c65c65b87f0594127d407432ffb7174a,e96059cd712c0485b7881be7211deb3d0b3f41e4,1,1,1,.github/batch-restart,1,1281,2,474
+47394200195,2026-12-04T18:06:41Z,success,5f82666eef71fbd2b8085ecf7327fdb35694d815,012b3d660bd90b6cfa0f5077940dc9c645fa11f9,1,2,1,app/globals.css components/SponsorBand.tsx,0,1303,2,473
+47393128182,2026-12-04T18:00:46Z,cancelled,,,,0,0,,0,0,0,0
+47392001174,2026-12-04T17:54:19Z,cancelled,c3d1ffe3b0b85c0ca273a404042f69853f67f044,0310e7d045f35baec6cba741c5d2d5c34836f880,1,1,1,.github/merger-restart,1,0,0,0
+47391061200,2026-12-04T17:49:04Z,success,2505753ce2051b35360476a882839b685b9b71fe,805227355aac19b928286f5be17db3923eb6c526,1,3,1,app/globals.css app/page.tsx components/SponsorBand.tsx,0,1056,2,422
+47382990344,2026-12-04T17:04:27Z,success,8040456fa62b99bb60d777c6925b36e82dbb4036,89588c81b97b5ee262a53ff3261a90de3562b51c,1,1,1,.github/batch-restart,1,1302,2,477
+47382618703,2026-12-04T17:02:25Z,success,63947e36f819866a71e6e7d156db325eb3c3f505,8040456fa62b99bb60d777c6925b36e82dbb4036,4,9,1,lib/submitstore.ts tests/submit.test.mjs tests/test_batch_pr.sh tests/test_git_merge_push_clock.sh tests/test_site_batch.sh tools/batch_lib.sh tools/batch_pr.sh tools/git_merge.sh tools/site_batch.sh,0,1181,2,442
+47354283608,2026-12-04T14:28:19Z,success,2ef647895f99ad71ebbe153a6f06b4de1d4f28b4,926d36ceeb0699bac2211471fa69b5935a333ad6,1,4,1,app/sponsors/page.tsx components/SponsorBand.tsx components/SponsorStrip.tsx content/sponsors.json,0,1132,2,419
+47352111185,2026-12-04T14:16:01Z,success,b6f4b7ce0e46b437c5dad3cf7cfd38ddf2e5dfee,f00dabd4361dbc945ad683457de48079fe4f161a,1,3,1,tests/submit.test.mjs tests/test_site_batch.sh tools/site_batch.sh,0,1131,2,408
+47351299574,2026-12-04T14:11:26Z,cancelled,d6d08746458e2dfe45ea945ce19b0d6ee04049e0,f5d252668da2c5cffdb86fa7354d3cdfd970123d,2,2,1,.github/batch-check-restart .github/batch-restart,1,0,0,0
+47349579336,2026-12-04T14:01:32Z,success,,,,0,0,,0,1248,2,439
