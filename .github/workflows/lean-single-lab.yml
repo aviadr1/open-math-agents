@@ -1,0 +1,97 @@
+name: First proof verdict from a cold Lean cache
+'on':
+  push:
+    branches:
+    - ci-lab/lean-layout-dec6
+    paths:
+    - .github/workflows/lean-single-lab.yml
+permissions:
+  contents: read
+env:
+  ELAN_HOME: /mnt/oma/elan
+  OMA_FC: /mnt/oma/fc
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+        - pair: 0
+          arm: tree
+        - pair: 0
+          arm: image
+        - pair: 1
+          arm: image
+        - pair: 1
+          arm: tree
+        - pair: 2
+          arm: tree
+        - pair: 2
+          arm: image
+        - pair: 3
+          arm: image
+        - pair: 3
+          arm: tree
+    name: pair ${{ matrix.pair }} / ${{ matrix.arm }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 2
+        sparse-checkout: |-
+          data
+          tools
+    - name: Fetch pinned formal-conjectures
+      run: |
+        set -euo pipefail
+        sudo mkdir -p /mnt/oma
+        sudo chown "$(id -u):$(id -g)" /mnt/oma
+        pin=$(jq -er .meta.upstreamCommit data/catalog.json)
+        git init -q "$OMA_FC"
+        git -C "$OMA_FC" fetch -q --depth=1 https://github.com/google-deepmind/formal-conjectures "$pin"
+        git -C "$OMA_FC" checkout -q FETCH_HEAD
+        echo "PIN=$pin" >> "$GITHUB_ENV"
+    - name: Restore tree
+      uses: actions/cache/restore@v4
+      if: matrix.arm == 'tree'
+      with:
+        path: |-
+          /mnt/oma/elan
+          /mnt/oma/fc/.lake
+        key: fork-layout-v1-47665131268-tree
+        fail-on-cache-miss: 'true'
+    - name: Restore image
+      uses: actions/cache/restore@v4
+      if: matrix.arm == 'image'
+      with:
+        path: /mnt/oma/lean.sqfs
+        key: fork-layout-v1-47665131268-image
+        fail-on-cache-miss: 'true'
+    - name: Mount the writable image view
+      if: matrix.arm == 'image'
+      run: |
+        set -euo pipefail
+        mkdir -p /mnt/oma/lower "$ELAN_HOME" "$OMA_FC/.lake"
+        sudo mount -t squashfs -o loop,ro /mnt/oma/lean.sqfs /mnt/oma/lower
+        for entry in elan .lake; do
+          target="$ELAN_HOME"
+          if [[ $entry == .lake ]]; then target="$OMA_FC/.lake"; fi
+          upper="/mnt/oma/upper-$entry"
+          work="/mnt/oma/work-$entry"
+          mkdir -p "$upper" "$work"
+          sudo mount -t overlay overlay -o "lowerdir=/mnt/oma/lower/$entry,upperdir=$upper,workdir=$work" "$target"
+        done
+        test -x "$ELAN_HOME/bin/lake"
+        test -d "$OMA_FC/.lake/packages/mathlib"
+    - name: Compile and audit one submitted proof
+      run: |
+        set -euo pipefail
+        export PATH="$ELAN_HOME/bin:$PATH" OMA_CHECK_GIT_SOURCE=1
+        file=proofs/mo-100099.lean
+        mkdir -p proofs
+        git show "HEAD:$file" > "$file"
+        python3 -I tools/proof_checkout.py "$file"
+        bash tools/check.sh "$file" "$RUNNER_TEMP/verdict.json"
+        jq -ec 'select(.verdict=="accepted") | {verdict, reason, imports}' "$RUNNER_TEMP/verdict.json"
