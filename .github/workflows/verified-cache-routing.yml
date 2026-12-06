@@ -1,0 +1,142 @@
+name: Optional compiled prefix on five original PR heads
+'on':
+  push:
+    branches:
+    - ci-lab/lean-layout-dec6
+    paths:
+    - .github/workflows/verified-cache-routing.yml
+    - ci-lab/verified-cache-routing/**
+permissions:
+  contents: read
+jobs:
+  seed:
+    name: Build trusted reduction artifacts
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMA_FC: /mnt/oma/fc
+      ELAN_HOME: /mnt/oma/elan
+      WS: /mnt/oma/checkout
+      BC: /mnt/oma/worker
+      GIT_AUTHOR_NAME: Test fixture
+      GIT_COMMITTER_NAME: Test fixture
+      GIT_AUTHOR_EMAIL: fixture@example.invalid
+      GIT_COMMITTER_EMAIL: fixture@example.invalid
+      GIT_AUTHOR_DATE: '2026-12-06T00:00:00Z'
+      GIT_COMMITTER_DATE: '2026-12-06T00:00:00Z'
+      PARENT: f6a3aecd72fc86b39b88dde104232bde285435e7
+    steps:
+    - &id001
+      uses: actions/checkout@v4
+      with:
+        sparse-checkout: ci-lab/verified-cache-routing
+        persist-credentials: 'false'
+    - &id002
+      name: Prepare pinned build and isolated checker
+      run: 'set -euo pipefail
+
+        sudo mkdir -p /mnt/oma
+
+        sudo chown "$(id -u):$(id -g)" /mnt/oma
+
+        command -v bwrap || { sudo apt-get -qq update; sudo apt-get -y -qq install
+        bubblewrap; }
+
+        sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+
+        git init -q "$OMA_FC"
+
+        git -C "$OMA_FC" fetch -q --depth=1 https://github.com/google-deepmind/formal-conjectures
+        9097e2f90e66d2f6244209cb1c07f7120d17ec53
+
+        git -C "$OMA_FC" checkout -q FETCH_HEAD
+
+        '
+    - &id003
+      uses: actions/cache/restore@v4
+      with:
+        path: '/mnt/oma/elan
+
+          /mnt/oma/fc/.lake
+
+          '
+        key: fork-layout-v1-47665131268-tree
+        fail-on-cache-miss: 'true'
+    - name: Prepare trusted baseline at the common parent
+      run: bash ci-lab/verified-cache-routing/prepare.sh
+    - name: Compile and pack the trusted shared prefix
+      run: 'set -eu
+
+        bash ci-lab/verified-cache-routing/seed.sh
+
+        cd "$OMA_FC/.lake/build"
+
+        find . -type f \( -path ''*/OMAReductions/*'' -o -path ''*/OMAStatements/*''
+        \) -print0 | tar -cf /mnt/oma/prefix.tar --null -T -
+
+        tar -tf /mnt/oma/prefix.tar | grep -Fx ''./lib/lean/OMAReductions/R_Erdos1052_erdos_1052_R1_H2_R1_H1_R2.olean''
+
+        wc -c /mnt/oma/prefix.tar'
+    - uses: actions/cache/save@v4
+      with:
+        path: /mnt/oma/prefix.tar
+        key: bench-erdos-shared-v1-${{ github.run_id }}
+  replay:
+    name: PR ${{ matrix.pr }} / ${{ matrix.arm }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        pr:
+        - '215128'
+        - '215124'
+        - '215123'
+        - '215121'
+        - '215119'
+        arm:
+        - cold
+        - hit
+    env:
+      OMA_FC: /mnt/oma/fc
+      ELAN_HOME: /mnt/oma/elan
+      WS: /mnt/oma/checkout
+      BC: /mnt/oma/worker
+      GIT_AUTHOR_NAME: Test fixture
+      GIT_COMMITTER_NAME: Test fixture
+      GIT_AUTHOR_EMAIL: fixture@example.invalid
+      GIT_COMMITTER_EMAIL: fixture@example.invalid
+      GIT_AUTHOR_DATE: '2026-12-06T00:00:00Z'
+      GIT_COMMITTER_DATE: '2026-12-06T00:00:00Z'
+      PARENT: f6a3aecd72fc86b39b88dde104232bde285435e7
+      PR: ${{ matrix.pr }}
+    steps:
+    - *id001
+    - *id002
+    - *id003
+    - name: Prepare trusted baseline at the common parent
+      run: bash ci-lab/verified-cache-routing/prepare.sh
+    - name: Fetch the original submitted commit
+      run: 'set -eu
+
+        head=$(jq -er --arg pr "$PR" ''.[$pr].head'' ci-lab/verified-cache-routing/inputs.json)
+
+        git -C "$WS" fetch --no-tags --depth=2 --filter=blob:none origin "$head"
+
+        test "$(git -C "$WS" rev-parse "$head^")" = "$PARENT"
+
+        echo "SUBMISSION=$head" >> "$GITHUB_ENV"
+
+        python3 -c ''import time; print(time.monotonic())'' > "$RUNNER_TEMP/receipt.start" '
+    - name: Restore the optional compiled prefix
+      if: matrix.arm == 'hit'
+      uses: actions/cache/restore@v4
+      with:
+        path: /mnt/oma/prefix.tar
+        key: bench-erdos-shared-v1-${{ github.run_id }}
+        fail-on-cache-miss: true
+    - name: Verify the original submission with the batch checker
+      env:
+        ARM: ${{ matrix.arm }}
+      run: python3 ci-lab/verified-cache-routing/measure.py
+    needs: seed
