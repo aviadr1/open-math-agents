@@ -74,7 +74,7 @@ jobs:
   replay:
     name: pair ${{ matrix.pair }} / ${{ matrix.arm }}
     runs-on: ubuntu-latest
-    timeout-minutes: '30'
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
