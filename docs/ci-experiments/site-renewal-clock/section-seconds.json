@@ -1,0 +1,12 @@
+[
+  {
+    "timer": "wall",
+    "seconds": 72.69,
+    "exit": 0
+  },
+  {
+    "timer": "controlled",
+    "seconds": 7.87,
+    "exit": 0
+  }
+]

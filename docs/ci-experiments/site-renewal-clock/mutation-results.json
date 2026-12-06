@@ -1,0 +1,23 @@
+[
+  {
+    "case": "normal",
+    "elapsed_s": 7.77,
+    "returncode": 0,
+    "good": true,
+    "failures": ""
+  },
+  {
+    "case": "wrong_clamp",
+    "elapsed_s": 37.2,
+    "returncode": 2,
+    "good": true,
+    "failures": "FAIL: slow checks: fault the checker printed no verdict\nFAIL: renewed 29 times after a single timer tick"
+  },
+  {
+    "case": "missing_background_renewal",
+    "elapsed_s": 37.29,
+    "returncode": 1,
+    "good": true,
+    "failures": "FAIL: slow checks: fault the checker printed no verdict"
+  }
+]
