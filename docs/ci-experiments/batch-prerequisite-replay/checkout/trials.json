@@ -1,0 +1,248 @@
+[
+  {
+    "arm": "lazy",
+    "pair": "3",
+    "checkout_s": 0.227,
+    "total_s": 112.338,
+    "materialized": 7,
+    "cases": [
+      {
+        "case": 0,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 13.895
+      },
+      {
+        "case": 1,
+        "file": "proofs/oeis-a069755.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 33.331
+      },
+      {
+        "case": 2,
+        "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 99.543
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "elapsed_s": 112.338
+      }
+    ],
+    "job_id": 146210607914,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47690175577/job/146210607914",
+    "fallbacks": 1,
+    "job_s": 299.0
+  },
+  {
+    "arm": "eager",
+    "pair": "2",
+    "checkout_s": 3.475,
+    "total_s": 114.394,
+    "materialized": 62904,
+    "cases": [
+      {
+        "case": 0,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 16.636
+      },
+      {
+        "case": 1,
+        "file": "proofs/oeis-a069755.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 35.966
+      },
+      {
+        "case": 2,
+        "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 100.733
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "elapsed_s": 114.394
+      }
+    ],
+    "job_id": 146210608052,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47690175577/job/146210608052",
+    "fallbacks": 0,
+    "job_s": 260.0
+  },
+  {
+    "arm": "lazy",
+    "pair": "1",
+    "checkout_s": 0.266,
+    "total_s": 131.256,
+    "materialized": 7,
+    "cases": [
+      {
+        "case": 0,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 15.092
+      },
+      {
+        "case": 1,
+        "file": "proofs/oeis-a069755.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 36.858
+      },
+      {
+        "case": 2,
+        "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 115.907
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "elapsed_s": 131.256
+      }
+    ],
+    "job_id": 146210608130,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47690175577/job/146210608130",
+    "fallbacks": 1,
+    "job_s": 304.0
+  },
+  {
+    "arm": "lazy",
+    "pair": "2",
+    "checkout_s": 0.216,
+    "total_s": 88.039,
+    "materialized": 7,
+    "cases": [
+      {
+        "case": 0,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 10.034
+      },
+      {
+        "case": 1,
+        "file": "proofs/oeis-a069755.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 24.654
+      },
+      {
+        "case": 2,
+        "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 78.216
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "elapsed_s": 88.039
+      }
+    ],
+    "job_id": 146210608161,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47690175577/job/146210608161",
+    "fallbacks": 1,
+    "job_s": 246.0
+  },
+  {
+    "arm": "eager",
+    "pair": "3",
+    "checkout_s": 2.682,
+    "total_s": 89.751,
+    "materialized": 62904,
+    "cases": [
+      {
+        "case": 0,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 12.576
+      },
+      {
+        "case": 1,
+        "file": "proofs/oeis-a069755.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 27.286
+      },
+      {
+        "case": 2,
+        "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 79.957
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "elapsed_s": 89.751
+      }
+    ],
+    "job_id": 146210608201,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47690175577/job/146210608201",
+    "fallbacks": 0,
+    "job_s": 231.0
+  },
+  {
+    "arm": "eager",
+    "pair": "1",
+    "checkout_s": 4.466,
+    "total_s": 135.084,
+    "materialized": 62904,
+    "cases": [
+      {
+        "case": 0,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 19.735
+      },
+      {
+        "case": 1,
+        "file": "proofs/oeis-a069755.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 42.363
+      },
+      {
+        "case": 2,
+        "file": "proofs/Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H2.R2.H3.R2.H1.lean",
+        "verdict": "accepted",
+        "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+        "elapsed_s": 119.414
+      },
+      {
+        "case": 3,
+        "file": "proofs/mo-100099.lean",
+        "verdict": "rejected",
+        "reason": "does not compile",
+        "elapsed_s": 135.084
+      }
+    ],
+    "job_id": 146210608224,
+    "url": "https://github.com/aviadr1/open-math-agents/actions/runs/47690175577/job/146210608224",
+    "fallbacks": 0,
+    "job_s": 273.0
+  }
+]

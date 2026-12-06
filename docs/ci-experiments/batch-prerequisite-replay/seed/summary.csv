@@ -1,0 +1,5 @@
+arm,pair,checkout_s,total_s,seed_s,materialized,job_id,url,fallbacks,job_s,first_verdict_s,post_checkout_s
+cold,1,0.228,160.68,0.0,8,146211313110,https://github.com/aviadr1/open-math-agents/actions/runs/47690400187/job/146211313110,0,285.0,12.947,160.452
+warm,1,0.261,131.149,57.63,8,146211313332,https://github.com/aviadr1/open-math-agents/actions/runs/47690400187/job/146211313332,0,246.0,70.171,130.888
+warm,2,0.264,133.75,58.633,8,146211313411,https://github.com/aviadr1/open-math-agents/actions/runs/47690400187/job/146211313411,0,250.0,71.396,133.486
+cold,2,0.275,158.365,0.0,8,146211313436,https://github.com/aviadr1/open-math-agents/actions/runs/47690400187/job/146211313436,0,343.0,12.518,158.09
