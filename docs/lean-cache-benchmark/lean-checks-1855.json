@@ -1,0 +1,800 @@
+{
+  "repository": "lefttosolve2/open-math-agents",
+  "collected_at": "2026-12-06T18:55:42.744591+00:00",
+  "workflow": "check-proof.yml",
+  "job": "check",
+  "cohort": "Most recent completed workflow runs per event, up to --per-event. Job durations include failures and exclude cancellations. Queue is measured from job creation. Verdict is measured from workflow creation and excludes reruns. Missing timings are null. Live rows sample the newest queued and running workflows per event. Waiting jobs are right-censored.",
+  "queued_workflows": {
+    "pull_request": 0
+  },
+  "sampled_completed_workflows": {
+    "pull_request": 50
+  },
+  "groups": [
+    {
+      "event": "pull_request",
+      "pool": "other",
+      "queue_s": {
+        "n": 41,
+        "median_s": 2.0,
+        "p95_s": 3.0
+      },
+      "verdict_s": {
+        "n": 41,
+        "median_s": 113.0,
+        "p95_s": 161.0
+      },
+      "job_s": {
+        "n": 41,
+        "median_s": 109.0,
+        "p95_s": 157.0
+      },
+      "cache_s": {
+        "n": 41,
+        "median_s": 57.0,
+        "p95_s": 87.0
+      },
+      "proof_s": {
+        "n": 41,
+        "median_s": 26.0,
+        "p95_s": 58.0
+      }
+    }
+  ],
+  "live_jobs": [
+    {
+      "run_id": 47688213145,
+      "job_id": 146204496173,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:55:30Z",
+      "started_at": "2026-12-06T18:55:32Z",
+      "active_steps": [
+        "Lint (before anything compiles)"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688205587,
+      "job_id": 146204473337,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:55:26Z",
+      "started_at": "2026-12-06T18:55:28Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688201842,
+      "job_id": 146204462077,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:55:24Z",
+      "started_at": "2026-12-06T18:55:26Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688170274,
+      "job_id": 146204368304,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:55:06Z",
+      "started_at": "2026-12-06T18:55:08Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688166967,
+      "job_id": 146204357922,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:55:05Z",
+      "started_at": "2026-12-06T18:55:07Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688162587,
+      "job_id": 146204344946,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:55:02Z",
+      "started_at": "2026-12-06T18:55:04Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688141704,
+      "job_id": 146204274951,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:49Z",
+      "started_at": "2026-12-06T18:54:51Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688134617,
+      "job_id": 146204249934,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:44Z",
+      "started_at": "2026-12-06T18:54:47Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47688131757,
+      "job_id": 146204239965,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:42Z",
+      "started_at": "2026-12-06T18:54:45Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47688119435,
+      "job_id": 146204199417,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:34Z",
+      "started_at": "2026-12-06T18:54:38Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 4.0
+    },
+    {
+      "run_id": 47688119050,
+      "job_id": 146204198325,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:34Z",
+      "started_at": "2026-12-06T18:54:37Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47688117387,
+      "job_id": 146204193210,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:33Z",
+      "started_at": "2026-12-06T18:54:36Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47688109868,
+      "job_id": 146204169955,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:29Z",
+      "started_at": "2026-12-06T18:54:32Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47688080472,
+      "job_id": 146204082272,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:12Z",
+      "started_at": "2026-12-06T18:54:14Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688071810,
+      "job_id": 146204055317,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:07Z",
+      "started_at": "2026-12-06T18:54:09Z",
+      "active_steps": [
+        "Lean toolchain and Mathlib cache"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688068851,
+      "job_id": 146204047134,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:05Z",
+      "started_at": "2026-12-06T18:54:08Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47688066786,
+      "job_id": 146204041278,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:54:04Z",
+      "started_at": "2026-12-06T18:54:06Z",
+      "active_steps": [
+        "Run actions/upload-artifact@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47688033146,
+      "job_id": 146203933492,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:53:43Z",
+      "started_at": "2026-12-06T18:53:46Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47688015335,
+      "job_id": 146203876081,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:53:32Z",
+      "started_at": "2026-12-06T18:53:35Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47687833555,
+      "job_id": 146203304940,
+      "pool": "other",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T18:51:43Z",
+      "started_at": "2026-12-06T18:51:45Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    }
+  ],
+  "jobs": [
+    {
+      "run_id": 47688091256,
+      "job_id": 146204113542,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 69.0,
+      "job_s": 66.0,
+      "cache_s": 41.0,
+      "proof_s": 6.0
+    },
+    {
+      "run_id": 47688013976,
+      "job_id": 146203871924,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 108.0,
+      "job_s": 105.0,
+      "cache_s": 40.0,
+      "proof_s": 36.0
+    },
+    {
+      "run_id": 47688008392,
+      "job_id": 146203852924,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 98.0,
+      "job_s": 95.0,
+      "cache_s": 39.0,
+      "proof_s": 27.0
+    },
+    {
+      "run_id": 47687997355,
+      "job_id": 146203817768,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 96.0,
+      "job_s": 92.0,
+      "cache_s": 46.0,
+      "proof_s": 26.0
+    },
+    {
+      "run_id": 47687974913,
+      "job_id": 146203746800,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 85.0,
+      "job_s": 82.0,
+      "cache_s": 43.0,
+      "proof_s": 22.0
+    },
+    {
+      "run_id": 47687967597,
+      "job_id": 146203724852,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 72.0,
+      "job_s": 68.0,
+      "cache_s": 45.0,
+      "proof_s": 10.0
+    },
+    {
+      "run_id": 47687955225,
+      "job_id": 146203688390,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 121.0,
+      "job_s": 118.0,
+      "cache_s": 83.0,
+      "proof_s": 20.0
+    },
+    {
+      "run_id": 47687947095,
+      "job_id": 146203662278,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 113.0,
+      "job_s": 109.0,
+      "cache_s": 43.0,
+      "proof_s": 41.0
+    },
+    {
+      "run_id": 47687942306,
+      "job_id": 146203646589,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 104.0,
+      "job_s": 101.0,
+      "cache_s": 42.0,
+      "proof_s": 46.0
+    },
+    {
+      "run_id": 47687932069,
+      "job_id": 146203612533,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 112.0,
+      "job_s": 109.0,
+      "cache_s": 39.0,
+      "proof_s": 58.0
+    },
+    {
+      "run_id": 47687928090,
+      "job_id": 146203599641,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 137.0,
+      "job_s": 133.0,
+      "cache_s": 86.0,
+      "proof_s": 30.0
+    },
+    {
+      "run_id": 47687917131,
+      "job_id": 146203565601,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 91.0,
+      "job_s": 88.0,
+      "cache_s": 52.0,
+      "proof_s": 22.0
+    },
+    {
+      "run_id": 47687892562,
+      "job_id": 146203484474,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 110.0,
+      "job_s": 107.0,
+      "cache_s": 81.0,
+      "proof_s": 14.0
+    },
+    {
+      "run_id": 47687890164,
+      "job_id": 146203477238,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 132.0,
+      "job_s": 129.0,
+      "cache_s": 86.0,
+      "proof_s": 27.0
+    },
+    {
+      "run_id": 47687876180,
+      "job_id": 146203434708,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 94.0,
+      "job_s": 91.0,
+      "cache_s": 49.0,
+      "proof_s": 24.0
+    },
+    {
+      "run_id": 47687862684,
+      "job_id": 146203393743,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 178.0,
+      "job_s": 175.0,
+      "cache_s": 77.0,
+      "proof_s": 86.0
+    },
+    {
+      "run_id": 47687860450,
+      "job_id": 146203386496,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 115.0,
+      "job_s": 112.0,
+      "cache_s": 80.0,
+      "proof_s": 17.0
+    },
+    {
+      "run_id": 47687843590,
+      "job_id": 146203334467,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 83.0,
+      "job_s": 80.0,
+      "cache_s": 41.0,
+      "proof_s": 26.0
+    },
+    {
+      "run_id": 47687828371,
+      "job_id": 146203288304,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 78.0,
+      "job_s": 75.0,
+      "cache_s": 40.0,
+      "proof_s": 23.0
+    },
+    {
+      "run_id": 47687828626,
+      "job_id": 146203290259,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 160.0,
+      "job_s": 157.0,
+      "cache_s": 84.0,
+      "proof_s": 52.0
+    },
+    {
+      "run_id": 47687822194,
+      "job_id": 146203269795,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 121.0,
+      "job_s": 118.0,
+      "cache_s": 78.0,
+      "proof_s": 20.0
+    },
+    {
+      "run_id": 47687820530,
+      "job_id": 146203264704,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 163.0,
+      "job_s": 159.0,
+      "cache_s": 89.0,
+      "proof_s": 55.0
+    },
+    {
+      "run_id": 47687813750,
+      "job_id": 146203243676,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 108.0,
+      "job_s": 105.0,
+      "cache_s": 39.0,
+      "proof_s": 53.0
+    },
+    {
+      "run_id": 47687812183,
+      "job_id": 146203239500,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 118.0,
+      "job_s": 115.0,
+      "cache_s": 81.0,
+      "proof_s": 21.0
+    },
+    {
+      "run_id": 47687810620,
+      "job_id": 146203234536,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 131.0,
+      "job_s": 128.0,
+      "cache_s": 84.0,
+      "proof_s": 29.0
+    },
+    {
+      "run_id": 47687800977,
+      "job_id": 146203205235,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 100.0,
+      "job_s": 97.0,
+      "cache_s": 54.0,
+      "proof_s": 23.0
+    },
+    {
+      "run_id": 47687785686,
+      "job_id": 146203155730,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 88.0,
+      "job_s": 86.0,
+      "cache_s": 38.0,
+      "proof_s": 33.0
+    },
+    {
+      "run_id": 47687785736,
+      "job_id": 146203155697,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 143.0,
+      "job_s": 140.0,
+      "cache_s": 86.0,
+      "proof_s": 34.0
+    },
+    {
+      "run_id": 47687782448,
+      "job_id": 146203145264,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 84.0,
+      "job_s": 81.0,
+      "cache_s": 50.0,
+      "proof_s": 18.0
+    },
+    {
+      "run_id": 47687781480,
+      "job_id": 146203142199,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 112.0,
+      "job_s": 109.0,
+      "cache_s": 78.0,
+      "proof_s": 18.0
+    },
+    {
+      "run_id": 47687769274,
+      "job_id": 146203105132,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 161.0,
+      "job_s": 157.0,
+      "cache_s": 80.0,
+      "proof_s": 63.0
+    },
+    {
+      "run_id": 47687761462,
+      "job_id": 146203081818,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 116.0,
+      "job_s": 113.0,
+      "cache_s": 84.0,
+      "proof_s": 15.0
+    },
+    {
+      "run_id": 47687754600,
+      "job_id": 146203059661,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 85.0,
+      "job_s": 82.0,
+      "cache_s": 40.0,
+      "proof_s": 30.0
+    },
+    {
+      "run_id": 47687752976,
+      "job_id": 146203054416,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 117.0,
+      "job_s": 114.0,
+      "cache_s": 57.0,
+      "proof_s": 39.0
+    },
+    {
+      "run_id": 47687751572,
+      "job_id": 146203050392,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 122.0,
+      "job_s": 119.0,
+      "cache_s": 85.0,
+      "proof_s": 23.0
+    },
+    {
+      "run_id": 47687742477,
+      "job_id": 146203021350,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "failure",
+      "queue_s": 3.0,
+      "verdict_s": 111.0,
+      "job_s": 108.0,
+      "cache_s": 47.0,
+      "proof_s": 44.0
+    },
+    {
+      "run_id": 47687736442,
+      "job_id": 146203001635,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 113.0,
+      "job_s": 110.0,
+      "cache_s": 41.0,
+      "proof_s": 57.0
+    },
+    {
+      "run_id": 47687728873,
+      "job_id": 146202978687,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 124.0,
+      "job_s": 121.0,
+      "cache_s": 77.0,
+      "proof_s": 32.0
+    },
+    {
+      "run_id": 47687727001,
+      "job_id": 146202973444,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 115.0,
+      "job_s": 111.0,
+      "cache_s": 81.0,
+      "proof_s": 15.0
+    },
+    {
+      "run_id": 47687725406,
+      "job_id": 146202967089,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 124.0,
+      "job_s": 120.0,
+      "cache_s": 89.0,
+      "proof_s": 18.0
+    },
+    {
+      "run_id": 47687721723,
+      "job_id": 146202955319,
+      "event": "pull_request",
+      "pool": "other",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 117.0,
+      "job_s": 114.0,
+      "cache_s": 87.0,
+      "proof_s": 16.0
+    }
+  ]
+}
