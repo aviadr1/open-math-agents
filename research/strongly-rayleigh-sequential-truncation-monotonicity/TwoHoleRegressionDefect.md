@@ -1,0 +1,27 @@
+# The largest upward prediction shift from two-site odds
+
+Let a finite exterior law give positive mass only to configurations of at most two holes. At each choice of positive site weights, compare any two supported counts of a query set $Q$. Let $E$ be the supremum of the upward change in conditional expectation, higher count minus lower count, over all those choices and all increasing functions of the remaining bits taking values in $[0,1]$. Constant tests ensure $E\ge0$. This definition applies even without a stable comparison.
+
+For a pair of sites $i,j$, leave their fields at one and assign positive fields to the other sites. Denote the four unnormalized cell masses for that pair by $A,B,C,D$ in the order $00,10,01,11$. Let $R$ be the least $r\in[1,\infty]$ such that
+$$ AD\le rBC $$
+for every pair and every such choice of fields (infinite if no finite bound exists). Zero cells require no division.
+
+**Theorem.** The full regression defect is exactly
+$$ E=\frac{\sqrt R-1}{\sqrt R+1}, $$
+with value one for $R=\infty$. Thus a pair of bits with a suitable test-field weight approximate the worst failure of any query and increasing test. Computing an unweighted covariance or keeping the test field fixed can underestimate the effect.
+
+**Reducing the odds.** For an increasing event, a higher query level of two leaves an empty exterior, so only levels zero and one can give a strict rise. At level one an event excluding the empty set is exactly a hit on some set $T$ of remaining sites. At level zero the same event contains that hit. It suffices to bound the rise of hits, and integrating threshold events gives the result for bounded functions. Fix the current fields. Let $a$ be the mass with both $Q,T$ empty. For $i\in Q,j\in T$, let $b_i,c_j$ be the masses with just that singleton in $Q\cup T$, and $d_{ij}$ the two-site mass. With every other site in $Q\cup T$ given a field tending to zero, the pair inequality gives $ad_{ij}\le r b_i c_j$ (probe fields cancel). Summing over the pairs shows that the odds of hitting $T$ at query count one divided by its odds at zero are at most $r$. In cross-product form the left diagonal product is $a\sum d_{ij}$, and the right product is $(\sum b_i)(\sum c_j+e)$, where $e\ge0$ is the mass of configurations with two sites in $T$. This reasoning holds for zero masses by the same polynomial inequalities.
+
+For two probabilities $p\ge q$, the bound $p(1-q)\le r q(1-p)$ with finite $r\ge1$ gives $p-q\le(\sqrt r-1)/(\sqrt r+1)$. For $0<q<1$, put $t=q/(1-q)$: the largest possible difference is $(r-1)t/[(1+t)(1+rt)]$, maximized at $t=1/\sqrt r$ by $(1-\sqrt r\,t)^2\ge0$. The endpoint cases follow directly. This proves the upper bound for all queries. The scalar conversion is the binary case of the sharp total-variation bound in Hilbert distance. The reduction from all increasing tests to pairs uses the two-hole support. [Cohen and Fausti](https://arxiv.org/abs/2309.02413)
+
+**Attainment as a supremum.** For a pair with $AD>BC>0$, set its test-coordinate field to $y=\sqrt{AB/(CD)}$. The hit odds at query zero and one then become $1/\sqrt{AD/(BC)}$ and $\sqrt{AD/(BC)}$. The event that the test bit is one gives equality for that pair. If $AD>0=BC$, take $y$ down to zero when $B=0$ and $C>0$, or up to infinity when $C=0$ and $B>0$. When both vanish the shift already equals one. Taking pairs and fields approaching the supremum proves the formula; if $R=1$ the constant test suffices.
+
+**Using the empty-mass certificate.** Fix the nonempty coefficients, let $a$ be the actual empty mass, and suppose $a_{\rm reg}>0$ is their finite [all-field threshold](ExteriorEmptyMassThreshold.md). The pair cell $A$ equals $a+u$ for $u\ge0$, and $B,C,D$ are independent of $a$. Therefore
+$$ R\le\max(1,a/a_{\rm reg}). $$
+If threshold equality occurs for a pair at vanishing outside fields with $D>0$, equality holds in this bound for all $a\ge a_{\rm reg}$. Indeed $u$ then vanishes along the same limit. In particular any actual admissible two-spare-hole report satisfies $R\le 2(d+1)/(d+2)$ for maximum mandatory count $d$, even when its stability threshold is zero: apply the comparison inequality $D(a_0+u)\le BC$ and $a\le 2(d+1)a_0/(d+2)$ directly. This gives an upper bound on the size of any possible counterexample. Attainment of this positive defect bound by an admissible report is open.
+
+**Exact field-sensitive example.** Use the [four-site exterior table](ExteriorEmptyMassThreshold.md) with $a=1$, all pairs of mass one, and singleton masses $(1,1,1,3)$. For a probe pair among the first three let $x$ be the remaining low-singleton field and $y$ the high-singleton field. Its odds ratio is
+$$ (1+x+3y+xy)/(1+x+y)^2. $$
+For each fixed $h=x+y$, the numerator is $1+h+(2+h)y-y^2$. If $h\le2$, its maximum occurs at $y=h$ and the ratio is $(1+3h)/(1+h)^2$, bounded by $9/8$ with equality at $h=1/3$. For $h\ge2$ its maximum is $1+h+(h+2)^2/4$, at most $(1+h)^2$. When one probe is the high-singleton site, the odds ratio is $(1+x+y+xy)/[(1+x+y)(3+x+y)]\le1$. Thus $R=9/8$ and $E=(3-2\sqrt2)/(3+2\sqrt2)$, approached by letting $x\downarrow0$, setting $y=1/3$, and calibrating the test field to $\sqrt2$. At zero outside fields every probe pair has odds ratio at most one. This is an exterior-law example; an admissible cap counterexample is still unknown.
+
+[Algebraic degree and exact algorithm](AlgebraicRegressionDefect.md) · [Lean checks of the odds conversion and the four-site bound](TwoHoleThresholdArithmetic.lean)
