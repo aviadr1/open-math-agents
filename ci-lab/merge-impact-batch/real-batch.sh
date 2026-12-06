@@ -45,7 +45,10 @@ if [[ $arm == eager ]]; then areas+=(reductions statements); fi
 checkout=$(date +%s%N)
 sed -n '/^with_files() {/,/^# --- land the accepted files/{ /^# --- land the accepted files/!p; }' "$WS/tools/batch_pr.sh" > "$BC/check-phase.sh"
 grep -q '^TIP=\$START$' "$BC/check-phase.sh"
+# batch_pr.sh uses set -uo pipefail: a lint-only verdict has no timing line.
+set +e
 source "$BC/check-phase.sh"
+set -e
 finish=$(date +%s%N)
 python3 - "$BC" "$src/input.json" "$arm" "$start" "$checkout" "$finish" <<'PY'
 import json,sys,os
