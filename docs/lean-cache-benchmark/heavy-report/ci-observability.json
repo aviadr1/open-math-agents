@@ -1,0 +1,1689 @@
+{
+  "schema_version": "ci-observability/v1",
+  "collection_status": "complete",
+  "collection_errors": [],
+  "provenance": {
+    "repository": "aviadr1/open-math-agents",
+    "workflow_name": "Standalone Erdos proof from a cold Lean cache",
+    "run_id": 47668092533,
+    "run_attempt": 1,
+    "head_sha": "c2897d552793d5a8007e9b7854f09e08647b7aca",
+    "pull_request_number": null,
+    "workflow_created_at": "2026-12-06T15:37:48Z",
+    "workflow_run_started_at": "2026-12-06T15:37:48Z",
+    "observed_at": "2026-12-06T15:48:37.504123Z"
+  },
+  "latest_attempt_jobs": [
+    {
+      "job_id": 146140596854,
+      "name": "pair 2 / image",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:03Z",
+      "completed_at": "2026-12-06T15:47:57Z",
+      "wall_seconds": 234.0,
+      "start_offset_seconds": 375.0,
+      "end_offset_seconds": 609.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 374.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 6.0,
+      "seconds_to_save_minute": 54.0,
+      "seconds_until_next_minute": 6.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016937",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:04Z",
+          "completed_at": "2026-12-06T15:44:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:05Z",
+          "completed_at": "2026-12-06T15:44:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:08Z",
+          "completed_at": "2026-12-06T15:44:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:09Z",
+          "completed_at": "2026-12-06T15:44:09Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:09Z",
+          "completed_at": "2026-12-06T15:44:28Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:28Z",
+          "completed_at": "2026-12-06T15:44:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:33Z",
+          "completed_at": "2026-12-06T15:47:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 203.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:56Z",
+          "completed_at": "2026-12-06T15:47:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:56Z",
+          "completed_at": "2026-12-06T15:47:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140596990,
+      "name": "pair 1 / tree",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:41:14Z",
+      "completed_at": "2026-12-06T15:44:01Z",
+      "wall_seconds": 167.0,
+      "start_offset_seconds": 206.0,
+      "end_offset_seconds": 373.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 205.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 13.0,
+      "seconds_to_save_minute": 47.0,
+      "seconds_until_next_minute": 13.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016934",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:14Z",
+          "completed_at": "2026-12-06T15:41:15Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:15Z",
+          "completed_at": "2026-12-06T15:41:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:19Z",
+          "completed_at": "2026-12-06T15:41:20Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:20Z",
+          "completed_at": "2026-12-06T15:42:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 83.0
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:42:43Z",
+          "completed_at": "2026-12-06T15:42:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:42:43Z",
+          "completed_at": "2026-12-06T15:42:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:42:43Z",
+          "completed_at": "2026-12-06T15:43:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 76.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:59Z",
+          "completed_at": "2026-12-06T15:43:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:59Z",
+          "completed_at": "2026-12-06T15:43:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597042,
+      "name": "pair 0 / tree",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:37:52Z",
+      "completed_at": "2026-12-06T15:41:11Z",
+      "wall_seconds": 199.0,
+      "start_offset_seconds": 4.0,
+      "end_offset_seconds": 203.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 41.0,
+      "seconds_to_save_minute": 19.0,
+      "seconds_until_next_minute": 41.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016924",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:52Z",
+          "completed_at": "2026-12-06T15:37:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:53Z",
+          "completed_at": "2026-12-06T15:38:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 11.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:04Z",
+          "completed_at": "2026-12-06T15:38:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:04Z",
+          "completed_at": "2026-12-06T15:39:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 100.0
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:39:44Z",
+          "completed_at": "2026-12-06T15:39:44Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:39:44Z",
+          "completed_at": "2026-12-06T15:39:44Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:39:44Z",
+          "completed_at": "2026-12-06T15:41:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 85.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:09Z",
+          "completed_at": "2026-12-06T15:41:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:09Z",
+          "completed_at": "2026-12-06T15:41:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597058,
+      "name": "pair 0 / image",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:37:51Z",
+      "completed_at": "2026-12-06T15:41:12Z",
+      "wall_seconds": 201.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 204.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016925",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:52Z",
+          "completed_at": "2026-12-06T15:37:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:53Z",
+          "completed_at": "2026-12-06T15:37:57Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:57Z",
+          "completed_at": "2026-12-06T15:37:57Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:37:57Z",
+          "completed_at": "2026-12-06T15:37:57Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:57Z",
+          "completed_at": "2026-12-06T15:38:16Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:16Z",
+          "completed_at": "2026-12-06T15:38:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:21Z",
+          "completed_at": "2026-12-06T15:41:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 169.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:10Z",
+          "completed_at": "2026-12-06T15:41:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:10Z",
+          "completed_at": "2026-12-06T15:41:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597074,
+      "name": "pair 2 / tree",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:43:55Z",
+      "completed_at": "2026-12-06T15:46:50Z",
+      "wall_seconds": 175.0,
+      "start_offset_seconds": 367.0,
+      "end_offset_seconds": 542.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 366.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 5.0,
+      "seconds_to_save_minute": 55.0,
+      "seconds_until_next_minute": 5.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016936",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:56Z",
+          "completed_at": "2026-12-06T15:43:57Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:57Z",
+          "completed_at": "2026-12-06T15:44:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:01Z",
+          "completed_at": "2026-12-06T15:44:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:02Z",
+          "completed_at": "2026-12-06T15:44:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 43.0
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:45Z",
+          "completed_at": "2026-12-06T15:44:45Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:45Z",
+          "completed_at": "2026-12-06T15:44:45Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:45Z",
+          "completed_at": "2026-12-06T15:46:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 123.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:46:48Z",
+          "completed_at": "2026-12-06T15:46:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:46:49Z",
+          "completed_at": "2026-12-06T15:46:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597091,
+      "name": "pair 1 / image",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:41:14Z",
+      "completed_at": "2026-12-06T15:43:53Z",
+      "wall_seconds": 159.0,
+      "start_offset_seconds": 206.0,
+      "end_offset_seconds": 365.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 205.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 21.0,
+      "seconds_to_save_minute": 39.0,
+      "seconds_until_next_minute": 21.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016933",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:14Z",
+          "completed_at": "2026-12-06T15:41:15Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:15Z",
+          "completed_at": "2026-12-06T15:41:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:19Z",
+          "completed_at": "2026-12-06T15:41:20Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:41:20Z",
+          "completed_at": "2026-12-06T15:41:20Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:20Z",
+          "completed_at": "2026-12-06T15:41:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 31.0
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:51Z",
+          "completed_at": "2026-12-06T15:42:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 11.0
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:42:02Z",
+          "completed_at": "2026-12-06T15:43:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 108.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:50Z",
+          "completed_at": "2026-12-06T15:43:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:50Z",
+          "completed_at": "2026-12-06T15:43:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "billing_jobs": [
+    {
+      "job_id": 146140596854,
+      "name": "pair 2 / image",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:03Z",
+      "completed_at": "2026-12-06T15:47:57Z",
+      "wall_seconds": 234.0,
+      "start_offset_seconds": 375.0,
+      "end_offset_seconds": 609.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 374.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 6.0,
+      "seconds_to_save_minute": 54.0,
+      "seconds_until_next_minute": 6.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016937",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 234.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 936.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:04Z",
+          "completed_at": "2026-12-06T15:44:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:05Z",
+          "completed_at": "2026-12-06T15:44:08Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:08Z",
+          "completed_at": "2026-12-06T15:44:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:09Z",
+          "completed_at": "2026-12-06T15:44:09Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:09Z",
+          "completed_at": "2026-12-06T15:44:28Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:28Z",
+          "completed_at": "2026-12-06T15:44:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:33Z",
+          "completed_at": "2026-12-06T15:47:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 203.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:56Z",
+          "completed_at": "2026-12-06T15:47:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:56Z",
+          "completed_at": "2026-12-06T15:47:56Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140596990,
+      "name": "pair 1 / tree",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:41:14Z",
+      "completed_at": "2026-12-06T15:44:01Z",
+      "wall_seconds": 167.0,
+      "start_offset_seconds": 206.0,
+      "end_offset_seconds": 373.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 205.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 13.0,
+      "seconds_to_save_minute": 47.0,
+      "seconds_until_next_minute": 13.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016934",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 167.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 668.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:14Z",
+          "completed_at": "2026-12-06T15:41:15Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:15Z",
+          "completed_at": "2026-12-06T15:41:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:19Z",
+          "completed_at": "2026-12-06T15:41:20Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:20Z",
+          "completed_at": "2026-12-06T15:42:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 83.0
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:42:43Z",
+          "completed_at": "2026-12-06T15:42:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:42:43Z",
+          "completed_at": "2026-12-06T15:42:43Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:42:43Z",
+          "completed_at": "2026-12-06T15:43:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 76.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:59Z",
+          "completed_at": "2026-12-06T15:43:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:59Z",
+          "completed_at": "2026-12-06T15:43:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597042,
+      "name": "pair 0 / tree",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:37:52Z",
+      "completed_at": "2026-12-06T15:41:11Z",
+      "wall_seconds": 199.0,
+      "start_offset_seconds": 4.0,
+      "end_offset_seconds": 203.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 41.0,
+      "seconds_to_save_minute": 19.0,
+      "seconds_until_next_minute": 41.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016924",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 199.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 796.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:52Z",
+          "completed_at": "2026-12-06T15:37:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:53Z",
+          "completed_at": "2026-12-06T15:38:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 11.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:04Z",
+          "completed_at": "2026-12-06T15:38:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:04Z",
+          "completed_at": "2026-12-06T15:39:44Z",
+          "timing_status": "complete",
+          "wall_seconds": 100.0
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:39:44Z",
+          "completed_at": "2026-12-06T15:39:44Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:39:44Z",
+          "completed_at": "2026-12-06T15:39:44Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:39:44Z",
+          "completed_at": "2026-12-06T15:41:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 85.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:09Z",
+          "completed_at": "2026-12-06T15:41:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:09Z",
+          "completed_at": "2026-12-06T15:41:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597058,
+      "name": "pair 0 / image",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:37:51Z",
+      "completed_at": "2026-12-06T15:41:12Z",
+      "wall_seconds": 201.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 204.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016925",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 201.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 804.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:52Z",
+          "completed_at": "2026-12-06T15:37:53Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:53Z",
+          "completed_at": "2026-12-06T15:37:57Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:57Z",
+          "completed_at": "2026-12-06T15:37:57Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:37:57Z",
+          "completed_at": "2026-12-06T15:37:57Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:37:57Z",
+          "completed_at": "2026-12-06T15:38:16Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:16Z",
+          "completed_at": "2026-12-06T15:38:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:38:21Z",
+          "completed_at": "2026-12-06T15:41:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 169.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:10Z",
+          "completed_at": "2026-12-06T15:41:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:10Z",
+          "completed_at": "2026-12-06T15:41:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597074,
+      "name": "pair 2 / tree",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:43:55Z",
+      "completed_at": "2026-12-06T15:46:50Z",
+      "wall_seconds": 175.0,
+      "start_offset_seconds": 367.0,
+      "end_offset_seconds": 542.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 366.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 5.0,
+      "seconds_to_save_minute": 55.0,
+      "seconds_until_next_minute": 5.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016936",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 175.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 700.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:56Z",
+          "completed_at": "2026-12-06T15:43:57Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:57Z",
+          "completed_at": "2026-12-06T15:44:01Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:01Z",
+          "completed_at": "2026-12-06T15:44:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:02Z",
+          "completed_at": "2026-12-06T15:44:45Z",
+          "timing_status": "complete",
+          "wall_seconds": 43.0
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:45Z",
+          "completed_at": "2026-12-06T15:44:45Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:45Z",
+          "completed_at": "2026-12-06T15:44:45Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:45Z",
+          "completed_at": "2026-12-06T15:46:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 123.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:46:48Z",
+          "completed_at": "2026-12-06T15:46:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:46:49Z",
+          "completed_at": "2026-12-06T15:46:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146140597091,
+      "name": "pair 1 / image",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:41:14Z",
+      "completed_at": "2026-12-06T15:43:53Z",
+      "wall_seconds": 159.0,
+      "start_offset_seconds": 206.0,
+      "end_offset_seconds": 365.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 205.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 21.0,
+      "seconds_to_save_minute": 39.0,
+      "seconds_until_next_minute": 21.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016933",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 159.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 636.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:14Z",
+          "completed_at": "2026-12-06T15:41:15Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:15Z",
+          "completed_at": "2026-12-06T15:41:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Fetch pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:19Z",
+          "completed_at": "2026-12-06T15:41:20Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Restore tree",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:41:20Z",
+          "completed_at": "2026-12-06T15:41:20Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 5,
+          "name": "Restore image",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:20Z",
+          "completed_at": "2026-12-06T15:41:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 31.0
+        },
+        {
+          "number": 6,
+          "name": "Mount the writable image view",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:41:51Z",
+          "completed_at": "2026-12-06T15:42:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 11.0
+        },
+        {
+          "number": 7,
+          "name": "Compile and audit one submitted proof",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:42:02Z",
+          "completed_at": "2026-12-06T15:43:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 108.0
+        },
+        {
+          "number": 14,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:50Z",
+          "completed_at": "2026-12-06T15:43:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 15,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:43:50Z",
+          "completed_at": "2026-12-06T15:43:50Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "pair 0 / tree",
+      "display_name": "pair 0 / tree",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146140597042,
+      "completed_at": "2026-12-06T15:41:11Z",
+      "elapsed_from_creation_seconds": 203.0,
+      "elapsed_from_run_start_seconds": 203.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 0 / image",
+      "display_name": "pair 0 / image",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146140597058,
+      "completed_at": "2026-12-06T15:41:12Z",
+      "elapsed_from_creation_seconds": 204.0,
+      "elapsed_from_run_start_seconds": 204.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / tree",
+      "display_name": "pair 1 / tree",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146140596990,
+      "completed_at": "2026-12-06T15:44:01Z",
+      "elapsed_from_creation_seconds": 373.0,
+      "elapsed_from_run_start_seconds": 373.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / image",
+      "display_name": "pair 1 / image",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146140597091,
+      "completed_at": "2026-12-06T15:43:53Z",
+      "elapsed_from_creation_seconds": 365.0,
+      "elapsed_from_run_start_seconds": 365.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 2 / tree",
+      "display_name": "pair 2 / tree",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146140597074,
+      "completed_at": "2026-12-06T15:46:50Z",
+      "elapsed_from_creation_seconds": 542.0,
+      "elapsed_from_run_start_seconds": 542.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 2 / image",
+      "display_name": "pair 2 / image",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146140596854,
+      "completed_at": "2026-12-06T15:47:57Z",
+      "elapsed_from_creation_seconds": 609.0,
+      "elapsed_from_run_start_seconds": 609.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 609.0,
+  "merge_ready_from_run_start_seconds": 609.0,
+  "workflow_initial_queue_seconds": null,
+  "workflow_job_admission_delay_seconds": 3.0,
+  "merge_ready_after_job_admission_seconds": 606.0,
+  "longest_job_queue_seconds": 374.0,
+  "longest_job_queue_name": "pair 2 / image",
+  "longest_latest_job_name": "pair 2 / image",
+  "longest_latest_job_seconds": 234.0,
+  "runner_cost": {
+    "raw_runner_seconds": 1135.0,
+    "estimated_rounded_runner_minutes": 21,
+    "rounding_waste_seconds": 125.0,
+    "billed_attempts": [
+      1
+    ],
+    "by_sku": [
+      {
+        "sku": "github_public_actions_linux",
+        "runner_label": "ubuntu-latest",
+        "usd_per_minute": "0",
+        "raw_runner_seconds": 1135.0,
+        "estimated_rounded_runner_minutes": 21,
+        "rounding_waste_seconds": 125.0,
+        "estimated_cost_usd": "0"
+      }
+    ],
+    "unpriced_rounded_runner_minutes": 0,
+    "estimated_cost_usd": "0"
+  },
+  "overlapping_prior_runner_cost": {
+    "runs": [],
+    "raw_runner_seconds": 0.0,
+    "estimated_rounded_runner_minutes": 0,
+    "rounding_waste_seconds": 0.0,
+    "estimated_cost_usd": null
+  },
+  "repository_signals": [],
+  "extensions": {},
+  "test_selection": null,
+  "lane_selection": null,
+  "work_selection": null,
+  "measured_impact": [],
+  "measurements": [],
+  "measurement_errors": [],
+  "critical_path": {
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 609.0,
+    "execution_seconds": 234.0,
+    "observed_path": [
+      "pair 2 / image"
+    ],
+    "execution_path": [
+      "pair 2 / image"
+    ],
+    "nodes": [
+      {
+        "name": "pair 0 / image",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 201.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 33.0
+      },
+      {
+        "name": "pair 0 / tree",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 199.0,
+        "delay_seconds": 4.0,
+        "slack_seconds": 35.0
+      },
+      {
+        "name": "pair 1 / image",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 159.0,
+        "delay_seconds": 206.0,
+        "slack_seconds": 75.0
+      },
+      {
+        "name": "pair 1 / tree",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 167.0,
+        "delay_seconds": 206.0,
+        "slack_seconds": 67.0
+      },
+      {
+        "name": "pair 2 / image",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 234.0,
+        "delay_seconds": 375.0,
+        "slack_seconds": 0.0
+      },
+      {
+        "name": "pair 2 / tree",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 175.0,
+        "delay_seconds": 367.0,
+        "slack_seconds": 59.0
+      }
+    ]
+  }
+}

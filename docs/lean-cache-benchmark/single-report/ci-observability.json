@@ -1,9 +1,7 @@
 {
   "schema_version": "ci-observability/v1",
-  "collection_status": "partial",
-  "collection_errors": [
-    "no required gate was named, so the time-to-gate fields are null. Pass the required check's exact job name (CLI --gate, action required-gates-json). If the repository requires no check, name its aggregate job; `ci-esta adoption` lists the candidates."
-  ],
+  "collection_status": "complete",
+  "collection_errors": [],
   "provenance": {
     "repository": "aviadr1/open-math-agents",
     "workflow_name": "First proof verdict from a cold Lean cache",
@@ -13,7 +11,7 @@
     "pull_request_number": null,
     "workflow_created_at": "2026-12-06T15:24:39Z",
     "workflow_run_started_at": "2026-12-06T15:24:39Z",
-    "observed_at": "2026-12-06T15:32:08.592043Z"
+    "observed_at": "2026-12-06T15:42:06.333224Z"
   },
   "latest_attempt_jobs": [
     {
@@ -1995,12 +1993,117 @@
       ]
     }
   ],
-  "required_gates": [],
-  "merge_ready_from_creation_seconds": null,
-  "merge_ready_from_run_start_seconds": null,
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "pair 0 / tree",
+      "display_name": "pair 0 / tree",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136334626,
+      "completed_at": "2026-12-06T15:26:46Z",
+      "elapsed_from_creation_seconds": 127.0,
+      "elapsed_from_run_start_seconds": 127.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 0 / image",
+      "display_name": "pair 0 / image",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136334802,
+      "completed_at": "2026-12-06T15:26:11Z",
+      "elapsed_from_creation_seconds": 92.0,
+      "elapsed_from_run_start_seconds": 92.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / tree",
+      "display_name": "pair 1 / tree",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136334917,
+      "completed_at": "2026-12-06T15:28:22Z",
+      "elapsed_from_creation_seconds": 223.0,
+      "elapsed_from_run_start_seconds": 223.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / image",
+      "display_name": "pair 1 / image",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136335077,
+      "completed_at": "2026-12-06T15:27:36Z",
+      "elapsed_from_creation_seconds": 177.0,
+      "elapsed_from_run_start_seconds": 177.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 2 / tree",
+      "display_name": "pair 2 / tree",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136334868,
+      "completed_at": "2026-12-06T15:29:35Z",
+      "elapsed_from_creation_seconds": 296.0,
+      "elapsed_from_run_start_seconds": 296.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 2 / image",
+      "display_name": "pair 2 / image",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136334990,
+      "completed_at": "2026-12-06T15:29:55Z",
+      "elapsed_from_creation_seconds": 316.0,
+      "elapsed_from_run_start_seconds": 316.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 3 / tree",
+      "display_name": "pair 3 / tree",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136334970,
+      "completed_at": "2026-12-06T15:32:03Z",
+      "elapsed_from_creation_seconds": 444.0,
+      "elapsed_from_run_start_seconds": 444.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 3 / image",
+      "display_name": "pair 3 / image",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146136334984,
+      "completed_at": "2026-12-06T15:31:06Z",
+      "elapsed_from_creation_seconds": 387.0,
+      "elapsed_from_run_start_seconds": 387.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 444.0,
+  "merge_ready_from_run_start_seconds": 444.0,
   "workflow_initial_queue_seconds": null,
   "workflow_job_admission_delay_seconds": 3.0,
-  "merge_ready_after_job_admission_seconds": null,
+  "merge_ready_after_job_admission_seconds": 441.0,
   "longest_job_queue_seconds": 318.0,
   "longest_job_queue_name": "pair 3 / tree",
   "longest_latest_job_name": "pair 3 / tree",
@@ -2042,12 +2145,81 @@
   "measurements": [],
   "measurement_errors": [],
   "critical_path": {
-    "status": "unavailable",
-    "reason": "Explicit job dependencies and Actions gates are required",
-    "elapsed_seconds": null,
-    "execution_seconds": null,
-    "observed_path": [],
-    "execution_path": [],
-    "nodes": []
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 444.0,
+    "execution_seconds": 126.0,
+    "observed_path": [
+      "pair 3 / tree"
+    ],
+    "execution_path": [
+      "pair 3 / tree"
+    ],
+    "nodes": [
+      {
+        "name": "pair 0 / image",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 89.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 37.0
+      },
+      {
+        "name": "pair 0 / tree",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 124.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 2.0
+      },
+      {
+        "name": "pair 1 / image",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 82.0,
+        "delay_seconds": 95.0,
+        "slack_seconds": 44.0
+      },
+      {
+        "name": "pair 1 / tree",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 93.0,
+        "delay_seconds": 130.0,
+        "slack_seconds": 33.0
+      },
+      {
+        "name": "pair 2 / image",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 90.0,
+        "delay_seconds": 226.0,
+        "slack_seconds": 36.0
+      },
+      {
+        "name": "pair 2 / tree",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 116.0,
+        "delay_seconds": 180.0,
+        "slack_seconds": 10.0
+      },
+      {
+        "name": "pair 3 / image",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 89.0,
+        "delay_seconds": 298.0,
+        "slack_seconds": 37.0
+      },
+      {
+        "name": "pair 3 / tree",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 126.0,
+        "delay_seconds": 318.0,
+        "slack_seconds": 0.0
+      }
+    ]
   }
 }
