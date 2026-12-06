@@ -1,0 +1,1208 @@
+{
+  "repository": "lefttosolve2/open-math-agents",
+  "collected_at": "2026-12-06T15:12:50.234807+00:00",
+  "workflow": "check-proof.yml",
+  "job": "check",
+  "cohort": "Most recent completed workflow runs per event, up to --per-event. Job durations include failures and exclude cancellations. Queue is measured from job creation. Verdict is measured from workflow creation and excludes reruns. Missing timings are null. Live rows sample the newest queued and running workflows per event. Waiting jobs are right-censored.",
+  "queued_workflows": {
+    "pull_request": 7
+  },
+  "sampled_completed_workflows": {
+    "pull_request": 50
+  },
+  "groups": [
+    {
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "queue_s": {
+        "n": 49,
+        "median_s": 3.0,
+        "p95_s": 3.0
+      },
+      "verdict_s": {
+        "n": 49,
+        "median_s": 94.0,
+        "p95_s": 124.0
+      },
+      "job_s": {
+        "n": 49,
+        "median_s": 90.0,
+        "p95_s": 121.0
+      },
+      "cache_s": {
+        "n": 47,
+        "median_s": 54.0,
+        "p95_s": 85.0
+      },
+      "work_s": {
+        "n": 47,
+        "median_s": 15.0,
+        "p95_s": 47.0
+      }
+    }
+  ],
+  "live_jobs": [
+    {
+      "run_id": 47665505117,
+      "job_id": 146132416200,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:39Z",
+      "started_at": "2026-12-06T15:12:41Z",
+      "active_steps": [
+        "Run actions/checkout@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665496905,
+      "job_id": 146132391143,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:34Z",
+      "started_at": "2026-12-06T15:12:36Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665494958,
+      "job_id": 146132384678,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:33Z",
+      "started_at": "2026-12-06T15:12:35Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665484388,
+      "job_id": 146132351524,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:27Z",
+      "started_at": "2026-12-06T15:12:30Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665482696,
+      "job_id": 146132346675,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:26Z",
+      "started_at": "2026-12-06T15:12:29Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665477566,
+      "job_id": 146132331427,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:24Z",
+      "started_at": "2026-12-06T15:12:26Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665464869,
+      "job_id": 146132290923,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:17Z",
+      "started_at": "2026-12-06T15:12:19Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665446698,
+      "job_id": 146132234943,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:06Z",
+      "started_at": "2026-12-06T15:12:09Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665438618,
+      "job_id": 146132211727,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:02Z",
+      "started_at": "2026-12-06T15:12:04Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665437677,
+      "job_id": 146132208835,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:12:02Z",
+      "started_at": "2026-12-06T15:12:04Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665423522,
+      "job_id": 146132164654,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:53Z",
+      "started_at": "2026-12-06T15:11:56Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665417246,
+      "job_id": 146132144220,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:49Z",
+      "started_at": "2026-12-06T15:11:52Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665406051,
+      "job_id": 146132109090,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:43Z",
+      "started_at": "2026-12-06T15:11:45Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665404537,
+      "job_id": 146132104477,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:42Z",
+      "started_at": "2026-12-06T15:11:45Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665400332,
+      "job_id": 146132091018,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:39Z",
+      "started_at": "2026-12-06T15:11:42Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665400089,
+      "job_id": 146132090656,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:39Z",
+      "started_at": "2026-12-06T15:11:42Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665399925,
+      "job_id": 146132090025,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:39Z",
+      "started_at": "2026-12-06T15:11:42Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665394308,
+      "job_id": 146132073119,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:36Z",
+      "started_at": "2026-12-06T15:11:38Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665393742,
+      "job_id": 146132071251,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:35Z",
+      "started_at": "2026-12-06T15:11:38Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665392455,
+      "job_id": 146132068440,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:35Z",
+      "started_at": "2026-12-06T15:11:37Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665391390,
+      "job_id": 146132064295,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:34Z",
+      "started_at": "2026-12-06T15:11:37Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665390677,
+      "job_id": 146132061773,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:34Z",
+      "started_at": "2026-12-06T15:11:36Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665389689,
+      "job_id": 146132058585,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:33Z",
+      "started_at": "2026-12-06T15:11:35Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665387140,
+      "job_id": 146132051091,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:31Z",
+      "started_at": "2026-12-06T15:11:34Z",
+      "active_steps": [
+        "Run actions/cache/restore@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665387926,
+      "job_id": 146132053682,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:32Z",
+      "started_at": "2026-12-06T15:11:35Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665337138,
+      "job_id": 146131896936,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:03Z",
+      "started_at": "2026-12-06T15:11:05Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665331621,
+      "job_id": 146131879717,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:11:00Z",
+      "started_at": "2026-12-06T15:11:02Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665327983,
+      "job_id": 146131868480,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:57Z",
+      "started_at": "2026-12-06T15:11:00Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665328444,
+      "job_id": 146131870374,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:58Z",
+      "started_at": "2026-12-06T15:11:00Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665326657,
+      "job_id": 146131866046,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:57Z",
+      "started_at": "2026-12-06T15:10:59Z",
+      "active_steps": [
+        "Post Run actions/checkout@v4"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665323560,
+      "job_id": 146131855251,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:55Z",
+      "started_at": "2026-12-06T15:10:58Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665306063,
+      "job_id": 146131800018,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:45Z",
+      "started_at": "2026-12-06T15:10:48Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665295649,
+      "job_id": 146131769640,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:39Z",
+      "started_at": "2026-12-06T15:10:42Z",
+      "active_steps": [
+        "Post Run actions/checkout@v4"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665276338,
+      "job_id": 146131712037,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:29Z",
+      "started_at": "2026-12-06T15:10:31Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665271159,
+      "job_id": 146131697369,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:27Z",
+      "started_at": "2026-12-06T15:10:29Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665250187,
+      "job_id": 146131635451,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:16Z",
+      "started_at": "2026-12-06T15:10:18Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47665227116,
+      "job_id": 146131567758,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:10:03Z",
+      "started_at": "2026-12-06T15:10:06Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665200535,
+      "job_id": 146131483372,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:09:46Z",
+      "started_at": "2026-12-06T15:09:49Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665155231,
+      "job_id": 146131334829,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:09:19Z",
+      "started_at": "2026-12-06T15:09:22Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47665123792,
+      "job_id": 146131235720,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:09:01Z",
+      "started_at": "2026-12-06T15:09:04Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47664900393,
+      "job_id": 146130530820,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:06:53Z",
+      "started_at": "2026-12-06T15:06:56Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47664886782,
+      "job_id": 146130488024,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:06:45Z",
+      "started_at": "2026-12-06T15:06:48Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 3.0
+    },
+    {
+      "run_id": 47664871872,
+      "job_id": 146130443139,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:06:37Z",
+      "started_at": "2026-12-06T15:06:39Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    },
+    {
+      "run_id": 47664867355,
+      "job_id": 146130428599,
+      "pool": "ubuntu-latest",
+      "event": "pull_request",
+      "status": "in_progress",
+      "created_at": "2026-12-06T15:06:34Z",
+      "started_at": "2026-12-06T15:06:36Z",
+      "active_steps": [
+        "Compile and audit axioms"
+      ],
+      "queue_s": 2.0
+    }
+  ],
+  "jobs": [
+    {
+      "run_id": 47665388120,
+      "job_id": 146132053998,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 61.0,
+      "job_s": 57.0,
+      "cache_s": 40.0,
+      "work_s": 6.0
+    },
+    {
+      "run_id": 47665381497,
+      "job_id": 146132032803,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 61.0,
+      "job_s": 58.0,
+      "cache_s": 40.0,
+      "work_s": 7.0
+    },
+    {
+      "run_id": 47665367771,
+      "job_id": 146131989645,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 64.0,
+      "job_s": 61.0,
+      "cache_s": 41.0,
+      "work_s": 10.0
+    },
+    {
+      "run_id": 47665339686,
+      "job_id": 146131904820,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 76.0,
+      "job_s": 73.0,
+      "cache_s": 41.0,
+      "work_s": 21.0
+    },
+    {
+      "run_id": 47665340209,
+      "job_id": 146131906003,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 67.0,
+      "job_s": 64.0,
+      "cache_s": 40.0,
+      "work_s": 11.0
+    },
+    {
+      "run_id": 47665316134,
+      "job_id": 146131831812,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "failure",
+      "queue_s": 2.0,
+      "verdict_s": 14.0,
+      "job_s": 11.0,
+      "cache_s": null,
+      "work_s": null
+    },
+    {
+      "run_id": 47665313227,
+      "job_id": 146131824765,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 72.0,
+      "job_s": 69.0,
+      "cache_s": 39.0,
+      "work_s": 19.0
+    },
+    {
+      "run_id": 47665314704,
+      "job_id": 146131827324,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 103.0,
+      "job_s": 99.0,
+      "cache_s": 39.0,
+      "work_s": 47.0
+    },
+    {
+      "run_id": 47665301288,
+      "job_id": 146131786855,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 106.0,
+      "job_s": 103.0,
+      "cache_s": 83.0,
+      "work_s": 6.0
+    },
+    {
+      "run_id": 47665300524,
+      "job_id": 146131784374,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 64.0,
+      "job_s": 60.0,
+      "cache_s": 40.0,
+      "work_s": 10.0
+    },
+    {
+      "run_id": 47665296566,
+      "job_id": 146131772743,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 84.0,
+      "job_s": 80.0,
+      "cache_s": 58.0,
+      "work_s": 10.0
+    },
+    {
+      "run_id": 47665296531,
+      "job_id": 146131772717,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 109.0,
+      "job_s": 106.0,
+      "cache_s": 77.0,
+      "work_s": 18.0
+    },
+    {
+      "run_id": 47665288952,
+      "job_id": 146131750250,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 109.0,
+      "job_s": 105.0,
+      "cache_s": 78.0,
+      "work_s": 15.0
+    },
+    {
+      "run_id": 47665284273,
+      "job_id": 146131735836,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 96.0,
+      "job_s": 93.0,
+      "cache_s": 77.0,
+      "work_s": 5.0
+    },
+    {
+      "run_id": 47665280846,
+      "job_id": 146131725325,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 108.0,
+      "job_s": 105.0,
+      "cache_s": 76.0,
+      "work_s": 18.0
+    },
+    {
+      "run_id": 47665279483,
+      "job_id": 146131722066,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 110.0,
+      "job_s": 106.0,
+      "cache_s": 39.0,
+      "work_s": 56.0
+    },
+    {
+      "run_id": 47665271165,
+      "job_id": 146131697058,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 117.0,
+      "job_s": 114.0,
+      "cache_s": 82.0,
+      "work_s": 17.0
+    },
+    {
+      "run_id": 47665268851,
+      "job_id": 146131689580,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 63.0,
+      "job_s": 60.0,
+      "cache_s": 41.0,
+      "work_s": 9.0
+    },
+    {
+      "run_id": 47665267473,
+      "job_id": 146131686087,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 103.0,
+      "job_s": 100.0,
+      "cache_s": 83.0,
+      "work_s": 5.0
+    },
+    {
+      "run_id": 47665263338,
+      "job_id": 146131673394,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 88.0,
+      "job_s": 85.0,
+      "cache_s": 50.0,
+      "work_s": 21.0
+    },
+    {
+      "run_id": 47665259647,
+      "job_id": 146131662815,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 90.0,
+      "job_s": 87.0,
+      "cache_s": 38.0,
+      "work_s": 39.0
+    },
+    {
+      "run_id": 47665258692,
+      "job_id": 146131661391,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 79.0,
+      "job_s": 75.0,
+      "cache_s": 43.0,
+      "work_s": 22.0
+    },
+    {
+      "run_id": 47665254116,
+      "job_id": 146131646118,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 97.0,
+      "job_s": 94.0,
+      "cache_s": 78.0,
+      "work_s": 6.0
+    },
+    {
+      "run_id": 47665250167,
+      "job_id": 146131635752,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 94.0,
+      "job_s": 90.0,
+      "cache_s": 54.0,
+      "work_s": 21.0
+    },
+    {
+      "run_id": 47665250739,
+      "job_id": 146131636985,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 94.0,
+      "job_s": 91.0,
+      "cache_s": 38.0,
+      "work_s": 43.0
+    },
+    {
+      "run_id": 47665250160,
+      "job_id": 146131635461,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 116.0,
+      "job_s": 113.0,
+      "cache_s": 75.0,
+      "work_s": 27.0
+    },
+    {
+      "run_id": 47665247595,
+      "job_id": 146131628239,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 120.0,
+      "job_s": 117.0,
+      "cache_s": 94.0,
+      "work_s": 8.0
+    },
+    {
+      "run_id": 47665247342,
+      "job_id": 146131627186,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 65.0,
+      "job_s": 61.0,
+      "cache_s": 40.0,
+      "work_s": 10.0
+    },
+    {
+      "run_id": 47665246762,
+      "job_id": 146131625307,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 72.0,
+      "job_s": 69.0,
+      "cache_s": 40.0,
+      "work_s": 18.0
+    },
+    {
+      "run_id": 47665241996,
+      "job_id": 146131611126,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 60.0,
+      "job_s": 57.0,
+      "cache_s": 40.0,
+      "work_s": 6.0
+    },
+    {
+      "run_id": 47665241973,
+      "job_id": 146131611449,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 108.0,
+      "job_s": 104.0,
+      "cache_s": 78.0,
+      "work_s": 16.0
+    },
+    {
+      "run_id": 47665236883,
+      "job_id": 146131595783,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 72.0,
+      "job_s": 69.0,
+      "cache_s": 40.0,
+      "work_s": 18.0
+    },
+    {
+      "run_id": 47665235595,
+      "job_id": 146131592152,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 108.0,
+      "job_s": 105.0,
+      "cache_s": 84.0,
+      "work_s": 6.0
+    },
+    {
+      "run_id": 47665234551,
+      "job_id": 146131589237,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 68.0,
+      "job_s": 64.0,
+      "cache_s": 43.0,
+      "work_s": 9.0
+    },
+    {
+      "run_id": 47665233588,
+      "job_id": 146131586247,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 99.0,
+      "job_s": 96.0,
+      "cache_s": 79.0,
+      "work_s": 4.0
+    },
+    {
+      "run_id": 47665232381,
+      "job_id": 146131582570,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 66.0,
+      "job_s": 63.0,
+      "cache_s": 42.0,
+      "work_s": 10.0
+    },
+    {
+      "run_id": 47665233097,
+      "job_id": 146131584412,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 79.0,
+      "job_s": 75.0,
+      "cache_s": 43.0,
+      "work_s": 18.0
+    },
+    {
+      "run_id": 47665231937,
+      "job_id": 146131582028,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 119.0,
+      "job_s": 116.0,
+      "cache_s": 85.0,
+      "work_s": 19.0
+    },
+    {
+      "run_id": 47665231022,
+      "job_id": 146131579056,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 64.0,
+      "job_s": 61.0,
+      "cache_s": 41.0,
+      "work_s": 9.0
+    },
+    {
+      "run_id": 47665228549,
+      "job_id": 146131572211,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 135.0,
+      "job_s": 132.0,
+      "cache_s": 74.0,
+      "work_s": 45.0
+    },
+    {
+      "run_id": 47665227913,
+      "job_id": 146131569799,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 89.0,
+      "job_s": 86.0,
+      "cache_s": 54.0,
+      "work_s": 18.0
+    },
+    {
+      "run_id": 47665228865,
+      "job_id": 146131572337,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 115.0,
+      "job_s": 112.0,
+      "cache_s": 79.0,
+      "work_s": 22.0
+    },
+    {
+      "run_id": 47665223605,
+      "job_id": 146131558391,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 108.0,
+      "job_s": 105.0,
+      "cache_s": 85.0,
+      "work_s": 8.0
+    },
+    {
+      "run_id": 47665224554,
+      "job_id": 146131560307,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 143.0,
+      "job_s": 140.0,
+      "cache_s": 79.0,
+      "work_s": 47.0
+    },
+    {
+      "run_id": 47665220040,
+      "job_id": 146131547229,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 3.0,
+      "verdict_s": 77.0,
+      "job_s": 73.0,
+      "cache_s": 54.0,
+      "work_s": 6.0
+    },
+    {
+      "run_id": 47665216431,
+      "job_id": 146131535710,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 108.0,
+      "job_s": 105.0,
+      "cache_s": 78.0,
+      "work_s": 15.0
+    },
+    {
+      "run_id": 47665216339,
+      "job_id": 146131535657,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 124.0,
+      "job_s": 121.0,
+      "cache_s": 82.0,
+      "work_s": 24.0
+    },
+    {
+      "run_id": 47665212176,
+      "job_id": 146131521097,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "failure",
+      "queue_s": 2.0,
+      "verdict_s": 16.0,
+      "job_s": 13.0,
+      "cache_s": null,
+      "work_s": null
+    },
+    {
+      "run_id": 47665211902,
+      "job_id": 146131519935,
+      "event": "pull_request",
+      "pool": "ubuntu-latest",
+      "conclusion": "success",
+      "queue_s": 2.0,
+      "verdict_s": 114.0,
+      "job_s": 111.0,
+      "cache_s": 89.0,
+      "work_s": 8.0
+    }
+  ]
+}

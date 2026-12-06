@@ -1,0 +1,449 @@
+{
+  "schema_version": "ci-observability/v1",
+  "collection_status": "complete",
+  "collection_errors": [],
+  "provenance": {
+    "repository": "lefttosolve2/open-math-agents",
+    "workflow_name": "check-proof #209479",
+    "run_id": 47657932168,
+    "run_attempt": 1,
+    "head_sha": "77674c293a5be49584a36ca908657719e9dbe0f7",
+    "pull_request_number": null,
+    "workflow_created_at": "2026-12-06T13:57:02Z",
+    "workflow_run_started_at": "2026-12-06T13:57:02Z",
+    "observed_at": "2026-12-06T15:09:56.100224Z"
+  },
+  "latest_attempt_jobs": [
+    {
+      "job_id": 146108587201,
+      "name": "check",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T13:57:05Z",
+      "completed_at": "2026-12-06T13:58:45Z",
+      "wall_seconds": 100.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 103.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 2,
+      "rounding_waste_seconds": 20.0,
+      "seconds_to_save_minute": 40.0,
+      "seconds_until_next_minute": 20.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000171815",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:06Z",
+          "completed_at": "2026-12-06T13:57:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:06Z",
+          "completed_at": "2026-12-06T13:57:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Exactly one new file under proofs/, reductions/ or statements/",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:10Z",
+          "completed_at": "2026-12-06T13:57:11Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:11Z",
+          "completed_at": "2026-12-06T13:57:12Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 5,
+          "name": "Lint (before anything compiles)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:12Z",
+          "completed_at": "2026-12-06T13:57:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 6,
+          "name": "Pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:13Z",
+          "completed_at": "2026-12-06T13:57:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:14Z",
+          "completed_at": "2026-12-06T13:58:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 75.0
+        },
+        {
+          "number": 8,
+          "name": "Lean toolchain and Mathlib cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:29Z",
+          "completed_at": "2026-12-06T13:58:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Compile and audit axioms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:29Z",
+          "completed_at": "2026-12-06T13:58:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 13.0
+        },
+        {
+          "number": 10,
+          "name": "Record PR number",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:42Z",
+          "completed_at": "2026-12-06T13:58:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:42Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 12,
+          "name": "Fail unless accepted",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:43Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 24,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:43Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:43Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "billing_jobs": [
+    {
+      "job_id": 146108587201,
+      "name": "check",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T13:57:05Z",
+      "completed_at": "2026-12-06T13:58:45Z",
+      "wall_seconds": 100.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 103.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 2,
+      "rounding_waste_seconds": 20.0,
+      "seconds_to_save_minute": 40.0,
+      "seconds_until_next_minute": 20.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000171815",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 100.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 400.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:06Z",
+          "completed_at": "2026-12-06T13:57:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:06Z",
+          "completed_at": "2026-12-06T13:57:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 4.0
+        },
+        {
+          "number": 3,
+          "name": "Exactly one new file under proofs/, reductions/ or statements/",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:10Z",
+          "completed_at": "2026-12-06T13:57:11Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 4,
+          "name": "Already on main? (a duplicate is turned away before minutes of compiling)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:11Z",
+          "completed_at": "2026-12-06T13:57:12Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 5,
+          "name": "Lint (before anything compiles)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:12Z",
+          "completed_at": "2026-12-06T13:57:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 6,
+          "name": "Pinned formal-conjectures",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:13Z",
+          "completed_at": "2026-12-06T13:57:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 7,
+          "name": "Run actions/cache/restore@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:57:14Z",
+          "completed_at": "2026-12-06T13:58:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 75.0
+        },
+        {
+          "number": 8,
+          "name": "Lean toolchain and Mathlib cache",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:29Z",
+          "completed_at": "2026-12-06T13:58:29Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Compile and audit axioms",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:29Z",
+          "completed_at": "2026-12-06T13:58:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 13.0
+        },
+        {
+          "number": 10,
+          "name": "Record PR number",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:42Z",
+          "completed_at": "2026-12-06T13:58:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 11,
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:42Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 12,
+          "name": "Fail unless accepted",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:43Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 24,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:43Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 25,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T13:58:43Z",
+          "completed_at": "2026-12-06T13:58:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "check",
+      "display_name": "check",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146108587201,
+      "completed_at": "2026-12-06T13:58:45Z",
+      "elapsed_from_creation_seconds": 103.0,
+      "elapsed_from_run_start_seconds": 103.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 103.0,
+  "merge_ready_from_run_start_seconds": 103.0,
+  "workflow_initial_queue_seconds": null,
+  "workflow_job_admission_delay_seconds": 3.0,
+  "merge_ready_after_job_admission_seconds": 100.0,
+  "longest_job_queue_seconds": 2.0,
+  "longest_job_queue_name": "check",
+  "longest_latest_job_name": "check",
+  "longest_latest_job_seconds": 100.0,
+  "runner_cost": {
+    "raw_runner_seconds": 100.0,
+    "estimated_rounded_runner_minutes": 2,
+    "rounding_waste_seconds": 20.0,
+    "billed_attempts": [
+      1
+    ],
+    "by_sku": [
+      {
+        "sku": "github_public_actions_linux",
+        "runner_label": "ubuntu-latest",
+        "usd_per_minute": "0",
+        "raw_runner_seconds": 100.0,
+        "estimated_rounded_runner_minutes": 2,
+        "rounding_waste_seconds": 20.0,
+        "estimated_cost_usd": "0"
+      }
+    ],
+    "unpriced_rounded_runner_minutes": 0,
+    "estimated_cost_usd": "0"
+  },
+  "overlapping_prior_runner_cost": {
+    "runs": [],
+    "raw_runner_seconds": 0.0,
+    "estimated_rounded_runner_minutes": 0,
+    "rounding_waste_seconds": 0.0,
+    "estimated_cost_usd": null
+  },
+  "repository_signals": [],
+  "extensions": {},
+  "test_selection": null,
+  "lane_selection": null,
+  "work_selection": null,
+  "measured_impact": [],
+  "measurements": [],
+  "measurement_errors": [],
+  "critical_path": {
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 103.0,
+    "execution_seconds": 100.0,
+    "observed_path": [
+      "check"
+    ],
+    "execution_path": [
+      "check"
+    ],
+    "nodes": [
+      {
+        "name": "check",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 100.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 0.0
+      }
+    ]
+  }
+}
