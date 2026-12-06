@@ -1,0 +1,913 @@
+{
+  "schema_version": "ci-observability/v1",
+  "collection_status": "complete",
+  "collection_errors": [],
+  "provenance": {
+    "repository": "aviadr1/open-math-agents",
+    "workflow_name": "Measure full site batch fixture with a controlled renewal timer",
+    "run_id": 47668781788,
+    "run_attempt": 1,
+    "head_sha": "83ba4eb9f25992ad895ca39c51b675051c7e2ddc",
+    "pull_request_number": null,
+    "workflow_created_at": "2026-12-06T15:44:44Z",
+    "workflow_run_started_at": "2026-12-06T15:44:44Z",
+    "observed_at": "2026-12-06T15:49:29.490122Z"
+  },
+  "latest_attempt_jobs": [
+    {
+      "job_id": 146142781769,
+      "name": "pair 1 / controlled",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:47Z",
+      "completed_at": "2026-12-06T15:47:35Z",
+      "wall_seconds": 168.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 171.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 12.0,
+      "seconds_to_save_minute": 48.0,
+      "seconds_until_next_minute": 12.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016941",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:47:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 160.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:32Z",
+          "completed_at": "2026-12-06T15:47:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:32Z",
+          "completed_at": "2026-12-06T15:47:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146142781927,
+      "name": "pair 1 / wall",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:47Z",
+      "completed_at": "2026-12-06T15:49:08Z",
+      "wall_seconds": 261.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 264.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016942",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 255.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:06Z",
+          "completed_at": "2026-12-06T15:49:07Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:07Z",
+          "completed_at": "2026-12-06T15:49:07Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146142782003,
+      "name": "pair 0 / controlled",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:48Z",
+      "completed_at": "2026-12-06T15:48:12Z",
+      "wall_seconds": 204.0,
+      "start_offset_seconds": 4.0,
+      "end_offset_seconds": 208.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 36.0,
+      "seconds_to_save_minute": 24.0,
+      "seconds_until_next_minute": 36.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016943",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:48:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 198.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:48:10Z",
+          "completed_at": "2026-12-06T15:48:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:48:10Z",
+          "completed_at": "2026-12-06T15:48:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146142782031,
+      "name": "pair 0 / wall",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:48Z",
+      "completed_at": "2026-12-06T15:49:09Z",
+      "wall_seconds": 261.0,
+      "start_offset_seconds": 4.0,
+      "end_offset_seconds": 265.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016944",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 255.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:06Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:06Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "billing_jobs": [
+    {
+      "job_id": 146142781769,
+      "name": "pair 1 / controlled",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:47Z",
+      "completed_at": "2026-12-06T15:47:35Z",
+      "wall_seconds": 168.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 171.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 3,
+      "rounding_waste_seconds": 12.0,
+      "seconds_to_save_minute": 48.0,
+      "seconds_until_next_minute": 12.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016941",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 168.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 672.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:47:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 160.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:32Z",
+          "completed_at": "2026-12-06T15:47:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:47:32Z",
+          "completed_at": "2026-12-06T15:47:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146142781927,
+      "name": "pair 1 / wall",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:47Z",
+      "completed_at": "2026-12-06T15:49:08Z",
+      "wall_seconds": 261.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 264.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 2.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016942",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 261.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 1044.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 255.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:06Z",
+          "completed_at": "2026-12-06T15:49:07Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:07Z",
+          "completed_at": "2026-12-06T15:49:07Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146142782003,
+      "name": "pair 0 / controlled",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:48Z",
+      "completed_at": "2026-12-06T15:48:12Z",
+      "wall_seconds": 204.0,
+      "start_offset_seconds": 4.0,
+      "end_offset_seconds": 208.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 4,
+      "rounding_waste_seconds": 36.0,
+      "seconds_to_save_minute": 24.0,
+      "seconds_until_next_minute": 36.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016943",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 204.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 816.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:44:52Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:52Z",
+          "completed_at": "2026-12-06T15:48:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 198.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:48:10Z",
+          "completed_at": "2026-12-06T15:48:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:48:10Z",
+          "completed_at": "2026-12-06T15:48:10Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "job_id": 146142782031,
+      "name": "pair 0 / wall",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T15:44:48Z",
+      "completed_at": "2026-12-06T15:49:09Z",
+      "wall_seconds": 261.0,
+      "start_offset_seconds": 4.0,
+      "end_offset_seconds": 265.0,
+      "queued_offset_seconds": 1.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 5,
+      "rounding_waste_seconds": 39.0,
+      "seconds_to_save_minute": 21.0,
+      "seconds_until_next_minute": 39.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000016944",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 261.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 1044.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:48Z",
+          "completed_at": "2026-12-06T15:44:49Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 2,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:49Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 3,
+          "name": "Select original fixture",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:44:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 4,
+          "name": "Run every site batch integration check",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:44:51Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 255.0
+        },
+        {
+          "number": 8,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:06Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 9,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T15:49:06Z",
+          "completed_at": "2026-12-06T15:49:06Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "pair 0 / wall",
+      "display_name": "pair 0 / wall",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146142782031,
+      "completed_at": "2026-12-06T15:49:09Z",
+      "elapsed_from_creation_seconds": 265.0,
+      "elapsed_from_run_start_seconds": 265.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 0 / controlled",
+      "display_name": "pair 0 / controlled",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146142782003,
+      "completed_at": "2026-12-06T15:48:12Z",
+      "elapsed_from_creation_seconds": 208.0,
+      "elapsed_from_run_start_seconds": 208.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / wall",
+      "display_name": "pair 1 / wall",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146142781927,
+      "completed_at": "2026-12-06T15:49:08Z",
+      "elapsed_from_creation_seconds": 264.0,
+      "elapsed_from_run_start_seconds": 264.0,
+      "direct_prerequisites": []
+    },
+    {
+      "kind": "actions_job",
+      "identity": "pair 1 / controlled",
+      "display_name": "pair 1 / controlled",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146142781769,
+      "completed_at": "2026-12-06T15:47:35Z",
+      "elapsed_from_creation_seconds": 171.0,
+      "elapsed_from_run_start_seconds": 171.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 265.0,
+  "merge_ready_from_run_start_seconds": 265.0,
+  "workflow_initial_queue_seconds": null,
+  "workflow_job_admission_delay_seconds": 3.0,
+  "merge_ready_after_job_admission_seconds": 262.0,
+  "longest_job_queue_seconds": 3.0,
+  "longest_job_queue_name": "pair 0 / wall",
+  "longest_latest_job_name": "pair 1 / wall",
+  "longest_latest_job_seconds": 261.0,
+  "runner_cost": {
+    "raw_runner_seconds": 894.0,
+    "estimated_rounded_runner_minutes": 17,
+    "rounding_waste_seconds": 126.0,
+    "billed_attempts": [
+      1
+    ],
+    "by_sku": [
+      {
+        "sku": "github_public_actions_linux",
+        "runner_label": "ubuntu-latest",
+        "usd_per_minute": "0",
+        "raw_runner_seconds": 894.0,
+        "estimated_rounded_runner_minutes": 17,
+        "rounding_waste_seconds": 126.0,
+        "estimated_cost_usd": "0"
+      }
+    ],
+    "unpriced_rounded_runner_minutes": 0,
+    "estimated_cost_usd": "0"
+  },
+  "overlapping_prior_runner_cost": {
+    "runs": [],
+    "raw_runner_seconds": 0.0,
+    "estimated_rounded_runner_minutes": 0,
+    "rounding_waste_seconds": 0.0,
+    "estimated_cost_usd": null
+  },
+  "repository_signals": [],
+  "extensions": {},
+  "test_selection": null,
+  "lane_selection": null,
+  "work_selection": null,
+  "measured_impact": [],
+  "measurements": [],
+  "measurement_errors": [],
+  "critical_path": {
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 265.0,
+    "execution_seconds": 261.0,
+    "observed_path": [
+      "pair 0 / wall"
+    ],
+    "execution_path": [
+      "pair 1 / wall"
+    ],
+    "nodes": [
+      {
+        "name": "pair 0 / controlled",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 204.0,
+        "delay_seconds": 4.0,
+        "slack_seconds": 57.0
+      },
+      {
+        "name": "pair 0 / wall",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 261.0,
+        "delay_seconds": 4.0,
+        "slack_seconds": 0.0
+      },
+      {
+        "name": "pair 1 / controlled",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 168.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 93.0
+      },
+      {
+        "name": "pair 1 / wall",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 261.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 0.0
+      }
+    ]
+  }
+}

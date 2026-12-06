@@ -1,0 +1,2 @@
+spacing guard enabled: fixture exit 0
+spacing guard disabled: fixture exit 1

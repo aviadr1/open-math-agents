@@ -1,0 +1,3 @@
+15:54:14 #7 checked: it lands with the loop's next group
+15:54:15 #8 checked: it lands with the loop's next group
+15:54:15 push gap: the group lands in 138s

@@ -1,0 +1,1089 @@
+{
+  "schema_version": "ci-observability/v1",
+  "collection_status": "complete",
+  "collection_errors": [],
+  "provenance": {
+    "repository": "lefttosolve2/open-math-agents",
+    "workflow_name": "test",
+    "run_id": 47659691143,
+    "run_attempt": 1,
+    "head_sha": "ba4272473f8706731e715e4cdec88c8fe38f246e",
+    "pull_request_number": null,
+    "workflow_created_at": "2026-12-06T14:14:47Z",
+    "workflow_run_started_at": "2026-12-06T14:14:47Z",
+    "observed_at": "2026-12-06T15:58:29.409852Z"
+  },
+  "latest_attempt_jobs": [
+    {
+      "job_id": 146114142458,
+      "name": "test",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T14:14:50Z",
+      "completed_at": "2026-12-06T14:37:56Z",
+      "wall_seconds": 1386.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 1389.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 24,
+      "rounding_waste_seconds": 54.0,
+      "seconds_to_save_minute": 6.0,
+      "seconds_until_next_minute": 54.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000172056",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": null,
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:14:51Z",
+          "completed_at": "2026-12-06T14:14:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:14:52Z",
+          "completed_at": "2026-12-06T14:15:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 13.0
+        },
+        {
+          "number": 3,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:15:05Z",
+          "completed_at": "2026-12-06T14:16:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 64.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:09Z",
+          "completed_at": "2026-12-06T14:16:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 5,
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:14Z",
+          "completed_at": "2026-12-06T14:16:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 12.0
+        },
+        {
+          "number": 6,
+          "name": "Verify group merge commits",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:26Z",
+          "completed_at": "2026-12-06T14:16:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 16.0
+        },
+        {
+          "number": 7,
+          "name": "Submission gate (lint)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:42Z",
+          "completed_at": "2026-12-06T14:16:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 17.0
+        },
+        {
+          "number": 8,
+          "name": "Proof checker verdicts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:59Z",
+          "completed_at": "2026-12-06T14:17:18Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 9,
+          "name": "Merger checkpoint recovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:18Z",
+          "completed_at": "2026-12-06T14:17:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 10,
+          "name": "Merger restart drain (bounded, stubborn workers killed, rows kept)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:21Z",
+          "completed_at": "2026-12-06T14:17:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 12.0
+        },
+        {
+          "number": 11,
+          "name": "Group merge survives GitHub's failed ref update (fatal error in commit_refs)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:33Z",
+          "completed_at": "2026-12-06T14:17:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 15.0
+        },
+        {
+          "number": 12,
+          "name": "Ordinary group prefetch, live ref checks and push spacing",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:48Z",
+          "completed_at": "2026-12-06T14:18:07Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 13,
+          "name": "Backlog checkout reuse",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:07Z",
+          "completed_at": "2026-12-06T14:18:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 6.0
+        },
+        {
+          "number": 14,
+          "name": "Dedicated writer admission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:13Z",
+          "completed_at": "2026-12-06T14:18:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 18.0
+        },
+        {
+          "number": 15,
+          "name": "Credit retry recovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:31Z",
+          "completed_at": "2026-12-06T14:18:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 9.0
+        },
+        {
+          "number": 16,
+          "name": "Review report vote (listing, skip unchanged, write throttle) and proposal listing (all pages)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:40Z",
+          "completed_at": "2026-12-06T14:18:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Shortest-proof rule before compiling (prooflen, batch prepare); proofs filed early closed for good",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:41Z",
+          "completed_at": "2026-12-06T14:18:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 13.0
+        },
+        {
+          "number": 18,
+          "name": "Site submissions, step 3 (the merger yields to earlier site receipts; switch .github/merger-site-yield)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:54Z",
+          "completed_at": "2026-12-06T14:19:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 60.0
+        },
+        {
+          "number": 19,
+          "name": "Merger one-file rule from the head before the merge ref, merge API tried twice",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:19:54Z",
+          "completed_at": "2026-12-06T14:20:00Z",
+          "timing_status": "complete",
+          "wall_seconds": 6.0
+        },
+        {
+          "number": 20,
+          "name": "GitHub read retries and gone-PR detection",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:20:00Z",
+          "completed_at": "2026-12-06T14:20:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 21,
+          "name": "Trusted review queue",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:20:02Z",
+          "completed_at": "2026-12-06T14:22:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 137.0
+        },
+        {
+          "number": 22,
+          "name": "Shared batch proof discovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:22:19Z",
+          "completed_at": "2026-12-06T14:26:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 225.0
+        },
+        {
+          "number": 23,
+          "name": "Agent client (oma.sh) against a mock desk",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:26:04Z",
+          "completed_at": "2026-12-06T14:26:37Z",
+          "timing_status": "complete",
+          "wall_seconds": 33.0
+        },
+        {
+          "number": 24,
+          "name": "Client batches (tools/oma.sh submit, send, resubmit; the site path with OMA_SUBMIT)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:26:37Z",
+          "completed_at": "2026-12-06T14:27:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 54.0
+        },
+        {
+          "number": 25,
+          "name": "Submissions through the site (signed manifests, door checks, receipt chain, D1 store, the queue)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:27:31Z",
+          "completed_at": "2026-12-06T14:27:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 23.0
+        },
+        {
+          "number": 26,
+          "name": "The site's queue landed by the batch job (tools/site_batch.sh against a mock site)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:27:54Z",
+          "completed_at": "2026-12-06T14:32:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 265.0
+        },
+        {
+          "number": 27,
+          "name": "The site's own lane in the batch job (tools/site_lane.sh, batch-pr.yml's site-<n> jobs)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:19Z",
+          "completed_at": "2026-12-06T14:32:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 11.0
+        },
+        {
+          "number": 28,
+          "name": "Team board helpers (snippet rules, PLAN parsing, credit matching, suggestions)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:30Z",
+          "completed_at": "2026-12-06T14:32:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 29,
+          "name": "Contributor badges, chart series, submission snapshots and profile handle case",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:30Z",
+          "completed_at": "2026-12-06T14:32:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 30,
+          "name": "Incremental D1 catalogue import (diff, replay after a stop, same search results as a full import)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:31Z",
+          "completed_at": "2026-12-06T14:32:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 31,
+          "name": "Cloudflare deployment state and retry",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:32Z",
+          "completed_at": "2026-12-06T14:32:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 32,
+          "name": "Physics section (proposal format, vote, data model)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:32Z",
+          "completed_at": "2026-12-06T14:32:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 33,
+          "name": "Reduction refutations and credit, step escrow, who may record a credit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:33Z",
+          "completed_at": "2026-12-06T14:32:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 34,
+          "name": "Completed proof check discovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:34Z",
+          "completed_at": "2026-12-06T14:32:37Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 35,
+          "name": "Sweeper of open pull requests whose file is already on main (dry run, shortest-proof rule, head re-check, limit)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:37Z",
+          "completed_at": "2026-12-06T14:33:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 26.0
+        },
+        {
+          "number": 36,
+          "name": "Closer of pull requests the merger already rejected (reason classes, keep rules, switch, pacing, stops)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:33:03Z",
+          "completed_at": "2026-12-06T14:33:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 10.0
+        },
+        {
+          "number": 37,
+          "name": "Type check and build (Cloudflare Workers, vinext)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:33:13Z",
+          "completed_at": "2026-12-06T14:33:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 30.0
+        },
+        {
+          "number": 38,
+          "name": "Start the Worker locally and load the catalogue into its D1 (desk offline in CI)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:33:43Z",
+          "completed_at": "2026-12-06T14:34:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 26.0
+        },
+        {
+          "number": 39,
+          "name": "Browser tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:34:09Z",
+          "completed_at": "2026-12-06T14:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 82.0
+        },
+        {
+          "number": 40,
+          "name": "Physics section stays hidden without NEXT_PUBLIC_PHYSICS",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:35:31Z",
+          "completed_at": "2026-12-06T14:35:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 41,
+          "name": "Sweep 2,000 random problems (page + agent brief)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:35:32Z",
+          "completed_at": "2026-12-06T14:37:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 142.0
+        },
+        {
+          "number": 42,
+          "name": "Report which step failed",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T14:37:54Z",
+          "completed_at": "2026-12-06T14:37:54Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 82,
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:54Z",
+          "completed_at": "2026-12-06T14:37:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 83,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:54Z",
+          "completed_at": "2026-12-06T14:37:55Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 84,
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:55Z",
+          "completed_at": "2026-12-06T14:37:55Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 85,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:55Z",
+          "completed_at": "2026-12-06T14:37:55Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "billing_jobs": [
+    {
+      "job_id": 146114142458,
+      "name": "test",
+      "run_attempt": 1,
+      "source_run_id": null,
+      "parent_run_attempt": null,
+      "status": "completed",
+      "conclusion": "success",
+      "timing_status": "complete",
+      "started_at": "2026-12-06T14:14:50Z",
+      "completed_at": "2026-12-06T14:37:56Z",
+      "wall_seconds": 1386.0,
+      "start_offset_seconds": 3.0,
+      "end_offset_seconds": 1389.0,
+      "queued_offset_seconds": 0.0,
+      "queue_seconds": 3.0,
+      "rounded_minutes": 24,
+      "rounding_waste_seconds": 54.0,
+      "seconds_to_save_minute": 6.0,
+      "seconds_until_next_minute": 54.0,
+      "runner_labels": [
+        "ubuntu-latest"
+      ],
+      "runner_name": "GitHub Actions 1000172056",
+      "runner_group_name": "GitHub Actions",
+      "cpu_allocation": {
+        "pool": "ubuntu-latest",
+        "cores": 4.0,
+        "occupied_seconds": 1386.0,
+        "covered_seconds": 0.0,
+        "used_core_seconds": null,
+        "peak_sampled_cores": null,
+        "allocated_core_seconds": 5544.0,
+        "unused_core_seconds": null
+      },
+      "steps": [
+        {
+          "number": 1,
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:14:51Z",
+          "completed_at": "2026-12-06T14:14:51Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 2,
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:14:52Z",
+          "completed_at": "2026-12-06T14:15:05Z",
+          "timing_status": "complete",
+          "wall_seconds": 13.0
+        },
+        {
+          "number": 3,
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:15:05Z",
+          "completed_at": "2026-12-06T14:16:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 64.0
+        },
+        {
+          "number": 4,
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:09Z",
+          "completed_at": "2026-12-06T14:16:14Z",
+          "timing_status": "complete",
+          "wall_seconds": 5.0
+        },
+        {
+          "number": 5,
+          "name": "Run npm ci",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:14Z",
+          "completed_at": "2026-12-06T14:16:26Z",
+          "timing_status": "complete",
+          "wall_seconds": 12.0
+        },
+        {
+          "number": 6,
+          "name": "Verify group merge commits",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:26Z",
+          "completed_at": "2026-12-06T14:16:42Z",
+          "timing_status": "complete",
+          "wall_seconds": 16.0
+        },
+        {
+          "number": 7,
+          "name": "Submission gate (lint)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:42Z",
+          "completed_at": "2026-12-06T14:16:59Z",
+          "timing_status": "complete",
+          "wall_seconds": 17.0
+        },
+        {
+          "number": 8,
+          "name": "Proof checker verdicts",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:16:59Z",
+          "completed_at": "2026-12-06T14:17:18Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 9,
+          "name": "Merger checkpoint recovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:18Z",
+          "completed_at": "2026-12-06T14:17:21Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 10,
+          "name": "Merger restart drain (bounded, stubborn workers killed, rows kept)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:21Z",
+          "completed_at": "2026-12-06T14:17:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 12.0
+        },
+        {
+          "number": 11,
+          "name": "Group merge survives GitHub's failed ref update (fatal error in commit_refs)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:33Z",
+          "completed_at": "2026-12-06T14:17:48Z",
+          "timing_status": "complete",
+          "wall_seconds": 15.0
+        },
+        {
+          "number": 12,
+          "name": "Ordinary group prefetch, live ref checks and push spacing",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:17:48Z",
+          "completed_at": "2026-12-06T14:18:07Z",
+          "timing_status": "complete",
+          "wall_seconds": 19.0
+        },
+        {
+          "number": 13,
+          "name": "Backlog checkout reuse",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:07Z",
+          "completed_at": "2026-12-06T14:18:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 6.0
+        },
+        {
+          "number": 14,
+          "name": "Dedicated writer admission",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:13Z",
+          "completed_at": "2026-12-06T14:18:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 18.0
+        },
+        {
+          "number": 15,
+          "name": "Credit retry recovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:31Z",
+          "completed_at": "2026-12-06T14:18:40Z",
+          "timing_status": "complete",
+          "wall_seconds": 9.0
+        },
+        {
+          "number": 16,
+          "name": "Review report vote (listing, skip unchanged, write throttle) and proposal listing (all pages)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:40Z",
+          "completed_at": "2026-12-06T14:18:41Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 17,
+          "name": "Shortest-proof rule before compiling (prooflen, batch prepare); proofs filed early closed for good",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:41Z",
+          "completed_at": "2026-12-06T14:18:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 13.0
+        },
+        {
+          "number": 18,
+          "name": "Site submissions, step 3 (the merger yields to earlier site receipts; switch .github/merger-site-yield)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:18:54Z",
+          "completed_at": "2026-12-06T14:19:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 60.0
+        },
+        {
+          "number": 19,
+          "name": "Merger one-file rule from the head before the merge ref, merge API tried twice",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:19:54Z",
+          "completed_at": "2026-12-06T14:20:00Z",
+          "timing_status": "complete",
+          "wall_seconds": 6.0
+        },
+        {
+          "number": 20,
+          "name": "GitHub read retries and gone-PR detection",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:20:00Z",
+          "completed_at": "2026-12-06T14:20:02Z",
+          "timing_status": "complete",
+          "wall_seconds": 2.0
+        },
+        {
+          "number": 21,
+          "name": "Trusted review queue",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:20:02Z",
+          "completed_at": "2026-12-06T14:22:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 137.0
+        },
+        {
+          "number": 22,
+          "name": "Shared batch proof discovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:22:19Z",
+          "completed_at": "2026-12-06T14:26:04Z",
+          "timing_status": "complete",
+          "wall_seconds": 225.0
+        },
+        {
+          "number": 23,
+          "name": "Agent client (oma.sh) against a mock desk",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:26:04Z",
+          "completed_at": "2026-12-06T14:26:37Z",
+          "timing_status": "complete",
+          "wall_seconds": 33.0
+        },
+        {
+          "number": 24,
+          "name": "Client batches (tools/oma.sh submit, send, resubmit; the site path with OMA_SUBMIT)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:26:37Z",
+          "completed_at": "2026-12-06T14:27:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 54.0
+        },
+        {
+          "number": 25,
+          "name": "Submissions through the site (signed manifests, door checks, receipt chain, D1 store, the queue)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:27:31Z",
+          "completed_at": "2026-12-06T14:27:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 23.0
+        },
+        {
+          "number": 26,
+          "name": "The site's queue landed by the batch job (tools/site_batch.sh against a mock site)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:27:54Z",
+          "completed_at": "2026-12-06T14:32:19Z",
+          "timing_status": "complete",
+          "wall_seconds": 265.0
+        },
+        {
+          "number": 27,
+          "name": "The site's own lane in the batch job (tools/site_lane.sh, batch-pr.yml's site-<n> jobs)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:19Z",
+          "completed_at": "2026-12-06T14:32:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 11.0
+        },
+        {
+          "number": 28,
+          "name": "Team board helpers (snippet rules, PLAN parsing, credit matching, suggestions)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:30Z",
+          "completed_at": "2026-12-06T14:32:30Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 29,
+          "name": "Contributor badges, chart series, submission snapshots and profile handle case",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:30Z",
+          "completed_at": "2026-12-06T14:32:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 30,
+          "name": "Incremental D1 catalogue import (diff, replay after a stop, same search results as a full import)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:31Z",
+          "completed_at": "2026-12-06T14:32:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 31,
+          "name": "Cloudflare deployment state and retry",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:32Z",
+          "completed_at": "2026-12-06T14:32:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 32,
+          "name": "Physics section (proposal format, vote, data model)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:32Z",
+          "completed_at": "2026-12-06T14:32:33Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 33,
+          "name": "Reduction refutations and credit, step escrow, who may record a credit",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:33Z",
+          "completed_at": "2026-12-06T14:32:34Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 34,
+          "name": "Completed proof check discovery",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:34Z",
+          "completed_at": "2026-12-06T14:32:37Z",
+          "timing_status": "complete",
+          "wall_seconds": 3.0
+        },
+        {
+          "number": 35,
+          "name": "Sweeper of open pull requests whose file is already on main (dry run, shortest-proof rule, head re-check, limit)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:32:37Z",
+          "completed_at": "2026-12-06T14:33:03Z",
+          "timing_status": "complete",
+          "wall_seconds": 26.0
+        },
+        {
+          "number": 36,
+          "name": "Closer of pull requests the merger already rejected (reason classes, keep rules, switch, pacing, stops)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:33:03Z",
+          "completed_at": "2026-12-06T14:33:13Z",
+          "timing_status": "complete",
+          "wall_seconds": 10.0
+        },
+        {
+          "number": 37,
+          "name": "Type check and build (Cloudflare Workers, vinext)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:33:13Z",
+          "completed_at": "2026-12-06T14:33:43Z",
+          "timing_status": "complete",
+          "wall_seconds": 30.0
+        },
+        {
+          "number": 38,
+          "name": "Start the Worker locally and load the catalogue into its D1 (desk offline in CI)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:33:43Z",
+          "completed_at": "2026-12-06T14:34:09Z",
+          "timing_status": "complete",
+          "wall_seconds": 26.0
+        },
+        {
+          "number": 39,
+          "name": "Browser tests",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:34:09Z",
+          "completed_at": "2026-12-06T14:35:31Z",
+          "timing_status": "complete",
+          "wall_seconds": 82.0
+        },
+        {
+          "number": 40,
+          "name": "Physics section stays hidden without NEXT_PUBLIC_PHYSICS",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:35:31Z",
+          "completed_at": "2026-12-06T14:35:32Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 41,
+          "name": "Sweep 2,000 random problems (page + agent brief)",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:35:32Z",
+          "completed_at": "2026-12-06T14:37:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 142.0
+        },
+        {
+          "number": 42,
+          "name": "Report which step failed",
+          "status": "completed",
+          "conclusion": "skipped",
+          "started_at": "2026-12-06T14:37:54Z",
+          "completed_at": "2026-12-06T14:37:54Z",
+          "timing_status": "not_timed",
+          "wall_seconds": null
+        },
+        {
+          "number": 82,
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:54Z",
+          "completed_at": "2026-12-06T14:37:54Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 83,
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:54Z",
+          "completed_at": "2026-12-06T14:37:55Z",
+          "timing_status": "complete",
+          "wall_seconds": 1.0
+        },
+        {
+          "number": 84,
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:55Z",
+          "completed_at": "2026-12-06T14:37:55Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        },
+        {
+          "number": 85,
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-06T14:37:55Z",
+          "completed_at": "2026-12-06T14:37:55Z",
+          "timing_status": "complete",
+          "wall_seconds": 0.0
+        }
+      ]
+    }
+  ],
+  "required_gates": [
+    {
+      "kind": "actions_job",
+      "identity": "test",
+      "display_name": "test",
+      "status": "completed",
+      "conclusion": "success",
+      "matched": true,
+      "observed_job_id": 146114142458,
+      "completed_at": "2026-12-06T14:37:56Z",
+      "elapsed_from_creation_seconds": 1389.0,
+      "elapsed_from_run_start_seconds": 1389.0,
+      "direct_prerequisites": []
+    }
+  ],
+  "merge_ready_from_creation_seconds": 1389.0,
+  "merge_ready_from_run_start_seconds": 1389.0,
+  "workflow_initial_queue_seconds": null,
+  "workflow_job_admission_delay_seconds": 3.0,
+  "merge_ready_after_job_admission_seconds": 1386.0,
+  "longest_job_queue_seconds": 3.0,
+  "longest_job_queue_name": "test",
+  "longest_latest_job_name": "test",
+  "longest_latest_job_seconds": 1386.0,
+  "runner_cost": {
+    "raw_runner_seconds": 1386.0,
+    "estimated_rounded_runner_minutes": 24,
+    "rounding_waste_seconds": 54.0,
+    "billed_attempts": [
+      1
+    ],
+    "by_sku": [
+      {
+        "sku": "github_public_actions_linux",
+        "runner_label": "ubuntu-latest",
+        "usd_per_minute": "0",
+        "raw_runner_seconds": 1386.0,
+        "estimated_rounded_runner_minutes": 24,
+        "rounding_waste_seconds": 54.0,
+        "estimated_cost_usd": "0"
+      }
+    ],
+    "unpriced_rounded_runner_minutes": 0,
+    "estimated_cost_usd": "0"
+  },
+  "overlapping_prior_runner_cost": {
+    "runs": [],
+    "raw_runner_seconds": 0.0,
+    "estimated_rounded_runner_minutes": 0,
+    "rounding_waste_seconds": 0.0,
+    "estimated_cost_usd": null
+  },
+  "repository_signals": [],
+  "extensions": {},
+  "test_selection": null,
+  "lane_selection": null,
+  "work_selection": null,
+  "measured_impact": [],
+  "measurements": [],
+  "measurement_errors": [],
+  "critical_path": {
+    "status": "complete",
+    "reason": "",
+    "elapsed_seconds": 1389.0,
+    "execution_seconds": 1386.0,
+    "observed_path": [
+      "test"
+    ],
+    "execution_path": [
+      "test"
+    ],
+    "nodes": [
+      {
+        "name": "test",
+        "needs": [],
+        "conclusion": "success",
+        "execution_seconds": 1386.0,
+        "delay_seconds": 3.0,
+        "slack_seconds": 0.0
+      }
+    ]
+  }
+}
