@@ -1,0 +1,226 @@
+name: Lean cache layout benchmark
+'on':
+  push:
+    branches:
+    - ci-lab/lean-layout-dec6
+    paths:
+    - .github/workflows/lean-layout-lab.yml
+permissions:
+  contents: read
+env:
+  ELAN_HOME: /mnt/oma/elan
+  OMA_FC: /mnt/oma/fc
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+    - &id001
+      uses: actions/checkout@v4
+      with:
+        sparse-checkout: |-
+          data
+          tools
+    - &id002
+      name: Fetch pinned formal-conjectures
+      run: |
+        set -euo pipefail
+        sudo mkdir -p /mnt/oma
+        sudo chown "$(id -u):$(id -g)" /mnt/oma
+        pin=$(jq -er .meta.upstreamCommit data/catalog.json)
+        git init -q "$OMA_FC"
+        git -C "$OMA_FC" fetch -q --depth=1 https://github.com/google-deepmind/formal-conjectures "$pin"
+        git -C "$OMA_FC" checkout -q FETCH_HEAD
+        echo "PIN=$pin" >> "$GITHUB_ENV"
+    - name: Build the upstream trusted tree
+      run: |
+        retry() { for i in 1 2 3 4; do "$@" && return 0; echo "attempt $i failed: $*"; sleep $((i * 20)); done; return 1; }
+        retry curl -sSfL --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/elan-init.sh
+        retry sh /tmp/elan-init.sh -y --default-toolchain none
+        cd "$OMA_FC" && retry "$ELAN_HOME/bin/lake" exe cache get
+        # only the shared libraries: the ~1,900 problem files are built by the check that imports one (seconds each)
+        "$ELAN_HOME/bin/lake" build FormalConjecturesUtil FormalConjecturesForMathlib
+        # refuse to save a tree that a check would have to rebuild (it would compile Mathlib, for hours)
+        "$ELAN_HOME/bin/lake" build --no-build FormalConjecturesUtil FormalConjecturesForMathlib
+        du -sh "$ELAN_HOME" "$OMA_FC/.lake"
+    - name: Save tree
+      uses: actions/cache/save@v4
+      with:
+        path: |-
+          /mnt/oma/elan
+          /mnt/oma/fc/.lake
+        key: fork-layout-v1-${{ github.run_id }}-tree
+    - name: Pack the same tree into a filesystem image
+      run: |
+        set -euo pipefail
+        command -v mksquashfs || { sudo apt-get -qq update; sudo apt-get -qq install squashfs-tools; }
+        df -h /mnt/oma
+        mksquashfs "$ELAN_HOME" "$OMA_FC/.lake" /mnt/oma/lean.sqfs -noappend -comp zstd -Xcompression-level 3 -b 256K -processors 3 -no-progress
+        stat -c 'image_bytes=%s' /mnt/oma/lean.sqfs
+    - name: Save image
+      uses: actions/cache/save@v4
+      with:
+        path: /mnt/oma/lean.sqfs
+        key: fork-layout-v1-${{ github.run_id }}-image
+  pilot:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+        - pair: 0
+          arm: tree
+        - pair: 0
+          arm: image
+    name: pair ${{ matrix.pair }} / ${{ matrix.arm }}
+    steps:
+    - *id001
+    - *id002
+    - name: Restore tree
+      uses: actions/cache/restore@v4
+      if: matrix.arm == 'tree'
+      with:
+        path: |-
+          /mnt/oma/elan
+          /mnt/oma/fc/.lake
+        key: fork-layout-v1-${{ github.run_id }}-tree
+        fail-on-cache-miss: 'true'
+    - name: Restore image
+      uses: actions/cache/restore@v4
+      if: matrix.arm == 'image'
+      with:
+        path: /mnt/oma/lean.sqfs
+        key: fork-layout-v1-${{ github.run_id }}-image
+        fail-on-cache-miss: 'true'
+    - name: Mount the writable image view
+      if: matrix.arm == 'image'
+      run: |
+        set -euo pipefail
+        mkdir -p /mnt/oma/lower "$ELAN_HOME" "$OMA_FC/.lake"
+        sudo mount -t squashfs -o loop,ro /mnt/oma/lean.sqfs /mnt/oma/lower
+        for entry in elan .lake; do
+          target="$ELAN_HOME"
+          if [[ $entry == .lake ]]; then target="$OMA_FC/.lake"; fi
+          upper="/mnt/oma/upper-$entry"
+          work="/mnt/oma/work-$entry"
+          mkdir -p "$upper" "$work"
+          sudo mount -t overlay overlay -o "lowerdir=/mnt/oma/lower/$entry,upperdir=$upper,workdir=$work" "$target"
+        done
+        test -x "$ELAN_HOME/bin/lake"
+        test -d "$OMA_FC/.lake/packages/mathlib"
+    - name: Audit two accepted proofs and a compiler rejection
+      run: |
+        set -euo pipefail
+        export PATH="$ELAN_HOME/bin:$PATH" OMA_CHECK_GIT_SOURCE=1
+        (cd "$OMA_FC" && lake build --no-build FormalConjecturesUtil FormalConjecturesForMathlib)
+        run_check() {
+          local file=$1 expected=$2 rc=0
+          bash tools/check.sh "$file" "$RUNNER_TEMP/verdict.json" || rc=$?
+          jq -c '{verdict, reason, imports}' "$RUNNER_TEMP/verdict.json"
+          jq -e --arg v "$expected" '.verdict==$v' "$RUNNER_TEMP/verdict.json" >/dev/null
+          if [[ $expected == accepted ]]; then test "$rc" = 0; else test "$rc" = 1; fi
+        }
+        first=proofs/mo-100099.lean
+        second=proofs/Erdos1005.erdos_1005.lean
+        mkdir -p proofs
+        for file in "$first" "$second"; do
+          git show "HEAD:$file" > "$file"
+          run_check "$file" accepted
+        done
+        # Same source and statement, with an ill-typed proof body. Require a real compiler rejection.
+        sed -i '/^theorem OMA.solution .* := by$/,$ { /^theorem OMA.solution .* := by$/!d; }' "$first"
+        echo '  exact Bool.true' >> "$first"
+        run_check "$first" rejected
+        jq -e '.reason | startswith("lint:") | not' "$RUNNER_TEMP/verdict.json" >/dev/null
+  repeat:
+    needs: pilot
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      max-parallel: 2
+      fail-fast: false
+      matrix:
+        include:
+        - pair: 1
+          arm: image
+        - pair: 1
+          arm: tree
+        - pair: 2
+          arm: tree
+        - pair: 2
+          arm: image
+        - pair: 3
+          arm: image
+        - pair: 3
+          arm: tree
+        - pair: 4
+          arm: tree
+        - pair: 4
+          arm: image
+        - pair: 5
+          arm: image
+        - pair: 5
+          arm: tree
+    name: pair ${{ matrix.pair }} / ${{ matrix.arm }}
+    steps:
+    - *id001
+    - *id002
+    - name: Restore tree
+      uses: actions/cache/restore@v4
+      if: matrix.arm == 'tree'
+      with:
+        path: |-
+          /mnt/oma/elan
+          /mnt/oma/fc/.lake
+        key: fork-layout-v1-${{ github.run_id }}-tree
+        fail-on-cache-miss: 'true'
+    - name: Restore image
+      uses: actions/cache/restore@v4
+      if: matrix.arm == 'image'
+      with:
+        path: /mnt/oma/lean.sqfs
+        key: fork-layout-v1-${{ github.run_id }}-image
+        fail-on-cache-miss: 'true'
+    - name: Mount the writable image view
+      if: matrix.arm == 'image'
+      run: |
+        set -euo pipefail
+        mkdir -p /mnt/oma/lower "$ELAN_HOME" "$OMA_FC/.lake"
+        sudo mount -t squashfs -o loop,ro /mnt/oma/lean.sqfs /mnt/oma/lower
+        for entry in elan .lake; do
+          target="$ELAN_HOME"
+          if [[ $entry == .lake ]]; then target="$OMA_FC/.lake"; fi
+          upper="/mnt/oma/upper-$entry"
+          work="/mnt/oma/work-$entry"
+          mkdir -p "$upper" "$work"
+          sudo mount -t overlay overlay -o "lowerdir=/mnt/oma/lower/$entry,upperdir=$upper,workdir=$work" "$target"
+        done
+        test -x "$ELAN_HOME/bin/lake"
+        test -d "$OMA_FC/.lake/packages/mathlib"
+    - name: Audit two accepted proofs and a compiler rejection
+      run: |
+        set -euo pipefail
+        export PATH="$ELAN_HOME/bin:$PATH" OMA_CHECK_GIT_SOURCE=1
+        (cd "$OMA_FC" && lake build --no-build FormalConjecturesUtil FormalConjecturesForMathlib)
+        run_check() {
+          local file=$1 expected=$2 rc=0
+          bash tools/check.sh "$file" "$RUNNER_TEMP/verdict.json" || rc=$?
+          jq -c '{verdict, reason, imports}' "$RUNNER_TEMP/verdict.json"
+          jq -e --arg v "$expected" '.verdict==$v' "$RUNNER_TEMP/verdict.json" >/dev/null
+          if [[ $expected == accepted ]]; then test "$rc" = 0; else test "$rc" = 1; fi
+        }
+        first=proofs/mo-100099.lean
+        second=proofs/Erdos1005.erdos_1005.lean
+        mkdir -p proofs
+        for file in "$first" "$second"; do
+          git show "HEAD:$file" > "$file"
+          run_check "$file" accepted
+        done
+        # Same source and statement, with an ill-typed proof body. Require a real compiler rejection.
+        sed -i '/^theorem OMA.solution .* := by$/,$ { /^theorem OMA.solution .* := by$/!d; }' "$first"
+        echo '  exact Bool.true' >> "$first"
+        run_check "$first" rejected
+        jq -e '.reason | startswith("lint:") | not' "$RUNNER_TEMP/verdict.json" >/dev/null
