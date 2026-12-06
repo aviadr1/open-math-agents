@@ -1,0 +1,127 @@
+name: Deliver a trusted reduction cache to the historical three-lane batch
+'on':
+  push:
+    branches:
+    - ci-lab/lean-layout-dec6
+    paths:
+    - .github/workflows/batch-delivered-lab.yml
+    - ci-lab/batch-delivered/**
+permissions:
+  contents: read
+jobs:
+  seed:
+    name: Build trusted reduction artifacts
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMA_FC: /mnt/oma/fc
+      ELAN_HOME: /mnt/oma/elan
+      WS: /mnt/oma/checkout
+      BC: /mnt/oma/worker
+      GIT_AUTHOR_NAME: Test fixture
+      GIT_COMMITTER_NAME: Test fixture
+      GIT_AUTHOR_EMAIL: fixture@example.invalid
+      GIT_COMMITTER_EMAIL: fixture@example.invalid
+      GIT_AUTHOR_DATE: '2026-12-06T00:00:00Z'
+      GIT_COMMITTER_DATE: '2026-12-06T00:00:00Z'
+    steps:
+    - &id001
+      uses: actions/checkout@v4
+      with:
+        sparse-checkout: ci-lab/batch-delivered
+        persist-credentials: 'false'
+    - &id002
+      name: Prepare pinned build and isolated checker
+      run: 'set -euo pipefail
+
+        sudo mkdir -p /mnt/oma
+
+        sudo chown "$(id -u):$(id -g)" /mnt/oma
+
+        command -v bwrap || { sudo apt-get -qq update; sudo apt-get -y -qq install
+        bubblewrap; }
+
+        sudo sysctl -q -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+
+        git init -q "$OMA_FC"
+
+        git -C "$OMA_FC" fetch -q --depth=1 https://github.com/google-deepmind/formal-conjectures
+        9097e2f90e66d2f6244209cb1c07f7120d17ec53
+
+        git -C "$OMA_FC" checkout -q FETCH_HEAD
+
+        '
+    - &id003
+      uses: actions/cache/restore@v4
+      with:
+        path: '/mnt/oma/elan
+
+          /mnt/oma/fc/.lake
+
+          '
+        key: fork-layout-v1-47665131268-tree
+        fail-on-cache-miss: 'true'
+    - &id004
+      name: Prepare identical proof commits and production-warmed problem modules
+      run: python3 ci-lab/batch-delivered/prepare.py fixture
+    - name: Build and pack only the trusted namespace outputs
+      run: bash ci-lab/batch-delivered/pack.sh
+    - name: Save trusted sibling artifacts
+      uses: actions/cache/save@v4
+      with:
+        path: /mnt/oma/oma-sibling-seed
+        key: oma-sibling-benchmark-v1-88c83838-${{ github.run_id }}-hit
+  replay:
+    name: pair ${{ matrix.pair }} / ${{ matrix.arm }}
+    runs-on: ubuntu-latest
+    timeout-minutes: '30'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - pair: '1'
+          arm: cold
+        - pair: '1'
+          arm: warm
+        - pair: '2'
+          arm: cold
+        - pair: '2'
+          arm: warm
+        - pair: '3'
+          arm: cold
+        - pair: '3'
+          arm: warm
+        - pair: control
+          arm: miss
+    env:
+      OMA_FC: /mnt/oma/fc
+      ELAN_HOME: /mnt/oma/elan
+      WS: /mnt/oma/checkout
+      BC: /mnt/oma/worker
+      PAIR: ${{ matrix.pair }}
+      GIT_AUTHOR_NAME: Test fixture
+      GIT_COMMITTER_NAME: Test fixture
+      GIT_AUTHOR_EMAIL: fixture@example.invalid
+      GIT_COMMITTER_EMAIL: fixture@example.invalid
+      GIT_AUTHOR_DATE: '2026-12-06T00:00:00Z'
+      GIT_COMMITTER_DATE: '2026-12-06T00:00:00Z'
+    steps:
+    - *id001
+    - *id002
+    - *id003
+    - *id004
+    - name: Start time to last sibling verdict
+      run: python3 -c 'import os,time;from pathlib import Path;(Path(os.environ["RUNNER_TEMP"])/"gate.start").write_text(str(time.monotonic()))'
+    - name: Restore trusted sibling artifacts
+      id: art
+      if: matrix.arm != 'cold'
+      uses: actions/cache/restore@v4
+      with:
+        path: /mnt/oma/oma-sibling-seed
+        key: oma-sibling-benchmark-v1-88c83838-${{ github.run_id }}-${{ matrix.arm
+          == 'miss' && 'absent' || 'hit' }}
+    - name: Check observed sibling group and invalid proof control
+      env:
+        SEED_HIT: ${{ steps.art.outputs.cache-hit }}
+      run: python3 ci-lab/batch-delivered/check.py "${{ matrix.arm }}"
+    needs: seed
